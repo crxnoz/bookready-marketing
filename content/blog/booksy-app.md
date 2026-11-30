@@ -8,8 +8,12 @@ description: Booksy is two apps, one for clients and Booksy Biz for pros. What t
 date: 2026-11-30
 pillar: switching
 keywords: booksy app, booksy biz, what is booksy
+photo: booksy-app
+photoAlt: A barber shapes a client's hair with clippers in a barbershop.
+photoCredit: Gustavo Fring
+photoCreditUrl: https://www.pexels.com/photo/person-using-a-hair-clipper-7447148/
 photoTerms: barber fading client haircut close up shop | hair stylist consulting client in salon mirror | braider sitting with client long braids session
-status: draft
+status: published
 ---
 
 Booksy is a booking marketplace, and "the Booksy app" is really two apps. Clients download one to find a barber or stylist near them and book. Pros download the other, Booksy Biz, to run the calendar those bookings land in. The two are one system: what you set up in Biz is what a client sees in theirs.

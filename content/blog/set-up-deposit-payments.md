@@ -8,8 +8,12 @@ description: The setup in order: flat or percent, the amount, a one-paragraph po
 date: 2026-11-26
 pillar: money
 keywords: how to set deposit payments for appointments, deposits for appointments
+photo: set-up-deposit-payments
+photoAlt: A nail technician works on a client's manicure at a salon table.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/woman-in-white-long-sleeve-shirt-holding-nail-color-palette-7755245/
 photoTerms: nail technician checking phone at salon front desk | esthetician talking with client before facial treatment | wax specialist preparing treatment room for client
-status: draft
+status: published
 ---
 
 Setting up deposits takes an afternoon, and the order matters more than the software. Decide the rule, write it down, connect the payments, then book yourself as a client and watch what happens.

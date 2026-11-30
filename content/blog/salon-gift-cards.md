@@ -8,8 +8,12 @@ description: How to sell gift cards from your salon before the holidays: which a
 date: 2026-11-25
 pillar: money
 keywords: salon gift card, gift cards for salon, holiday gift card promotion, salon gift card template, salon holiday promotion ideas
+photo: salon-gift-cards
+photoAlt: A hairdresser hands something across the reception counter to a client in a salon.
+photoCredit: Kampus Production
+photoCreditUrl: https://www.pexels.com/photo/a-hairdresser-handing-a-thing-to-a-client-8834107/
 photoTerms: hairstylist handing gift card to client at salon reception | nail technician wrapping gift card in beauty salon | spa receptionist holiday gift card counter
-status: draft
+status: published
 ---
 
 A gift card is the one thing you can sell in December without adding a single appointment to a calendar that is already full. Someone pays you now, and the work arrives in January, which for most studios is the quietest month of the year.

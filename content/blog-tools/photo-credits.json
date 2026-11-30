@@ -174,5 +174,45 @@
   "photographerUrl": "https://www.pexels.com/@rdne",
   "url": "https://www.pexels.com/photo/woman-in-white-button-up-shirt-standing-beside-white-table-7755658/",
   "added": "2026-11-24"
+ },
+ "booksy-app": {
+  "source": "pexels",
+  "id": "7447148",
+  "photographer": "Gustavo Fring",
+  "photographerUrl": "https://www.pexels.com/@gustavo-fring",
+  "url": "https://www.pexels.com/photo/person-using-a-hair-clipper-7447148/",
+  "added": "2026-11-30"
+ },
+ "salon-gift-cards": {
+  "source": "pexels",
+  "id": "8834107",
+  "photographer": "Kampus Production",
+  "photographerUrl": "https://www.pexels.com/@kampus",
+  "url": "https://www.pexels.com/photo/a-hairdresser-handing-a-thing-to-a-client-8834107/",
+  "added": "2026-11-30"
+ },
+ "set-up-deposit-payments": {
+  "source": "pexels",
+  "id": "7755245",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/woman-in-white-long-sleeve-shirt-holding-nail-color-palette-7755245/",
+  "added": "2026-11-30"
+ },
+ "holiday-schedule-for-salons": {
+  "source": "pexels",
+  "id": "10318038",
+  "photographer": "Ron Lach",
+  "photographerUrl": "https://www.pexels.com/@ron-lach",
+  "url": "https://www.pexels.com/photo/hairdresser-using-curling-iron-on-customers-hair-10318038/",
+  "added": "2026-11-30"
+ },
+ "appointment-reminder-card-template": {
+  "source": "pexels",
+  "id": "7755523",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/person-holding-a-set-of-false-eyelashes-7755523/",
+  "added": "2026-11-30"
  }
 }

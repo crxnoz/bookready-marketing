@@ -8,6 +8,10 @@ description: The printed card you hand over at checkout still works for the next
 date: 2026-12-01
 pillar: coming-back
 keywords: appointment reminder template printable, appointment reminder template word, appointment reminder template free, appointment reminder text example
+photo: appointment-reminder-card-template
+photoAlt: A lash artist holds a tray of lash extensions and tweezers during an appointment.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/person-holding-a-set-of-false-eyelashes-7755523/
 photoTerms: lash artist handing appointment card to client at checkout | brow specialist writing next appointment card for client | hair colorist talking with client at salon reception desk
 status: draft
 ---

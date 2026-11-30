@@ -8,8 +8,12 @@ description: Plan December before it fills: close your days first, add a few lon
 date: 2026-11-27
 pillar: the-week
 keywords: salon holiday hours, holiday schedule for salons
+photo: holiday-schedule-for-salons
+photoAlt: A hairstylist curls a client's hair with an iron in front of a gold-framed mirror.
+photoCredit: Ron Lach
+photoCreditUrl: https://www.pexels.com/photo/hairdresser-using-curling-iron-on-customers-hair-10318038/
 photoTerms: hair stylist curling client hair for a party | nail technician painting red manicure on client | barber giving client a fade in a busy shop
-status: draft
+status: published
 ---
 
 Plan your holiday schedule in November, and in a fixed order: the days you will close, then the extra hours you will add, then who gets to book them first. Do it the other way round and December decides for you. The extra Saturday fills before you notice you had promised it to your family.
