@@ -94,6 +94,7 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [Appointment reminder cards: what to print on one](https://bkrdy.com/blog/appointment-reminder-card-template/): The printed card you hand over at checkout still works for the next booking. What goes on it, how to make one free in Word, and the text to match it.
 - [The Booksy app and Booksy Biz: what each side is for](https://bkrdy.com/blog/booksy-app/): Booksy is two apps, one for clients and Booksy Biz for pros. What the pro side does, what the marketplace gives and takes, and what to ask first.
 - [Holiday hours: plan your December before it fills](https://bkrdy.com/blog/holiday-schedule-for-salons/): Plan December before it fills: close your days first, add a few long days, give regulars first pick, post your holiday hours, and protect the week after.
 - [How to set up deposit payments for appointments](https://bkrdy.com/blog/set-up-deposit-payments/): The setup in order: flat or percent, the amount, a one-paragraph policy, the cancel rules, a processor in your name, and a test booking on yourself.
@@ -133,5 +134,4 @@ What BKRDY does not have today:
 - [Nail Tech Rebooking Strategy: Your 2026 Guide](https://bkrdy.com/blog/nail-tech-rebooking-strategy-your-2026-guide/): Unlock the power of a nail tech rebooking strategy. Boost client retention, increase revenue, and watch your salon thrive in 2026.
 - [Top 6 BookingBee.ai Software Alternatives 2026](https://bkrdy.com/blog/bookingbee-ai-software-alternatives-6/): Explore these 6 BookingBee.ai alternatives to find the best salon booking software that meets your needs for improved customer engagement.
 - [Nail Client Retention Best Practices for Nail Techs](https://bkrdy.com/blog/nail-client-retention-best-practices-for-nail-techs/): Discover essential nail client retention best practices to boost loyalty and revenue. Transform first-time visitors into repeat clients today!
-- [Deposit Handling Options for Beauty Studios: 2026 Guide](https://bkrdy.com/blog/deposit-handling-options-for-beauty-studios-2026-guide/): Explore effective deposit handling options for beauty studios in 2026. Learn strategies to secure bookings, reduce no-shows, and enhance cash flow.
 <!-- blog:end -->

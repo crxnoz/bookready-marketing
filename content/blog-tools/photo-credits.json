@@ -214,5 +214,29 @@
   "photographerUrl": "https://www.pexels.com/@rdne",
   "url": "https://www.pexels.com/photo/person-holding-a-set-of-false-eyelashes-7755523/",
   "added": "2026-11-30"
+ },
+ "refund-policy-for-salon": {
+  "source": "pexels",
+  "id": "5484948",
+  "photographer": "Felix Adams",
+  "photographerUrl": "https://www.pexels.com/@felix-adams-2546767",
+  "url": "https://www.pexels.com/photo/person-getting-her-nails-done-5484948/",
+  "added": "2026-12-01"
+ },
+ "first-90-days-going-independent": {
+  "source": "pexels",
+  "id": "8834092",
+  "photographer": "Kampus Production",
+  "photographerUrl": "https://www.pexels.com/@kampus",
+  "url": "https://www.pexels.com/photo/woman-in-black-long-sleeves-cutting-the-hair-of-customer-8834092/",
+  "added": "2026-12-01"
+ },
+ "instagram-book-now-button": {
+  "source": "pexels",
+  "id": "28994653",
+  "photographer": "Beyzanur K.",
+  "photographerUrl": "https://www.pexels.com/@thefullonmonet",
+  "url": "https://www.pexels.com/photo/capturing-lifestyle-moments-smartphone-photography-28994653/",
+  "added": "2026-12-01"
  }
 }

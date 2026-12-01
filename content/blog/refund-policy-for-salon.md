@@ -8,6 +8,10 @@ description: A service cannot be returned, so a salon refund policy is a promise
 date: 2026-12-03
 pillar: money
 keywords: refund policy for salon
+photo: refund-policy-for-salon
+photoAlt: Close-up of a nail technician's hands detailing a client's red manicure at the salon table.
+photoCredit: Felix Adams
+photoCreditUrl: https://www.pexels.com/photo/person-getting-her-nails-done-5484948/
 photoTerms: nail technician inspecting client nails up close | esthetician consultation with client about skincare | brow wax specialist showing client result in hand mirror
 status: draft
 ---

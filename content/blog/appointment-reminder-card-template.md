@@ -13,7 +13,7 @@ photoAlt: A lash artist holds a tray of lash extensions and tweezers during an a
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/person-holding-a-set-of-false-eyelashes-7755523/
 photoTerms: lash artist handing appointment card to client at checkout | brow specialist writing next appointment card for client | hair colorist talking with client at salon reception desk
-status: draft
+status: published
 ---
 
 The small printed card you hand over at checkout still does a job nothing on a phone does as well. It turns "see you in three weeks" into a date, a time and a promise, while the client is still standing in front of you.

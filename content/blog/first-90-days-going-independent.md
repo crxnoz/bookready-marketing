@@ -8,6 +8,10 @@ description: The first ninety days after leaving a salon or booth, month by mont
 date: 2026-12-04
 pillar: going-solo
 keywords: going independent hairstylist, first 90 days independent stylist
+photo: first-90-days-going-independent
+photoAlt: A hairstylist with a tattooed forearm cuts an older client's short gray hair in a small, sunlit salon.
+photoCredit: Kampus Production
+photoCreditUrl: https://www.pexels.com/photo/woman-in-black-long-sleeves-cutting-the-hair-of-customer-8834092/
 photoTerms: independent hairstylist cutting client hair in small private studio | barber working alone in a private salon suite | massage therapist preparing treatment room for client
 status: draft
 ---

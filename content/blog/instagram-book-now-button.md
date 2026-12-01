@@ -8,6 +8,10 @@ description: What Instagram's action buttons on a professional profile open, how
 date: 2026-12-02
 pillar: your-site
 keywords: instagram book now link
+photo: instagram-book-now-button
+photoAlt: Hands hold a smartphone to photograph a person's long red hair as a comb runs through it.
+photoCredit: Beyzanur K.
+photoCreditUrl: https://www.pexels.com/photo/capturing-lifestyle-moments-smartphone-photography-28994653/
 photoTerms: brow specialist photographing client brows with phone in studio | lash artist filming eyelash extension result for social media | hair colorist taking photo of client's finished hair color
 status: draft
 ---
