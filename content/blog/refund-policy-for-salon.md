@@ -13,7 +13,7 @@ photoAlt: Close-up of a nail technician's hands detailing a client's red manicur
 photoCredit: Felix Adams
 photoCreditUrl: https://www.pexels.com/photo/person-getting-her-nails-done-5484948/
 photoTerms: nail technician inspecting client nails up close | esthetician consultation with client about skincare | brow wax specialist showing client result in hand mirror
-status: draft
+status: published
 ---
 
 A shirt can go back to the shop. A gel set, a brow wax or a facial cannot. Once the service is done, the time and the product are spent, and there is nothing to return.
