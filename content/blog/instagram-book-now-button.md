@@ -13,7 +13,7 @@ photoAlt: Hands hold a smartphone to photograph a person's long red hair as a co
 photoCredit: Beyzanur K.
 photoCreditUrl: https://www.pexels.com/photo/capturing-lifestyle-moments-smartphone-photography-28994653/
 photoTerms: brow specialist photographing client brows with phone in studio | lash artist filming eyelash extension result for social media | hair colorist taking photo of client's finished hair color
-status: draft
+status: published
 ---
 
 There are two ways to get a booking off your Instagram profile, and they look alike from the outside. One is an action button, the kind a professional account can add under the bio, labelled something like "Book now". The other is a plain link in your bio that points at your booking page.
