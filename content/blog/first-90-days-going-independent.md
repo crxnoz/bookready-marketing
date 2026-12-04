@@ -13,7 +13,7 @@ photoAlt: A hairstylist with a tattooed forearm cuts an older client's short gra
 photoCredit: Kampus Production
 photoCreditUrl: https://www.pexels.com/photo/woman-in-black-long-sleeves-cutting-the-hair-of-customer-8834092/
 photoTerms: independent hairstylist cutting client hair in small private studio | barber working alone in a private salon suite | massage therapist preparing treatment room for client
-status: draft
+status: published
 ---
 
 The first ninety days after you leave a salon or a booth are not about growth. They are about keeping the clients who followed you, and getting the basics to run without you thinking about them. Growth is a problem for month four.
