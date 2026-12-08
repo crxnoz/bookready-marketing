@@ -5,7 +5,7 @@ slug: square-appointments-pricing
 title: Square Appointments pricing: what it really costs a month
 metaTitle: Square Appointments pricing: what it really costs a month | BKRDY
 description: How Square Appointments pricing is shaped, what really decides your monthly cost, who Square genuinely suits, and what to add up before you pick a plan.
-date: 2026-12-17
+date: 2026-12-21
 pillar: switching
 keywords: square appointments pricing plans, square appointments fees, square appointments app, square appointments cost per month, square appointments pricing
 photoTerms: salon owner ringing up client retail products at counter | barber taking card payment from client in shop | hair stylist checking client in at salon front desk

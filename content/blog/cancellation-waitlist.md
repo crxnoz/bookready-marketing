@@ -5,7 +5,7 @@ slug: cancellation-waitlist
 title: How to run a cancellation waitlist that fills slots
 metaTitle: How to run a cancellation waitlist that fills slots | BKRDY
 description: Who goes on a cancellation waitlist, what they tell you, how fast to offer, first come or first fit, how long an offer stays open, and a long list.
-date: 2026-12-23
+date: 2026-12-28
 pillar: coming-back
 keywords: cancellation waitlist, salon waitlist
 photoTerms: wax specialist shaping client eyebrows with wax | nail technician giving client pedicure in salon chair | esthetician applying face mask to relaxed client

@@ -5,7 +5,7 @@ slug: how-long-does-a-full-set-of-lashes-take
 title: How long a full set of lashes takes, and a fill
 metaTitle: How long a full set of lashes takes, and a fill | BKRDY
 description: How long a full set of lash extensions takes, classic to volume, how long a fill takes, how often to book fills, and when a fill becomes a full set.
-date: 2027-01-05
+date: 2027-01-07
 pillar: the-week
 keywords: how long does a full set of lashes take, lash fill vs full set, how often lash extensions, how long does a full set of lashes last
 photoTerms: lash artist applying eyelash extensions to relaxed client | client lying on lash bed during extension appointment | lash technician isolating lashes with tweezers

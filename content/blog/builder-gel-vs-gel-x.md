@@ -5,7 +5,7 @@ slug: builder-gel-vs-gel-x
 title: "Builder gel vs Gel-X: what clients mean and how to list each"
 metaTitle: "Builder gel vs Gel-X: what clients mean and how to list each | BKRDY"
 description: Builder gel vs Gel-X, and where BIAB fits: what each one does, which clients each suits, and how to name, time and price both on your menu.
-date: 2027-01-08
+date: 2027-01-12
 pillar: money
 keywords: builder gel vs gel x, biab vs builder gel, builder gel nails
 photoTerms: nail technician applying builder gel to client nails | nail tech shaping gel extensions in salon | close up of natural gel manicure on client hands

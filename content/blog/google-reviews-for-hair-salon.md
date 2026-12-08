@@ -5,7 +5,7 @@ slug: google-reviews-for-hair-salon
 title: Google reviews for your hair salon, done by the rules
 metaTitle: Google reviews for your hair salon, done by the rules | BKRDY
 description: How to get Google reviews for a hair or beauty salon by hand, inside Google's rules: your own review link, one ask for every client, a reply to each.
-date: 2026-12-15
+date: 2026-12-17
 pillar: coming-back
 keywords: google reviews for hair salon, google reviews for beauty salon
 photoTerms: hair colorist showing client finished color in salon mirror | lash artist chatting with client after appointment | brow specialist at front desk with smiling client

@@ -5,9 +5,13 @@ slug: how-to-price-nails-as-a-beginner
 title: How to price nails as a beginner, from your own costs
 metaTitle: How to price nails as a beginner, from your own costs | BKRDY
 description: Price nails from your own costs and your real time, not the cheapest salon nearby. The sum, worked through, plus nail art, removal and when to raise.
-date: 2026-12-10
+date: 2026-12-11
 pillar: money
 keywords: how much to charge for nails as a beginner, how much to charge for nail art, how much to charge for nail removal
+photo: how-to-price-nails-as-a-beginner
+photoAlt: A nail technician painting fine nail art on a client's long nails
+photoCredit: Felix Adams
+photoCreditUrl: https://www.pexels.com/photo/close-up-of-a-woman-getting-a-manicure-5484946/
 photoTerms: young nail technician painting nail art on client | nail tech filing client nails in home studio | manicurist soaking off gel polish for client
 status: draft
 ---

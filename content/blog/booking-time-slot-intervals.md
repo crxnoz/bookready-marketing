@@ -5,7 +5,7 @@ slug: booking-time-slot-intervals
 title: Appointment time slots: 15, 30 or 60 minute start times?
 metaTitle: Appointment time slots: 15, 30 or 60 minute start times? | BKRDY
 description: Start times every 15, 30 or 60 minutes shape your day more than your hours do. What each interval does to the gaps, and how to pick one for your menu.
-date: 2026-12-14
+date: 2026-12-16
 pillar: the-week
 keywords: appointment time slots, booking time slot interval
 photoTerms: barber shaving client with straight razor | hair colorist applying foil highlights to client | nail technician curing gel polish under lamp with client

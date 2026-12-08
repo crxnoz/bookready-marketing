@@ -5,7 +5,7 @@ slug: client-notes-after-appointment
 title: What to write in client notes after every appointment
 metaTitle: What to write in client notes after every appointment | BKRDY
 description: Client notes that let the next visit start where this one ended: the formula, the mapping, what they said, what to suggest, and the rebooking gap.
-date: 2026-12-24
+date: 2026-12-29
 pillar: coming-back
 keywords: client notes, what to write in client notes
 photoTerms: hair colorist mixing color formula at salon station | lash artist checking eyelash extensions with client in mirror | brow specialist shaping client eyebrows in studio

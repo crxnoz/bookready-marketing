@@ -5,7 +5,7 @@ slug: korean-lash-lift
 title: "Korean lash lift: what it is, and how to add it to your menu"
 metaTitle: "Korean lash lift: what it is, and adding it to your menu | BKRDY"
 description: What a Korean lash lift is, how it differs from a regular lift, how long it lasts, and how to train for it, price it and put it on your menu.
-date: 2027-01-07
+date: 2027-01-11
 pillar: money
 keywords: korean lash lift, what is a korean lash lift, korean lash lift vs regular lash lift, how long does a korean lash lift last
 photoTerms: lash artist performing lash lift on client in studio | close up of lifted natural lashes after treatment | brow and lash technician working on client in bright studio

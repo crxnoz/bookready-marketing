@@ -5,7 +5,7 @@ slug: how-to-raise-your-prices
 title: Raising your prices in January, and the notice to send
 metaTitle: Raising your prices in January, and the notice to send | BKRDY
 description: When to raise your prices, how much, who goes first, what regulars get, and the price increase notice to send clients before January.
-date: 2026-12-18
+date: 2026-12-22
 pillar: money
 keywords: price increase notice salon, salon price increase letter, how to charge for my services, how to price your services as a freelancer
 photoTerms: esthetician performing facial on client in spa room | lash artist applying extensions to client in studio | barber finishing fade on client in barbershop

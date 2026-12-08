@@ -5,9 +5,13 @@ slug: vagaro-vs-fresha
 title: Vagaro vs Fresha: fees, the marketplace and who each suits
 metaTitle: Vagaro vs Fresha: fees, the marketplace and who each suits | BKRDY
 description: Vagaro or Fresha: how each one makes its money, what the marketplace gives and takes, how deep each goes, and when neither is the right answer.
-date: 2026-12-08
+date: 2026-12-09
 pillar: switching
 keywords: vagaro vs fresha, compare vagaro and fresha on fees marketplace and feature depth
+photo: vagaro-vs-fresha
+photoAlt: A hairstylist cutting a client's hair in a bright salon with round mirrors
+photoCredit: Kampus Production
+photoCreditUrl: https://www.pexels.com/photo/woman-cutting-the-hair-of-an-elderly-woman-8834071/
 photoTerms: hair stylist cutting client hair salon natural light | braider braiding client hair home studio | barber shop front desk client paying
 status: draft
 ---

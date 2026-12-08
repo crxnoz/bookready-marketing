@@ -5,7 +5,7 @@ slug: appointment-drops
 title: Appointment drops: releasing your calendar in batches
 metaTitle: Appointment drops: releasing your calendar in batches | BKRDY
 description: Appointment drops open a batch of dates on a set day. Who they suit, what they do to your regulars, how to announce one, and the honest trade-off.
-date: 2026-12-21
+date: 2026-12-23
 pillar: the-week
 keywords: appointment drops, booking drops
 photoTerms: nail artist painting detailed nail art on client | barber lining up client hairline with clippers | massage therapist working on client shoulders in calm studio

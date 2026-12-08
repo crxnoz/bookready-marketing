@@ -5,7 +5,7 @@ slug: tell-clients-you-are-moving
 title: How to tell clients you are leaving a salon
 metaTitle: How to tell clients you are leaving a salon | BKRDY
 description: How to tell clients you are leaving a salon or moving chairs: read your agreement, tell the owner first, then what to say, when, and what not to do.
-date: 2026-12-16
+date: 2026-12-18
 pillar: going-solo
 keywords: how to tell clients you are leaving a salon, how to tell clients you are moving salons
 photoTerms: hair stylist talking with client in the salon mirror | barber shaking hands with client at the shop door | massage therapist greeting client at studio entrance

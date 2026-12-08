@@ -5,7 +5,7 @@ slug: about-page-for-beauty-pros
 title: About me for a hairstylist: the five sentences to write
 metaTitle: About me for a hairstylist: the five sentences to write | BKRDY
 description: What a new client checks on your about section, the five sentences that answer it, and what to cut. A fill-in template for stylists and lash artists.
-date: 2026-12-22
+date: 2026-12-24
 pillar: your-site
 keywords: about page for salon, about me for hairstylist
 photoTerms: hair colorist smiling with client during color appointment | lash artist portrait in a home lash studio | brow specialist talking with new client before service

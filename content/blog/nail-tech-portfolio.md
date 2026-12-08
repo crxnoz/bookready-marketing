@@ -5,7 +5,7 @@ slug: nail-tech-portfolio
 title: A nail tech portfolio that gets you booked
 metaTitle: A nail tech portfolio that gets you booked | BKRDY
 description: What to put in a nail tech portfolio, how many sets to show, where to keep it, how to build one before you have clients, and examples of how to arrange it.
-date: 2027-01-04
+date: 2027-01-06
 pillar: your-site
 keywords: nail tech portfolio, nail tech portfolio examples, nail technician for beginners
 photoTerms: nail artist showing finished manicure to client | close up of gel nail set on client hands | nail technician working on nail art in bright studio

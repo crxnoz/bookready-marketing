@@ -238,5 +238,37 @@
   "photographerUrl": "https://www.pexels.com/@thefullonmonet",
   "url": "https://www.pexels.com/photo/capturing-lifestyle-moments-smartphone-photography-28994653/",
   "added": "2026-12-01"
+ },
+ "taking-time-off": {
+  "source": "pexels",
+  "id": "6628817",
+  "photographer": "KoolShooters",
+  "photographerUrl": "https://www.pexels.com/@koolshooters",
+  "url": "https://www.pexels.com/photo/photo-of-women-talking-in-a-massage-room-6628817/",
+  "added": "2026-12-08"
+ },
+ "vagaro-vs-fresha": {
+  "source": "pexels",
+  "id": "8834071",
+  "photographer": "Kampus Production",
+  "photographerUrl": "https://www.pexels.com/@kampus",
+  "url": "https://www.pexels.com/photo/woman-cutting-the-hair-of-an-elderly-woman-8834071/",
+  "added": "2026-12-08"
+ },
+ "styleseat-app": {
+  "source": "pexels",
+  "id": "8834078",
+  "photographer": "Kampus Production",
+  "photographerUrl": "https://www.pexels.com/@kampus",
+  "url": "https://www.pexels.com/photo/woman-in-a-hair-salon-8834078/",
+  "added": "2026-12-08"
+ },
+ "how-to-price-nails-as-a-beginner": {
+  "source": "pexels",
+  "id": "5484946",
+  "photographer": "Felix Adams",
+  "photographerUrl": "https://www.pexels.com/@felix-adams-2546767",
+  "url": "https://www.pexels.com/photo/close-up-of-a-woman-getting-a-manicure-5484946/",
+  "added": "2026-12-08"
  }
 }

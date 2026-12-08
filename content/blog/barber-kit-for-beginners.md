@@ -5,7 +5,7 @@ slug: barber-kit-for-beginners
 title: "Barber kit for beginners: what to buy first"
 metaTitle: "Barber kit for beginners: what to buy first | BKRDY"
 description: A barber kit for beginners, in the order to buy it: clippers, a trimmer, guards, shears and combs, a razor, sanitation, and what can wait.
-date: 2027-01-01
+date: 2027-01-05
 pillar: going-solo
 keywords: barber kit for beginners, best barber kit for beginners, barber starter kit for beginners, barber tips for beginners
 photoTerms: barber tools laid out on station counter | barber cleaning clippers at station | young barber cutting client hair with clippers

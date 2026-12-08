@@ -5,7 +5,7 @@ slug: service-menu-descriptions
 title: Salon service menu descriptions clients can choose from
 metaTitle: Salon service menu descriptions clients can choose from | BKRDY
 description: How to name and describe each service on your salon menu so clients pick the right one first time, with a template plus a lash and a barber example.
-date: 2026-12-11
+date: 2026-12-15
 pillar: your-site
 keywords: salon service menu, service descriptions for salon
 photoTerms: lash artist applying eyelash extensions to relaxed client | barber giving client a skin fade in barbershop | hair colorist applying balayage to client hair

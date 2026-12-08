@@ -5,11 +5,15 @@ slug: taking-time-off
 title: How to take a week off without losing clients
 metaTitle: How to take a week off without losing clients | BKRDY
 description: How to take a week off without losing clients: close the dates early, move anyone booked, tell regulars when to rebook, and fill your return week first.
-date: 2026-12-07
+date: 2026-12-08
 pillar: the-week
 keywords: how to take time off as a hairstylist, vacation as a beauty professional
+photo: taking-time-off
+photoAlt: A massage therapist talking with a client in a bright treatment room before a session
+photoCredit: KoolShooters
+photoCreditUrl: https://www.pexels.com/photo/photo-of-women-talking-in-a-massage-room-6628817/
 photoTerms: massage therapist talking with client before a session | nail technician filing client nails at a manicure desk | hair stylist washing client hair at the basin
-status: draft
+status: published
 ---
 
 You can take a week off without losing clients. The clients who drift during a vacation are almost never lost to the vacation itself. They are lost to the surprise: the regular who tried to book, found nothing, assumed you had gone, and booked somebody else.

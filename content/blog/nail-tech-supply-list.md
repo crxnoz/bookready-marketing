@@ -5,7 +5,7 @@ slug: nail-tech-supply-list
 title: "Nail tech supply list for beginners: what to buy first"
 metaTitle: "Nail tech supply list for beginners: what to buy first | BKRDY"
 description: A nail tech supply list for beginners, in the order to buy it: sanitation, prep tools, one product system, a lamp, finishing, and what can wait.
-date: 2027-01-06
+date: 2027-01-08
 pillar: going-solo
 keywords: nail tech supply list, nail tech kit for beginners, how to become a nail tech at home
 photoTerms: nail technician organizing polish and tools at station | nail tools laid out on manicure table | nail tech setting up home nail studio

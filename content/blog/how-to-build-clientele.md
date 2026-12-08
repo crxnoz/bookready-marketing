@@ -5,7 +5,7 @@ slug: how-to-build-clientele
 title: How to build a clientele as a new stylist
 metaTitle: How to build a clientele as a new stylist | BKRDY
 description: How to build a clientele as a new hairstylist or barber: start with people you know, rebook before they leave, ask for referrals, use one link.
-date: 2026-12-29
+date: 2026-12-31
 pillar: going-solo
 keywords: how to build clientele, how to build a clientele as a hairstylist, how to build clients as a hairstylist, how to get clients as a hairstylist, how to gain clients as a hairstylist, how to get more clients as a hairdresser
 photoTerms: young hairstylist cutting client hair in small salon | new barber talking with client in chair | hairstylist smiling with client at mirror after haircut

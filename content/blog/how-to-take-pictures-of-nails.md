@@ -5,7 +5,7 @@ slug: how-to-take-pictures-of-nails
 title: How to take pictures of nails that book clients
 metaTitle: How to take pictures of nails that book clients | BKRDY
 description: How to take pictures of nails on your phone: window light, a plain background, three hand poses, the right settings, and a caption that books.
-date: 2026-12-30
+date: 2027-01-01
 pillar: your-site
 keywords: how to take pictures of nails, how to take pictures of your nails
 photoTerms: nail technician photographing client manicure with phone | manicured hands on plain background natural light | nail artist taking photo of nail art in studio

@@ -5,7 +5,7 @@ slug: lash-models
 title: "Lash models: how to find them and what to charge"
 metaTitle: "Lash models: how to find them and what to charge | BKRDY"
 description: How to find lash models as a new lash tech, what to charge them, what they should agree to before the appointment, and when to move them to full price.
-date: 2026-12-31
+date: 2027-01-04
 pillar: going-solo
 keywords: lash models, lash models needed
 photoTerms: lash artist applying eyelash extensions to client in studio | lash technician working on client natural light | eyelash extension appointment in small beauty studio

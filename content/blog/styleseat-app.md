@@ -5,9 +5,13 @@ slug: styleseat-app
 title: The StyleSeat app: what it does for a stylist, and the catch
 metaTitle: The StyleSeat app: what it does for a stylist, and the catch | BKRDY
 description: What the StyleSeat app does for a stylist, how its marketplace fees work in rough terms, who it genuinely suits, and what to check before you rely on it.
-date: 2026-12-09
+date: 2026-12-10
 pillar: switching
 keywords: styleseat app
+photo: styleseat-app
+photoAlt: A hairstylist washing a smiling client's hair at the shampoo bowl
+photoCredit: Kampus Production
+photoCreditUrl: https://www.pexels.com/photo/woman-in-a-hair-salon-8834078/
 photoTerms: hair stylist washing client hair at shampoo bowl | braider doing knotless braids on client in salon | barber lining up client beard with clippers
 status: draft
 ---
