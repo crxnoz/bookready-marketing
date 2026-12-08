@@ -149,6 +149,14 @@ button.day { cursor: pointer; color: var(--ink); }
 .pill--published { background: var(--live-bg); color: var(--live); }
 .card h2 { font: 400 23px/1.2 var(--serif); }
 .cdesc { margin: 0; color: var(--text); }
+.targets { display: grid; gap: 8px; margin: 2px 0 4px; padding: 12px 14px; background: var(--bg); border: 1px solid var(--hair); }
+.targets .lab { margin-top: 4px; }
+.kw { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.kw li { display: grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 10px; align-items: center; font: 500 13.5px/1.4 var(--font); color: var(--ink); }
+.kw .t-vol { font-weight: 600; white-space: nowrap; }
+.kw .t-vol small { color: var(--muted); font-weight: 500; }
+.qs { margin: 0; padding-left: 18px; font: 500 13.5px/1.5 var(--font); color: var(--ink); }
+.targets .pterms span { background: var(--card); }
 .term { font: 500 13.5px/1.55 var(--font); color: var(--muted); margin: 0; }
 .term b { color: var(--ink); font-weight: 600; }
 .note { background: var(--warn-bg); color: var(--warn); padding: 11px 13px; font-size: 15px; margin: 0; white-space: pre-wrap; }
@@ -515,15 +523,42 @@ button.day { cursor: pointer; color: var(--ink); }
     return '<div class="media">' + share + photo + '</div>';
   }
 
+  // What the article targets: the searches with numbers (from every month's
+  // report, newest first), the long phrases from its keywords line that have
+  // no search data, and the questions in its Questions section.
   function keywordLine(p) {
-    var r = (month() || {}).report;
-    var hits = r && r.rows ? r.rows.filter(function (x) { return x.covered && x.covered.key === p.key && x.volume; }) : [];
+    var seen = {}, hits = [];
+    state.months.slice().sort(function (a, b) { return String(b.id).localeCompare(String(a.id)); }).forEach(function (m) {
+      ((m.report && m.report.rows) || []).forEach(function (x) {
+        var t = String(x.term || '').toLowerCase();
+        if (x.covered && x.covered.key === p.key && x.volume && !seen[t]) { seen[t] = 1; hits.push(x); }
+      });
+    });
+    hits.sort(function (a, b) { return b.volume - a.volume; });
+    var phrases = String(p.keywords || '').split(',').map(function (s) { return s.trim(); })
+      .filter(function (s, i, a) { return s && !seen[s.toLowerCase()] && a.indexOf(s) === i; });
+    var qs = [], inQ = false;
+    String(p.body || '').split('\n').forEach(function (line) {
+      if (/^##\s/.test(line)) inQ = /^##\s+(questions|faq)/i.test(line);
+      else if (inQ && /^###\s+/.test(line)) qs.push(line.replace(/^###\s+/, '').trim());
+    });
+    if (!hits.length && !phrases.length && !qs.length) return '';
+    var html = '<div class="targets">';
     if (hits.length) {
-      hits.sort(function (a, b) { return b.volume - a.volume; });
-      return '<p class="term">Searches it answers: ' + hits.slice(0, 3).map(function (x) {
-        return '<b>' + esc(x.term) + '</b> (' + fmt(x.volume) + '/mo)'; }).join(', ') + '</p>';
+      html += '<p class="lab">Keywords it targets</p><ul class="kw">' + hits.map(function (x) {
+        return '<li><span class="t-term">' + esc(x.term) + '</span><span class="num t-vol">' + fmt(x.volume) +
+          '<small> /mo</small></span>' + kd(x.difficulty) + '</li>'; }).join('') + '</ul>';
     }
-    return p.keywords ? '<p class="term">Searches it answers: <b>' + esc(p.keywords) + '</b></p>' : '';
+    if (phrases.length) {
+      html += '<p class="lab">Long phrases</p><div class="pterms">' + phrases.map(function (s) {
+        return '<span>' + esc(s) + '</span>'; }).join('') + '</div>' +
+        (hits.length ? '' : '<p class="pnote">Too specific for search numbers. People type these, or ask an AI assistant, close to word for word.</p>');
+    }
+    if (qs.length) {
+      html += '<p class="lab">Questions it answers</p><ul class="qs">' + qs.map(function (q) {
+        return '<li>' + esc(q) + '</li>'; }).join('') + '</ul>';
+    }
+    return html + '</div>';
   }
 
   // A BabyLoveGrowth article links out to other sites in its backlink exchange.
