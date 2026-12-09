@@ -13,7 +13,7 @@ photoAlt: A hairstylist cutting a client's hair in a bright salon with round mir
 photoCredit: Kampus Production
 photoCreditUrl: https://www.pexels.com/photo/woman-cutting-the-hair-of-an-elderly-woman-8834071/
 photoTerms: hair stylist cutting client hair salon natural light | braider braiding client hair home studio | barber shop front desk client paying
-status: draft
+status: published
 ---
 
 Vagaro and Fresha both put you in front of clients searching for a service nearby, and both want to take your card payments. Where they differ is where they make their money, and that is the comparison that matters. Vagaro charges you to run your business. Fresha has mostly charged you when money moves and when it sends you someone new.

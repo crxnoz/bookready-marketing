@@ -94,6 +94,7 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [Vagaro vs Fresha: fees, the marketplace and who each suits](https://bkrdy.com/blog/vagaro-vs-fresha/): Vagaro or Fresha: how each one makes its money, what the marketplace gives and takes, how deep each goes, and when neither is the right answer.
 - [How to take a week off without losing clients](https://bkrdy.com/blog/taking-time-off/): How to take a week off without losing clients: close the dates early, move anyone booked, tell regulars when to rebook, and fill your return week first.
 - [Going independent: your first 90 days, month by month](https://bkrdy.com/blog/first-90-days-going-independent/): The first ninety days after leaving a salon or booth, month by month: book the clients you have, fill the gaps, then read your numbers and fix one thing.
 - [A refund policy for a salon is really a fix-it policy](https://bkrdy.com/blog/refund-policy-for-salon/): A service cannot be returned, so a salon refund policy is a promise to fix it. The redo window, when money comes back, who decides, and the wording.
@@ -133,5 +134,4 @@ What BKRDY does not have today:
 - [Spa Software for Independent Beauty Studios: 2026 Guide](https://bkrdy.com/blog/spa-software/): Discover the best spa software in 2026! Streamline your beauty studio with integrated booking, payments, and client management, all under your own brand.
 - [What Is a Hairstylist Digital Presence? A 2026 Guide](https://bkrdy.com/blog/what-is-a-hairstylist-digital-presence/): Discover what is a hairstylist digital presence and learn how to build a complete online footprint to attract new clients and boost bookings.
 - [Lash Artist Scheduling Best Practices for 2026](https://bkrdy.com/blog/lash-artist-scheduling-best-practices/): Discover essential lash artist scheduling best practices for 2026. Streamline your booking, enhance client communication, and boost rebooking today!
-- [How to respond to a negative salon review. Acknowledge, take it offline, and never argue in public.](https://bkrdy.com/guides/responding-to-negative-reviews/): A calm framework for responding to negative salon reviews: acknowledge, take it offline, never argue in public. Plus what not to do and when to dispute a fake.
 <!-- blog:end -->
