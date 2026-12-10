@@ -13,7 +13,7 @@ photoAlt: A hairstylist washing a smiling client's hair at the shampoo bowl
 photoCredit: Kampus Production
 photoCreditUrl: https://www.pexels.com/photo/woman-in-a-hair-salon-8834078/
 photoTerms: hair stylist washing client hair at shampoo bowl | braider doing knotless braids on client in salon | barber lining up client beard with clippers
-status: draft
+status: published
 ---
 
 The StyleSeat app does two jobs at once. It is the booking tool a stylist, barber or braider runs their calendar from, and it is a marketplace where clients search for someone nearby and book. You get both whether you want the second one or not, and the second one is where the fees that matter live.
