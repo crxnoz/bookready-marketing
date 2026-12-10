@@ -56,6 +56,8 @@ Your own site is the quiet winner people forget. Verified reviews on your BKRDY 
 
 This is the counterintuitive one, and it frees a lot of owners once it clicks. A salon with 120 reviews at 4.8 outsells one with 12 reviews at a flawless 5.0, every time. And a perfect 5.0 whose newest review is 14 months old reads as dead or fake, not excellent. Buyers are smarter than a single number suggests.
 
+A 2026 look at about 17,900 barbershops in the 25 largest US metro areas found that 83% were rated 4.5 stars or higher, and more than a third sat at 4.9 or above ([SQUIRE, The State of Barbershops 2026](https://getsquire.com/barbershop-trends-insights-report)). When nearly every shop near you has a high average, the average stops telling a client anything. What is left to compare is how many reviews you have and how recent the newest one is.
+
 What people actually trust is the shape of the profile: lots of reviews, recent dates, a believable spread of voices. A wall of glowing feedback with fresh timestamps says "this place is busy and loved right now." A frozen 5.0 with four reviews says "either brand new or hiding something." The average matters far less than the volume and the recency around it.
 
 The trap is that chasing a spotless average makes owners afraid to ask, in case someone leaves a 4. That is exactly backwards. The goal is a steady drip of recent, honest reviews, not a museum piece. This is where automation earns its keep: an [automatic request after the visit](/platform/tools/reviews/) helps keep your most recent review days old instead of years, and the count climbing without you thinking about it. Recency takes care of itself when the ask never stops.
