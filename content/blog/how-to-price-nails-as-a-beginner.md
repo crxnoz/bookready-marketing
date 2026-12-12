@@ -13,7 +13,7 @@ photoAlt: A nail technician painting fine nail art on a client's long nails
 photoCredit: Felix Adams
 photoCreditUrl: https://www.pexels.com/photo/close-up-of-a-woman-getting-a-manicure-5484946/
 photoTerms: young nail technician painting nail art on client | nail tech filing client nails in home studio | manicurist soaking off gel polish for client
-status: draft
+status: published
 ---
 
 A common way to set a first price is to look at the cheapest salon nearby and go a little under it. It feels safe. It can be the most expensive decision of your first year, because that salon is faster, buys product in bulk, and may be pricing to fill chairs rather than to pay anyone well.
