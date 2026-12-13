@@ -1,5 +1,5 @@
-// Run from anywhere: node content/kito-page/build.js. Rebuild after the homepage's Kito demo,
-// cards or "how it works" block changes, so the two pages stay the same.
+// Run from anywhere: node content/kito-page/build.js. Rebuild after editing home-blocks.html: the Kito demo,
+// cards or "how it works" block changes, which left the homepage on 2026-12-13.
 //
 // Builds /kito/index.html for the marketing site, in the live look, from pieces the founder
 // approved on the homepage: the "Try asking Kito" demo, the three cards (the founder cut the
@@ -9,7 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const R = path.join(__dirname, '..', '..').split(path.sep).join('/') + '/';
-const home = fs.readFileSync(R + 'index.html', 'utf8').replace(/\r\n/g, '\n');
+const home = fs.readFileSync(path.join(__dirname, 'home-blocks.html'), 'utf8').replace(/\r\n/g, '\n');
 const free = fs.readFileSync(R + 'free/index.html', 'utf8').replace(/\r\n/g, '\n');
 
 function between(src, start, end, includeStart = true) {
@@ -20,7 +20,7 @@ function between(src, start, end, includeStart = true) {
   return src.slice(includeStart ? a : a + start.length, b);
 }
 
-// From the homepage.
+// From home-blocks.html.
 const demo = between(home, '        <div class="v-wrap" style="position: relative; z-index: 2">', '      </section>').trimEnd();
 const does = between(home, '          <div class="v-trio v-does">', '          <div class="v-how">').trimEnd();
 const how = between(home, '          <div class="v-how">', '        </div>\n      </section>').trimEnd();

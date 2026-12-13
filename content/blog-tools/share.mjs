@@ -49,6 +49,7 @@ const EVENING = new Set(['platform-booking-after-hours', 'blog', '404']);
 let made = 0, pointed = 0;
 for (const rel of pages.sort()) {
   const name = nameOf(rel);
+  if (name === 'home') continue; // its card is images/og/v4/home.jpg, in the new look (2026-12-13)
   const file = join(ROOT, rel);
   let html = readFileSync(file, 'utf8');
   if (!/property="og:image"/.test(html)) continue;
