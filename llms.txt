@@ -17,7 +17,7 @@ Kito, the AI assistant:
 - Kito lives in the owner's editor. He answers questions about the calendar, clients and money in plain words with real names, times and numbers, finds openings, and reports how busy the calendar has been and what sells.
 - He proposes bookings, moves, cancellations, confirming or declining requests and blocking time as a card the owner confirms. Nothing changes until the owner taps Confirm.
 - He reads photos and PDFs the owner attaches. He never talks to clients.
-- In every studio, on every plan: 25 messages a month on Free, 100 on paid plans.
+- In every studio, on every plan: 10 messages a month on Free, 100 on paid plans.
 
 Booking and the calendar:
 - Clients book 24/7 as a guest, no account needed, and cancel or reschedule from the link in their confirmation email inside the windows the owner sets. An optional free client account shows their bookings and receipts in one place.

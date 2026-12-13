@@ -38,7 +38,7 @@ const QUESTIONS = [
   ['Can Kito refund or charge a client?', 'No. He never refunds and never charges a card. He tells you what was paid and what is owed, and he can email a client a link to pay. The decision and the money stay with you.'],
   ['Does Kito talk to my clients?', 'No. Kito works for you, inside your editor and the BKRDY app, and your clients never see him. An email he lines up, like a confirmation or a pay link, is the same one your studio already sends, and it goes out only after you tap.'],
   ['What can Kito see?', 'Your studio’s calendar, menu, site, rules and what each booking cost and still owes. When he looks up a client he gets a first name and a last initial, not their email, phone number, private notes or card.'],
-  ['How many messages do I get?', '25 a month on the Free plan and 100 a month on Solo, Studio and Studio+. A message is one thing you ask him.'],
+  ['How many messages do I get?', '10 a month on the Free plan and 100 a month on Solo, Studio and Studio+. A message is one thing you ask him.'],
 ];
 
 const CAN = [
@@ -202,7 +202,7 @@ ${CAN.map(([label, title, body]) => `            <article class="v-card v-point"
 ${how}
           <div class="v-card v-offer" style="margin-top: 28px">
             <span class="v-offer__tag">On every plan</span>
-            <p><strong>25 messages a month on Free.</strong> 100 a month on Solo, Studio and Studio+. A message is one thing you ask him.</p>
+            <p><strong>10 messages a month on Free.</strong> 100 a month on Solo, Studio and Studio+. A message is one thing you ask him.</p>
           </div>
         </div>
       </section>
