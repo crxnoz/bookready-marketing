@@ -52,4 +52,25 @@
       hold.setAttribute('aria-label', on ? 'Move the rows again' : 'Pause the moving rows');
     });
   }
+
+  // The two menus in the header: hover with a mouse, tap or Enter otherwise.
+  var card = document.querySelector('[data-nav]');
+  if (card) {
+    var btns = [].slice.call(card.querySelectorAll('[data-pop]')), shut, touch = false;
+    var pop = function (b) { return document.getElementById(b.getAttribute('data-pop')); };
+    var show = function (b) { clearTimeout(shut); btns.forEach(function (x) { x.setAttribute('aria-expanded', x === b ? 'true' : 'false'); pop(x).hidden = x !== b; }); };
+    var open = function () { return btns.filter(function (b) { return !pop(b).hidden; })[0]; };
+    card.addEventListener('pointerdown', function (e) { touch = e.pointerType !== 'mouse'; });
+    card.addEventListener('pointerenter', function (e) { clearTimeout(shut); if (e.pointerType === 'mouse') card.querySelectorAll('.d-pop img').forEach(function (i) { i.loading = 'eager'; }); });
+    card.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') shut = setTimeout(show, 220); });
+    btns.forEach(function (b) {
+      b.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show(b); });
+      // With a mouse the menu is already open from the hover, so a click keeps it.
+      b.addEventListener('click', function (e) { show(open() === b && (touch || !e.detail) ? null : b); });
+    });
+    card.querySelectorAll('.d-nav__links > a').forEach(function (a) { a.addEventListener('pointerenter', function () { show(); }); });
+    card.addEventListener('focusout', function (e) { if (e.relatedTarget && !card.contains(e.relatedTarget)) show(); });
+    document.addEventListener('click', function (e) { if (!card.contains(e.target)) show(); });
+    document.addEventListener('keydown', function (e) { var b = e.key === 'Escape' && open(); if (b) { show(); b.focus(); } });
+  }
 })();
