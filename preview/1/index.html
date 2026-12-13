@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Option 1: Daylight</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Plus+Jakarta+Sans:wght@500..700&display=swap" />
+    <style>
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; -webkit-font-smoothing: antialiased; }
+img, svg, video { display: block; max-width: 100%; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; } ul { padding: 0; list-style: none; }
+a { color: inherit; } button { font: inherit; color: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
+.wrap { width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); }
+.pp { position: absolute; right: 16px; bottom: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; display: grid; place-items: center; background: rgba(20, 28, 42, .78); color: #fff; }
+.bar { display: block; height: 3px; overflow: hidden; margin-bottom: 14px; } .bar i { display: block; height: 100%; transform: scaleX(0); transform-origin: left; }
+
+:root { --ink: #1F2A3C; --ink2: #4A4F5C; --mut: #66625C; --terra: #B4532F; --paper: #F7F6F3; --line: rgba(31,42,60,.1); --r: 28px; }
+body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--ink); background: #fff; font-size: 18px; line-height: 1.55; font-weight: 500; }
+.h1, .h2, .name, .big { font-family: Fraunces, Georgia, serif; font-weight: 400; letter-spacing: -.02em; text-wrap: balance; }
+.h1 { font-size: clamp(46px, 7vw, 104px); line-height: .99; } .h2 { font-size: clamp(38px, 4.8vw, 70px); line-height: 1.04; }
+.dot { color: var(--terra); } .sub { font-size: clamp(18px, 1.5vw, 21px); color: var(--ink2); max-width: 46ch; text-wrap: pretty; }
+.btn { display: inline-flex; align-items: center; gap: 14px; min-height: 56px; padding: 6px 8px 6px 26px; border-radius: 99px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; font-size: 17px; border: 0; } .btn i { width: 42px; height: 42px; border-radius: 50%; background: var(--terra); display: grid; place-items: center; transition: transform .2s; } .btn:hover i { transform: translateX(3px); }
+.btn.ghost { background: #fff; color: var(--ink); padding: 6px 26px; } .btn.sm { min-height: 46px; padding: 4px 22px; font-size: 16px; }
+:focus-visible { outline: 3px solid var(--terra); outline-offset: 3px; }
+header { position: absolute; left: 0; right: 0; top: 0; z-index: 5; } .nav { display: flex; align-items: center; gap: 34px; min-height: 88px; } .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 700; font-size: 22px; letter-spacing: -.02em; } .nav nav { display: flex; gap: 28px; font-size: 17px; } .nav nav a, .login { text-decoration: none; padding: 10px 0; } .right { margin-left: auto; display: flex; align-items: center; gap: 22px; }
+.hero { position: relative; padding: clamp(120px, 11vw, 168px) 0 0; background: linear-gradient(#F7E3D6, #FBEFE4 46%, #FBEFE4); text-align: center; }
+.hero .art { position: absolute; left: 0; right: 0; bottom: 0; height: 56%; background: url(/images/demo/v1/dawn.webp) center bottom / cover; -webkit-mask-image: linear-gradient(transparent, #000 34%); mask-image: linear-gradient(transparent, #000 34%); }
+.hero .wrap { position: relative; } .hero .sub { margin: 26px auto 0; } .ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 32px; } .fine { margin-top: 18px; font-size: 16px; color: var(--ink2); }
+.screen { position: relative; margin: clamp(40px, 4.4vw, 64px) auto 0; max-width: 1240px; border-radius: 22px; overflow: hidden; background: #fff; box-shadow: 0 0 0 8px rgba(255,255,255,.5), 0 40px 90px -30px rgba(31,42,60,.5); } .screen video { width: 100%; height: auto; aspect-ratio: 1600 / 1000; object-fit: cover; }
+.hero .spacer { height: clamp(48px, 6vw, 90px); }
+.tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; padding: 34px 0 0; } .tabs button { text-align: left; background: none; border: 0; padding: 0; font-size: 16px; line-height: 1.45; color: var(--mut); } .tabs strong { display: block; font-size: 18px; color: var(--ink); margin-bottom: 4px; font-weight: 600; } .tabs .bar { background: var(--line); border-radius: 3px; } .tabs .bar i { background: var(--terra); } .tabs button > span:last-child { transition: opacity .2s; } .tabs button[aria-pressed="false"] > span:last-child { opacity: .75; }
+.sec { padding: clamp(80px, 9vw, 136px) 0; }
+.stage { --tint: #F0CFD5; background: var(--tint); transition: background-color .6s; padding: clamp(64px, 6vw, 96px) 0; } .stage .grid { display: grid; grid-template-columns: minmax(250px, .62fr) minmax(0, 2fr); gap: clamp(28px, 4vw, 64px); align-items: center; margin-top: 48px; }
+.stage .top { display: flex; flex-wrap: wrap; gap: 16px 48px; justify-content: space-between; align-items: end; } .names { display: flex; flex-direction: column; } .names button { display: block; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid rgba(31,42,60,.18); padding: 12px 0; font-size: 16px; line-height: 1.35; } .name { display: block; font-size: 25px; line-height: 1.2; opacity: .5; transition: opacity .2s; } .names small { display: none; font-size: 16px; } .names button[aria-pressed="true"] .name, .names button:hover .name { opacity: 1; } .names button[aria-pressed="true"] small { display: block; }
+.show { position: relative; padding: 0 6% 40px 0; } .browser { border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 40px 80px -34px rgba(31,42,60,.55); } .browser .barx { display: flex; align-items: center; gap: 16px; height: 46px; padding: 0 18px; font-size: 15px; color: var(--mut); border-bottom: 1px solid var(--line); } .browser .barx i { width: 34px; height: 10px; background: radial-gradient(circle at 5px 5px, #D6D2CB 4.5px, transparent 5px) 0 0 / 12px 10px; } .browser img { width: 100%; height: auto; aspect-ratio: 1440 / 900; object-fit: cover; object-position: top; }
+.ph { position: absolute; right: 0; bottom: 0; width: 21%; border: 6px solid #11151d; border-radius: 30px; overflow: hidden; background: #11151d; box-shadow: 0 30px 60px -20px rgba(31,42,60,.6); } .ph img { width: 100%; height: auto; aspect-ratio: 390 / 800; object-fit: cover; object-position: top; border-radius: 24px; }
+.rows { display: grid; gap: clamp(72px, 8vw, 120px); } .row { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); gap: clamp(32px, 5vw, 80px); align-items: center; } .row:nth-child(even) > :first-child { order: 2; } .row:nth-child(even) { grid-template-columns: minmax(0, 1.5fr) minmax(0, .8fr); } .row .sub { margin-top: 18px; } .shot { border-radius: var(--r); overflow: hidden; padding: clamp(18px, 2.6vw, 40px) 0 0 clamp(18px, 2.6vw, 40px); } .shot div { overflow: hidden; border-radius: 16px 0 0 0; aspect-ratio: 1.45; box-shadow: 0 20px 60px -20px rgba(31,42,60,.35); } .shot img { width: 100%; height: 100%; object-fit: cover; }
+.people { background: var(--paper); } .pg { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 16px; margin-top: 44px; } .pg a { text-decoration: none; font-weight: 600; } .pg img { width: 100%; height: clamp(280px, 28vw, 420px); object-fit: cover; border-radius: var(--r); margin-bottom: 12px; }
+.plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 44px; } .plan { background: var(--paper); border-radius: var(--r); padding: 28px; display: flex; flex-direction: column; gap: 10px; } .plan:nth-child(2) { background: #F7E3D6; } .plan h3 { font-size: 19px; } .plan .big { font-size: 56px; line-height: 1; } .plan .big small { font: 500 16px 'Plus Jakarta Sans'; letter-spacing: 0; color: var(--mut); } .plan p:last-of-type { flex: 1; font-size: 17px; color: var(--ink2); } .plan a { margin-top: 12px; justify-content: center; border: 1px solid var(--line); } .plan:nth-child(2) a { background: var(--ink); color: #fff; }
+.kito { display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center; background: var(--paper); border-radius: var(--r); padding: 28px 32px; margin-top: 20px; } .kito img { width: 64px; height: 64px; border-radius: 50%; } .kito strong { font-size: 20px; }
+.end { position: relative; background: #16233B url(/images/demo/v1/dusk.webp) center bottom / cover; color: #F8F3EA; padding: clamp(110px, 12vw, 190px) 0; } .end .sub { color: #D5DBE5; margin: 22px 0 34px; } .end .btn { background: #F8F3EA; color: var(--ink); }
+footer { background: #101A2C; color: #C6CEDA; padding: 32px 0; font-size: 16px; } footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; } footer a { text-decoration: none; } footer span { margin-left: auto; }
+@media (max-width: 900px) { .nav nav, .login { display: none; } .nav { min-height: 72px; } .hero { padding-top: 108px; } .screen { margin-inline: -6px; } .screen video { aspect-ratio: 4 / 5; object-position: var(--x, 10%) 0; transition: object-position .5s; }
+.tabs { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin-right: -20px; padding-right: 20px; } .tabs button { flex: 0 0 210px; scroll-snap-align: start; }
+.stage .grid { grid-template-columns: minmax(0, 1fr); margin-top: 28px; } .names { flex-direction: row; overflow-x: auto; margin-right: -20px; gap: 22px; order: 2; position: relative; } .names li { flex: none; } .names button { border: 0; white-space: nowrap; padding: 6px 0; } .names small { display: block !important; opacity: .75; } .show { padding: 0 0 46px; } .ph { width: 28%; border-width: 4px; border-radius: 20px; right: 8px; } .ph img { border-radius: 15px; }
+.row, .row:nth-child(even) { grid-template-columns: minmax(0, 1fr); } .row:nth-child(even) > :first-child { order: 0; } .shot div { aspect-ratio: 1; } .pg, .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pg img { height: 200px; } .plan { padding: 20px; } .plan .big { font-size: 42px; } .plan .btn { padding: 4px 8px; text-align: center; } .kito { grid-template-columns: auto 1fr; } .kito a { grid-column: 1 / -1; } footer span { margin-left: 0; } }
+@media (max-width: 480px) { .plans { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <header><div class="wrap nav"><a class="brand" href="#top"><svg viewBox="0 0 113.99 147.21" width="26" height="34" aria-hidden="true"><path fill="currentColor" d="M101.18,63.83c20.06-13.78,10.57-41.01,10.57-41.01C102.41-.3,77.67,0,77.67,0h-39.13v36.4H0v110.81h57.98s.04,0,.1,0h.65v-.02c5.38-.23,38.12-3.03,38.12-37.13s-36.9-36.58-38.79-36.6V19h19.6c6.89,0,18.11,5.72,18.16,17.4s-10.39,17.33-10.39,17.33c0,0-4.03,1.49-7.03,1.67,0,0,3.41,30.8,35.57,54.93v-25.2s-12.01-15.06-12.81-21.31ZM58.07,92.13s19.53.32,19.53,17.93-18.27,18.13-19.54,18.15H19.53V55.4h19.01v55.4h19.53v-19.01.33Z"/></svg>BKRDY</a><nav aria-label="Main"><a href="#sites">Websites</a><a href="#studio">The studio</a><a href="#pricing">Pricing</a><a href="/blog/">Blog</a></nav><div class="right"><a class="login" href="https://app.bkrdy.me/login">Log in</a><a class="btn sm" href="https://app.bkrdy.me/register?ref=home-nav">Start free</a></div></div></header>
+    <main id="top">
+      <section class="hero"><div class="art" aria-hidden="true"></div>
+        <div class="wrap">
+          <h1 class="h1">Beauty is your side.<br>Business is ours<span class="dot">.</span></h1>
+          <p class="sub">A beautiful website your clients can book on, and one studio behind it for your calendar, clients and money.</p>
+          <div class="ctas"><a class="btn" href="https://app.bkrdy.me/register?ref=home-hero">Start for free <i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="btn ghost" href="#sites">See the websites</a></div>
+          <p class="fine">Free plan forever. No card needed. 0% commission.</p>
+          <div class="screen" data-demo>
+            <video muted loop playsinline preload="metadata" poster="/images/demo/v1/poster.webp" width="1600" height="1000" aria-label="A recording of the BKRDY dashboard: the day, approving a booking, restyling the website, a client’s profile and the money">
+              <source src="/images/demo/v1/demo-960.mp4" type="video/mp4" media="(max-width: 700px)" /><source src="/images/demo/v1/demo.mp4" type="video/mp4" />
+            </video>
+            <button type="button" class="pp" data-pp aria-label="Pause the video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path data-i-pause d="M6 4h4v16H6zM14 4h4v16h-4z"/><path data-i-play d="M7 4l13 8-13 8z" hidden/></svg></button>
+          </div>
+          <div class="spacer"></div>
+        </div>
+      </section>
+      <div class="wrap"><div class="tabs" role="group" aria-label="Jump to a part of the video">
+            <button type="button" data-ch="0" data-x="10" aria-pressed="true"><span class="bar" aria-hidden="true"><i></i></span><strong>Your day</strong><span>Who is in the chair, who is next, what needs you.</span></button>
+            <button type="button" data-ch="6.4" data-x="24" aria-pressed="false"><span class="bar" aria-hidden="true"><i></i></span><strong>Your calendar</strong><span>A client asks for 2:15. One tap and it’s booked.</span></button>
+            <button type="button" data-ch="14.3" data-x="62" aria-pressed="false"><span class="bar" aria-hidden="true"><i></i></span><strong>Your website</strong><span>Change the color and watch your site change with it.</span></button>
+            <button type="button" data-ch="27.1" data-x="100" aria-pressed="false"><span class="bar" aria-hidden="true"><i></i></span><strong>Your clients</strong><span>Every visit, with a photo of the last set.</span></button>
+            <button type="button" data-ch="32.7" data-x="30" aria-pressed="false"><span class="bar" aria-hidden="true"><i></i></span><strong>Your money</strong><span>What came in, what’s still owed. 0% commission.</span></button>
+          </div></div>
+      <section class="sec" id="studio" style="padding-top: clamp(72px, 8vw, 120px)"><div class="wrap rows">
+        <div class="row"><div><h2 class="h2">Say yes with your hands full<span class="dot">.</span></h2><p class="sub">Requests land on the day they’re for. Approve one and it turns into a booking, with the confirmation already on its way.</p></div><div class="shot" style="background: #E1E9DA"><div><img src="/images/demo/v1/calendar-1600.webp" srcset="/images/demo/v1/calendar-900.webp 900w, /images/demo/v1/calendar-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="The BKRDY calendar with three artists, and a booking open beside it" width="1600" height="1000" loading="lazy" style="object-position: 42% 60%" /></div></div></div>
+        <div class="row"><div><h2 class="h2">Remember every client<span class="dot">.</span></h2><p class="sub">What she had, when she was in, what she tipped, and a photo of the last service, so “same as last time” is easy.</p></div><div class="shot" style="background: #E3EAF0"><div><img src="/images/demo/v1/clients-1600.webp" srcset="/images/demo/v1/clients-900.webp 900w, /images/demo/v1/clients-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="A client’s profile in BKRDY with her visits and the photo of her last service" width="1600" height="1000" loading="lazy" style="object-position: 100% 30%" /></div></div></div>
+        <div class="row"><div><h2 class="h2">See the money clearly<span class="dot">.</span></h2><p class="sub">Deposits, balances and tips in one place. We take 0% of it.</p></div><div class="shot" style="background: #F5E9C8"><div><img src="/images/demo/v1/money-1600.webp" srcset="/images/demo/v1/money-900.webp 900w, /images/demo/v1/money-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="The BKRDY payments page: collected, revenue by month and revenue by service" width="1600" height="1000" loading="lazy" style="object-position: 45% 40%" /></div></div></div>
+      </div></section>
+      <section class="stage" id="sites" data-stage><div class="wrap">
+        <div class="top"><h2 class="h2">Which one is you<span class="dot">?</span></h2><p class="sub" style="max-width: 38ch">Fifteen designs, all made for beauty. Add your photos and menu and go live tonight.</p></div>
+        <div class="grid">
+          <ul class="names">
+            <li><button type="button" data-t="petale" data-n="Pétale Atelier" data-c="#F0CFD5" aria-pressed="true"><span class="name">Pétale Atelier</span><small>Bridal beauty</small></button></li>
+            <li><button type="button" data-t="bleeker" data-n="Bleeker Barber Co." data-c="#F1E7B0" aria-pressed="false"><span class="name">Bleeker Barber Co.</span><small>Barber</small></button></li>
+            <li><button type="button" data-t="blushgallery" data-n="Blush Gallery" data-c="#F4D9DC" aria-pressed="false"><span class="name">Blush Gallery</span><small>Lash and nails</small></button></li>
+            <li><button type="button" data-t="inkhouse" data-n="Inkhouse Studio" data-c="#D9D2C7" aria-pressed="false"><span class="name">Inkhouse Studio</span><small>Tattoo</small></button></li>
+            <li><button type="button" data-t="chroma" data-n="Chroma Colour Bar" data-c="#E6D6F2" aria-pressed="false"><span class="name">Chroma Colour Bar</span><small>Hair color</small></button></li>
+            <li><button type="button" data-t="opaline" data-n="Opaline Wellness" data-c="#E5E0D2" aria-pressed="false"><span class="name">Opaline Wellness</span><small>Spa</small></button></li>
+            <li><button type="button" data-t="thefaderoom" data-n="Press Room" data-c="#E5CDEB" aria-pressed="false"><span class="name">Press Room</span><small>Nails and lashes</small></button></li>
+            <li><button type="button" data-t="velvettheory" data-n="Velour" data-c="#E3C6CC" aria-pressed="false"><span class="name">Velour</span><small>Hair color</small></button></li>
+            <li><button type="button" data-t="bottega" data-n="Casa Lucia" data-c="#EFDCCB" aria-pressed="false"><span class="name">Casa Lucia</span><small>Lash and brow</small></button></li>
+          </ul>
+          <div class="show"><div class="browser"><div class="barx"><i aria-hidden="true"></i><span data-cap>Pétale Atelier</span><a data-link href="/templates/petale/" style="margin-left: auto">Open it</a></div><img data-d src="/images/templates/v5/petale.webp" alt="Pétale Atelier, a sample booking site on a computer" width="1200" height="750" /></div><div class="ph"><img data-m src="/images/templates/v5/petale-phone.webp" alt="" width="420" height="909" /></div></div>
+        </div>
+        <p style="margin-top: 28px"><a href="/templates/">See all fifteen</a></p>
+      </div></section>
+      <section class="sec people"><div class="wrap"><h2 class="h2">Made for people who make beauty<span class="dot">.</span></h2><div class="pg"><a href="/for-lash-artists/"><img src="/images/work/v1/hero-lash-1600.webp" alt="A lash artist placing an extension" width="1600" height="1066" loading="lazy" />Lash artists</a><a href="/for-solo-pros/"><img src="/images/work/v1/trade-braids.webp" alt="Hands parting hair for braids" width="560" height="700" loading="lazy" />Braiders</a><a href="/for-barbers/"><img src="/images/work/v1/trade-barber.webp" alt="A barber tapering a client’s hair" width="560" height="700" loading="lazy" />Barbers</a><a href="/for-nail-techs/"><img src="/images/work/v1/trade-nails.webp" alt="A nail tech painting a nail" width="560" height="700" loading="lazy" />Nail techs</a></div></div></section>
+      <section class="sec" id="pricing"><div class="wrap"><h2 class="h2">From Solo to Salon<span class="dot">.</span></h2><div class="plans"><div class="plan"><h3>Free</h3><p class="big">$0 <small>forever</small></p><p>A real booking site, live at no cost.</p><a class="btn sm ghost" href="https://app.bkrdy.me/register?ref=home-pricing">Start free</a></div><div class="plan"><h3>Solo</h3><p class="big">$21 <small>a month</small></p><p>Every design and the full studio for one chair. First month free, card required.</p><a class="btn sm ghost" href="https://app.bkrdy.me/register?ref=home-pricing">Try Solo free</a></div><div class="plan"><h3>Studio</h3><p class="big">$34 <small>a month</small></p><p>Two to six artists, each with their own calendar.</p><a class="btn sm ghost" href="https://app.bkrdy.me/register?ref=home-pricing">Start 7-day trial</a></div><div class="plan"><h3>Studio+</h3><p class="big">$55 <small>a month</small></p><p>Bigger teams, up to twelve artists.</p><a class="btn sm ghost" href="https://app.bkrdy.me/register?ref=home-pricing">Start 7-day trial</a></div></div>
+        <div class="kito"><img src="/images/work/v1/kito-128.webp" alt="Kito, the black cat" width="64" height="64" loading="lazy" /><div><strong>Need a hand? Ask Kito.</strong><br>The assistant inside your studio finds the answer, lines up the change and waits for your yes.</div><a href="/kito/">Meet Kito</a></div></div></section>
+      <section class="end"><div class="wrap"><h2 class="h1" style="max-width: 12ch">Your site, live tonight<span class="dot" style="color: #E59A78">.</span></h2><p class="sub">We handle the business side of beauty.</p><a class="btn" href="https://app.bkrdy.me/register?ref=home-final">Start for free <i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></section>
+    </main>
+    <footer><div class="wrap"><svg viewBox="0 0 113.99 147.21" width="22" height="28" aria-hidden="true"><path fill="currentColor" d="M101.18,63.83c20.06-13.78,10.57-41.01,10.57-41.01C102.41-.3,77.67,0,77.67,0h-39.13v36.4H0v110.81h57.98s.04,0,.1,0h.65v-.02c5.38-.23,38.12-3.03,38.12-37.13s-36.9-36.58-38.79-36.6V19h19.6c6.89,0,18.11,5.72,18.16,17.4s-10.39,17.33-10.39,17.33c0,0-4.03,1.49-7.03,1.67,0,0,3.41,30.8,35.57,54.93v-25.2s-12.01-15.06-12.81-21.31ZM58.07,92.13s19.53.32,19.53,17.93-18.27,18.13-19.54,18.15H19.53V55.4h19.01v55.4h19.53v-19.01.33Z"/></svg><a href="/templates/">Websites</a><a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="https://app.bkrdy.me/help">Help</a><span>© 2026 BKRDY</span></div></footer>
+    <script>
+(function () {
+  var box = document.querySelector('[data-demo]'), v = box.querySelector('video'), pp = box.querySelector('[data-pp]');
+  var tabs = [].slice.call(document.querySelectorAll('[data-ch]')), starts = tabs.map(function (b) { return +b.getAttribute('data-ch'); });
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, held = calm;
+  function icon() { box.querySelector('[data-i-pause]').toggleAttribute('hidden', v.paused); box.querySelector('[data-i-play]').toggleAttribute('hidden', !v.paused); pp.setAttribute('aria-label', v.paused ? 'Play the video' : 'Pause the video'); }
+  function play() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  pp.addEventListener('click', function () { held = !v.paused; if (v.paused) play(); else v.pause(); });
+  v.addEventListener('play', icon); v.addEventListener('pause', icon);
+  tabs.forEach(function (b, i) { b.addEventListener('click', function () { v.currentTime = starts[i] + .05; held = false; play(); }); });
+  new IntersectionObserver(function (e) { if (e[0].isIntersecting) { if (!held) play(); } else v.pause(); }, { threshold: .25 }).observe(box);
+  (function tick() {
+    var t = v.currentTime, d = v.duration || 37, at = 0; starts.forEach(function (s, i) { if (t >= s) at = i; });
+    tabs.forEach(function (b, i) { var on = i === at; if ((b.getAttribute('aria-pressed') === 'true') !== on) { b.setAttribute('aria-pressed', on); if (on) v.style.setProperty('--x', b.getAttribute('data-x') + '%'); }
+      b.querySelector('i').style.transform = 'scaleX(' + (on ? Math.min(1, (t - starts[i]) / ((starts[i + 1] || d) - starts[i])) : i < at ? 1 : 0) + ')'; });
+    requestAnimationFrame(tick);
+  })();
+  icon();
+  // The template stage (option 1): pick a name, the big screen changes.
+  var st = document.querySelector('[data-stage]');
+  if (st) {
+    var bs = [].slice.call(st.querySelectorAll('[data-t]')), d1 = st.querySelector('[data-d]'), d2 = st.querySelector('[data-m]'), cap = st.querySelector('[data-cap]'), link = st.querySelector('[data-link]'), n = 0, timer;
+    var show = function (i) { n = i; var b = bs[i], k = b.getAttribute('data-t'); bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); st.style.setProperty('--tint', b.getAttribute('data-c'));
+      var a = new Image(); a.onload = function () { d1.src = a.src; d1.alt = b.getAttribute('data-n') + ', a sample booking site on a computer'; d2.src = '/images/templates/v5/' + k + '-phone.webp'; d1.animate && !calm && d1.animate([{ opacity: .2 }, { opacity: 1 }], 350); }; a.src = '/images/templates/v5/' + k + '.webp'; cap.textContent = b.getAttribute('data-n'); link.href = '/templates/' + k + '/';
+      if (matchMedia('(max-width: 900px)').matches) b.parentNode.parentNode.scrollTo({ left: b.offsetLeft - 20, behavior: calm ? 'auto' : 'smooth' }); };
+    bs.forEach(function (b, i) { b.addEventListener('click', function () { clearInterval(timer); timer = null; show(i); }); });
+    if (!calm) new IntersectionObserver(function (e) { clearInterval(timer); if (e[0].isIntersecting && timer !== null) timer = setInterval(function () { show((n + 1) % bs.length); }, 3600); }, { threshold: .5 }).observe(st);
+  }
+})();
+</script>
+  </body>
+</html>
