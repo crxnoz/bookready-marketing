@@ -63,8 +63,8 @@ function shell() {
   // The source page marks Pricing as the open link and tags its signup links
   // ref=pricing-*. Re-point both at the section being built.
   const navFor = section => nav[0]
-    .replace(/ aria-current="page"/g, '')
-    .replace(/href="\/blog\/"/g, 'href="/blog/" aria-current="page"')
+    .replace(/ aria-current="page"| data-here/g, '')
+    .replace('data-pop="nav-resources"', 'data-pop="nav-resources" data-here')
     .replace(/ref=pricing-/g, `ref=${section}-`);
   return { navFor, footer: foot[0] };
 }

@@ -148,6 +148,13 @@
       b.addEventListener('click', function (e) { show(open() === b && (touch || !e.detail) ? null : b); });
     });
     card.querySelectorAll('.d-nav__links > a').forEach(function (a) { a.addEventListener('pointerenter', function () { show(); }); });
+    // Tab goes into the menu that is open, and on to the next part after its last link.
+    btns.forEach(function (b) {
+      var links = pop(b).querySelectorAll('a'), last = links[links.length - 1];
+      b.addEventListener('keydown', function (e) { if (e.key === 'Tab' && !e.shiftKey && !pop(b).hidden) { e.preventDefault(); links[0].focus(); } });
+      links[0].addEventListener('keydown', function (e) { if (e.key === 'Tab' && e.shiftKey) { e.preventDefault(); b.focus(); } });
+      last.addEventListener('keydown', function (e) { if (e.key === 'Tab' && !e.shiftKey) { e.preventDefault(); show(); (b.nextElementSibling || card.querySelector('.d-nav__login')).focus(); } });
+    });
     card.addEventListener('focusout', function (e) { if (e.relatedTarget && !card.contains(e.relatedTarget)) show(); });
     document.addEventListener('click', function (e) { if (!card.contains(e.target)) show(); });
     document.addEventListener('keydown', function (e) { var b = e.key === 'Escape' && open(); if (b) { show(); b.focus(); } });
