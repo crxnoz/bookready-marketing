@@ -235,7 +235,7 @@ function hubPage(section, posts, sh) {
 }
 
 // ── the page shell ───────────────────────────────────────────────────────────
-const V = '?v=20261214'; // bump when site.css or site.js changes: the host caches them for an hour
+const V = '?v=20261215'; // bump when site.css or site.js changes: the host caches them for an hour
 
 function page({ title, description, path, og, ogType, ld, body, sh, section, head }) {
   return `<!doctype html>

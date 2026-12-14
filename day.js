@@ -8,23 +8,26 @@
     btn.querySelector('[data-i-play]').toggleAttribute('hidden', !paused);
   }
 
-  var box = document.querySelector('[data-demo]');
-  if (box) {
-    var v = box.querySelector('video'), pp = box.querySelector('[data-pp]');
-    var tabs = [].slice.call(document.querySelectorAll('[data-ch]'));
-    var starts = tabs.map(function (b) { return +b.getAttribute('data-ch'); });
+  // Two recordings of the same five parts: a computer one, and an upright one for phones. CSS shows one of them.
+  var tabs = [].slice.call(document.querySelectorAll('[data-ch]'));
+  var rail = tabs[0] && tabs[0].parentNode, decks = [].map.call(document.querySelectorAll('[data-demo]'), function (box) {
+    var v = box.querySelector('video'), pp = box.querySelector('[data-pp]'), last = -1;
+    var starts = tabs.map(function (b) { return +b.getAttribute(box.classList.contains('d-phone') ? 'data-ch-m' : 'data-ch'); });
     var held = !!(calm || slow), ticking = false;
+    var shown = function () { return box.offsetWidth > 0; };
     var paint = function () { icon(pp, v.paused); pp.setAttribute('aria-label', v.paused ? 'Play the video' : 'Pause the video'); };
     var play = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
     var tick = function () {
-      var t = v.currentTime, end = v.duration || 38, at = 0;
+      var t = v.currentTime, end = v.duration || starts[4] + 6, at = 0;
+      if (!shown()) { v.pause(); ticking = false; return; }
       starts.forEach(function (s, i) { if (t >= s) at = i; });
-      v.style.setProperty('--x', tabs[at].getAttribute('data-x') + '%');
       tabs.forEach(function (b, i) {
         b.setAttribute('aria-pressed', i === at ? 'true' : 'false');
         var part = i < at ? 1 : i > at ? 0 : Math.min(1, (t - starts[i]) / ((starts[i + 1] || end) - starts[i]));
         b.querySelector('i').style.transform = 'scaleX(' + part + ')';
       });
+      // On a phone the row of parts follows the video.
+      if (at !== last) { if (last > -1 && rail.scrollWidth > rail.clientWidth) rail.scrollTo({ left: tabs[at].offsetLeft - tabs[0].offsetLeft, behavior: calm ? 'auto' : 'smooth' }); last = at; }
       if (v.paused) { ticking = false; return; }
       requestAnimationFrame(tick);
     };
@@ -33,12 +36,13 @@
     v.addEventListener('play', function () { paint(); run(); });
     v.addEventListener('pause', paint);
     v.addEventListener('seeked', run);
-    tabs.forEach(function (b, i) { b.addEventListener('click', function () { v.currentTime = starts[i] + 0.05; held = false; play(); }); });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (e) { if (e[0].isIntersecting) { if (!held) play(); } else v.pause(); }, { threshold: 0.2 }).observe(box);
-    } else if (!held) play();
+    } else if (!held && shown()) play();
     paint();
-  }
+    return { shown: shown, go: function (i) { held = false; if (v.readyState) v.currentTime = starts[i] + 0.2; else v.addEventListener('loadedmetadata', function () { v.currentTime = starts[i] + 0.2; }, { once: true }); play(); } };
+  });
+  tabs.forEach(function (b, i) { b.addEventListener('click', function () { decks.forEach(function (d) { if (d.shown()) d.go(i); }); }); });
 
   var lanes = document.querySelector('[data-lanes]');
   if (lanes) {
@@ -52,4 +56,26 @@
       hold.setAttribute('aria-label', on ? 'Move the rows again' : 'Pause the moving rows');
     });
   }
+})();
+
+/* Motion: things below the fold rise as you reach them. Only what is still below the fold is hidden, only with this
+   script running, and never for someone who asked for less motion. The look is in site.css and day.css ("Motion"). */
+(function () {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var one = '.v-head, .v-sec .v-h2, .d-h2, .d-sub, .v-card, .v-tpl, .v-links a, .v-others, .v-table-wrap, .v-prose p, .v-log__group, .v-offer, .v-addon, .v-faq details, .d-faq details, .d-plan, .d-offer, .d-feat, .d-rest, .d-receipt, .d-switch, .d-client, .d-trades li, .d-kito, .d-steps li, .d-row > div:first-child, .d-sites__act, .p-why, .p-why__list li, .p-steps li, .p-plan, .p-card, .v-night__copy > *, .d-end .d-wrap > *, .bq-row, .bq-cta, .bq-fig, .bq-next a';
+  var dev = '.d-dev, .p-why__dev, .d-app__art';
+  var fold = innerHeight * 0.94, seen = new Set(), list = [];
+  var add = function (sel, kind) { document.querySelectorAll(sel).forEach(function (e) {
+    if (seen.has(e) || e.closest('.d-hero, .v-phead, .d-nav, .d-foot') || e.getBoundingClientRect().top < fold) return;
+    for (var p = e.parentElement; p; p = p.parentElement) if (seen.has(p) && kind !== 'dev' && !p.matches('.p-why')) return;
+    seen.add(e); list.push([e, kind]);
+  }); };
+  add('.p-why', 'up'); add(dev, 'dev'); add(one, 'up');
+  var io = new IntersectionObserver(function (es) {
+    var n = 0; es.forEach(function (x) { if (!x.isIntersecting) return; io.unobserve(x.target); x.target.style.setProperty('--d', Math.min(n++ * 0.07, 0.28) + 's'); x.target.classList.add('is-in');
+      x.target.addEventListener('transitionend', function f(e) { if (e.target !== x.target || e.propertyName !== 'transform') return; x.target.removeAttribute('data-in'); x.target.classList.remove('is-in'); x.target.removeEventListener('transitionend', f); }); });
+  }, { rootMargin: '0px', threshold: 0.01 });
+  list.forEach(function (x) { x[0].setAttribute('data-in', x[1]); io.observe(x[0]); });
+  // Yearly or monthly: the prices turn over.
+  document.querySelectorAll('[data-v-cycle]').forEach(function (b) { b.addEventListener('click', function () { document.querySelectorAll('[data-yearly][data-monthly]').forEach(function (e) { e.classList.remove('is-flip'); void e.offsetWidth; e.style.display = 'inline-block'; e.classList.add('is-flip'); }); }); });
 })();

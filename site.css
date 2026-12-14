@@ -839,6 +839,7 @@ button { font: inherit; color: inherit; cursor: pointer; } :where(.d-nav a, .d-f
 .d-btn:hover { background: #2E3D55; } .d-btn--sm { min-height: 46px; padding: 6px 22px; font-size: 16px; }
 .d-btn--go { padding: 6px 7px 6px 26px; } .d-btn i { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--terra); color: #fff; transition: transform .2s; } .d-btn:hover i { transform: translateX(3px); }
 .d-btn--white { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); } .d-btn--white:hover { background: var(--paper); } .d-btn--cream, .d-btn--cream:hover { background: var(--cream); color: var(--ink); }
+.d-dot { display: inline-block; transform-origin: 50% 88%; }
 /* Nav: the card floats over the page, so the header takes no room of its own (64 + 14 above the hero). */
 .d-nav { position: sticky; top: 14px; z-index: 20; height: 64px; margin: 14px 0 -78px; pointer-events: none; }
 .d-nav__card { position: relative; pointer-events: auto; border-radius: 32px; background: #fff; box-shadow: 0 0 0 1px rgba(31, 42, 60, .06), 0 14px 40px -18px rgba(31, 42, 60, .35); } .d-nav__in { display: flex; align-items: center; min-height: 64px; padding: 0 8px; }
@@ -965,3 +966,50 @@ h1, h2, h3, p { text-wrap: pretty; }
 }
 @media (prefers-reduced-motion: reduce) { .d-pop { animation: none; } *, *::before, *::after { transition: none !important; } }
 .v-mini__btns .v-btn, .v-mini__btns span { min-width: 0; height: 44px; padding: 0 10px; font-size: 16px; }
+
+/* ══ Feature pages: devices, color panels, steps on a line, picture cards ══ */
+.v-dev { margin: -14px -5vw -8px 0; } .v-dev img { width: 100%; height: auto; } .v-phead:has(.v-dev) .v-split { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 12px; }
+.p-why { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 88px); padding: clamp(28px, 5vw, 76px); border-radius: 36px; background: var(--tint); } .p-why__side { display: flex; flex-direction: column; } .p-why__dev { position: sticky; top: 110px; margin: 34px 0 0 calc(clamp(28px, 5vw, 76px) * -1.35); } .p-why__dev img { width: 100%; height: auto; max-height: 560px; object-fit: contain; }
+.p-why__list { display: grid; align-content: center; gap: clamp(28px, 3vw, 44px); margin: 0; padding: 0; list-style: none; } .p-why h3, .p-steps h3 { margin: 0; font: 400 clamp(25px, 2.3vw, 33px)/1.14 var(--serif); letter-spacing: -0.015em; } .p-why p { margin: 10px 0 0; font-size: 18px; color: var(--text-2); }
+.p-how { padding-bottom: clamp(64px, 7vw, 108px); } .v-sec.p-how { padding-top: clamp(64px, 7vw, 108px); margin-top: 0; background: var(--ink); color: #fff; } .p-how + .v-sec { padding-top: clamp(56px, 6vw, 92px); }
+.p-steps { position: relative; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: clamp(24px, 3.4vw, 56px); margin: clamp(36px, 4.4vw, 64px) 0 0; padding: 0; list-style: none; } .p-steps li { position: relative; } .p-steps__n { position: relative; z-index: 1; display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border-radius: 50%; background: #F7E3D6; color: #7A3B22; font: 400 30px/1 var(--serif); }
+.p-steps li:not(:last-child)::before { content: ''; position: absolute; left: 62px; right: calc(clamp(24px, 3.4vw, 56px) * -1); height: 2px; margin-top: 30px; background: linear-gradient(90deg, #E59A78, rgba(229, 154, 120, 0.35)); transform-origin: left; } .p-steps p { margin: 10px 0 0; font-size: 18px; color: #C9D1DD; }
+.p-steps--pics li { display: flex; flex-direction: column; } .p-steps--pics li:not(:last-child)::before { top: calc(100% - var(--txt, 0px)); display: none; } .p-steps__pic { display: grid; place-items: center; margin-bottom: 30px; padding: 34px 0 0; border-radius: 28px; background: linear-gradient(170deg, #F7B596, #F7E3D6); overflow: hidden; } .p-steps__pic img { width: auto; height: clamp(320px, 33vw, 470px); margin-bottom: -56px; } .p-steps--pics .p-steps__n { margin-top: -58px; margin-left: 22px; box-shadow: 0 0 0 7px var(--ink); }
+.p-planwrap.v-sec { padding-bottom: 0; } .p-plan { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; padding: clamp(24px, 2.6vw, 36px) clamp(24px, 3vw, 44px); border-radius: 28px; background: #F5E9C8; } .p-plan > div { flex: 1 1 420px; } .p-plan h3 { margin: 0; font: 400 30px/1.15 var(--serif); letter-spacing: -0.015em; } .p-plan p { margin: 6px 0 0; font-size: 18px; }
+.v-sec.p-next { padding-top: clamp(56px, 6vw, 92px); } .p-next__hd { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 36px; } .p-next__all { box-shadow: inset 0 0 0 1px var(--line-2); } .p-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.p-card { position: relative; display: flex; flex-direction: column; min-height: 400px; padding: 28px 28px 26px; border-radius: 28px; background: var(--tint); overflow: hidden; transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; } .p-card__pic { display: grid; flex: 1; place-items: center; min-height: 220px; } .p-card__pic img { width: 100%; height: 230px; object-fit: contain; transition: transform .5s cubic-bezier(.2, .7, .2, 1); } .p-card__txt { margin-top: 18px; padding-right: 66px; } .p-card b { display: block; font: 400 30px/1.12 var(--serif); letter-spacing: -0.015em; } .p-card__txt span { display: block; margin-top: 4px; font-size: 17px; color: var(--text-2); }
+.p-card > i { position: absolute; right: 24px; bottom: 26px; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--ink); color: #fff; transition: background-color .2s, transform .3s; } .p-card:hover { transform: translateY(-6px); box-shadow: 0 34px 60px -34px rgba(31, 42, 60, 0.5); } .p-card:hover > i { background: var(--terra); transform: translateX(4px); } .p-card:hover .p-card__pic img { transform: scale(1.05) translateY(-4px); }
+@media (max-width: 1080px) { .p-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .p-cards > :nth-child(3) { display: none; } }
+@media (max-width: 860px) { .v-phead:has(.v-dev) .v-split { grid-template-columns: minmax(0, 1fr); gap: 26px; } .v-dev { margin: 0 -6vw 0 -2vw; } .p-why { grid-template-columns: minmax(0, 1fr); border-radius: 28px; } .p-why__dev { position: static; margin: 26px -12px 0; } .p-why__dev img { max-height: 380px; } .p-steps { grid-template-columns: minmax(0, 1fr); gap: 34px; } .p-steps:not(.p-steps--pics) li { padding-left: 84px; } .p-steps:not(.p-steps--pics) .p-steps__n { position: absolute; left: 0; top: 0; } .p-steps:not(.p-steps--pics) li:not(:last-child)::before { left: 30px; right: auto; top: 62px; bottom: -34px; width: 2px; height: auto; margin: 0; background: linear-gradient(#E59A78, rgba(229, 154, 120, 0.3)); } .p-steps__pic img { height: 400px; } }
+@media (max-width: 560px) { .p-cards { grid-template-columns: minmax(0, 1fr); } .p-cards > :nth-child(3) { display: flex; } .p-card { min-height: 360px; } .p-plan .v-btn, .p-next__all { width: 100%; } }
+.p-why__lede { max-width: 36ch; } .p-cards--all { gap: 16px; } .p-cards--all > :nth-child(n) { display: flex; } .p-cards--all .p-card__txt span { font-size: 16.5px; } .p-card em { display: inline-block; margin-top: 12px; padding: 5px 12px; border-radius: 99px; background: rgba(255, 255, 255, 0.75); font: 600 15px/1.3 var(--sans, inherit); }
+.v-duo > .v-point { background: #E1E9DA; } .v-duo > .v-point:nth-child(6n + 2) { background: #DFE6EE; } .v-duo > .v-point:nth-child(6n + 3) { background: #F5E9C8; } .v-duo > .v-point:nth-child(6n + 4) { background: #F7E3D6; } .v-duo > .v-point:nth-child(6n + 5) { background: #F3DFE4; } .v-duo > .v-point:nth-child(6n) { background: #E1E9DA; }
+@media (max-width: 560px) { .p-cards--all .p-card { min-height: 0; padding: 18px 22px 22px; } .p-cards--all .p-card__pic { min-height: 150px; } .p-cards--all .p-card__pic img { height: 150px; } .p-cards--all .p-card__txt { margin-top: 10px; } .p-cards--all .p-card > i { right: 18px; bottom: 20px; } }
+
+
+/* ══ Motion (2026-12-14). One feel everywhere: things rise and settle. Nothing hides without site.js, and all of it
+   stops for people who ask their device for less motion. ══ */
+@view-transition { navigation: auto; }
+.d-nav { view-transition-name: site-nav; }
+::view-transition-old(root) { animation: t-out .22s ease-in both; } ::view-transition-new(root) { animation: t-in .5s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes t-out { to { opacity: 0; } } @keyframes t-in { from { opacity: 0; transform: translateY(14px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } } @keyframes settle { from { opacity: 0; transform: translateY(54px) scale(.955); } } @keyframes pop { 0% { transform: scale(0); } 60% { transform: scale(1.45); } 100% { transform: scale(1); } }
+.d-dot { display: inline-block; transform-origin: 50% 88%; }
+@media (prefers-reduced-motion: no-preference) {
+  .d-hero h1, .v-phead h1, .v-hero h1 { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; } .d-hero .d-sub, .v-phead .v-lede, .v-hero .v-lede { animation: rise .8s .09s cubic-bezier(.2, .7, .2, 1) both; } .d-hero .d-ctas, .d-hero .d-fine, .v-phead .v-hero__ctas, .v-phead .v-hero__fine, .v-phead .v-cycle, .v-phead .v-moods, .v-hero .v-hero__ctas, .v-hero .v-hero__fine { animation: rise .8s .17s cubic-bezier(.2, .7, .2, 1) both; }
+  .d-hero .d-dot, .v-phead h1 .d-dot, .v-hero h1 .d-dot { animation: pop .5s .75s cubic-bezier(.2, .7, .2, 1) both; }
+  .d-screen, .d-phone, .v-dev, .v-trade, .v-phone, .v-frame { animation: settle 1.05s .16s cubic-bezier(.16, .8, .24, 1) both; }
+  [data-in] { opacity: 0; transform: translateY(30px); } [data-in].is-in { opacity: 1; transform: none; transition: opacity .55s ease var(--d, 0s), transform .75s cubic-bezier(.16, .8, .24, 1) var(--d, 0s); }
+  [data-in] .d-dot { transform: scale(0); } [data-in].is-in .d-dot { animation: pop .5s calc(var(--d, 0s) + .45s) cubic-bezier(.2, .7, .2, 1) both; }
+  [data-in="dev"] { transform: translateY(70px) scale(.95); } [data-in="dev"].is-in { transform: none; transition-duration: .6s, 1s; }
+  .is-flip { animation: flip .38s cubic-bezier(.2, .7, .2, 1); } @keyframes flip { from { opacity: 0; transform: translateY(.35em); } }
+  @supports (animation-timeline: scroll()) {
+    .d-hero__art { animation: sink linear both; animation-timeline: scroll(); animation-range: 0 900px; } @keyframes sink { to { translate: 0 90px; } }
+    .v-phead::before, .v-hero::before { animation: sink2 linear both; animation-timeline: scroll(); animation-range: 0 800px; } @keyframes sink2 { to { translate: 0 70px; } }
+    .p-why__dev img, .d-dev img { animation: drift linear both; animation-timeline: view(); } @keyframes drift { from { translate: 0 34px; } to { translate: 0 -34px; } }
+    .d-end, .v-night { animation: sundown linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; } @keyframes sundown { from { background-position: 50% 30%; } to { background-position: 50% 100%; } }
+  }
+}
+details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .35s cubic-bezier(.2, .7, .2, 1), opacity .3s, content-visibility .35s allow-discrete; } details[open]::details-content { block-size: auto; opacity: 1; } :root { interpolate-size: allow-keywords; }
+.v-btn svg { transition: transform .22s cubic-bezier(.2, .7, .2, 1); } .v-btn:hover svg, .v-link:hover svg { transform: translateX(4px); } .v-link svg { transition: transform .22s; }
+.v-btn, .d-btn { transition: background-color .18s, transform .18s; } .v-btn:active, .d-btn:active { transform: scale(.975); }

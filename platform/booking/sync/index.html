@@ -27,7 +27,7 @@
 
     <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/site.css?v=20261214" />
+    <link rel="stylesheet" href="/site.css?v=20261215" />
 
     <script type="application/ld+json">
       {
@@ -186,87 +186,55 @@
             <p class="v-mono v-hero__fine">On every plan, Free included · 0% commission</p>
           </div>
 
-          <div class="v-real"><img src="/images/product/v1/sync.webp" alt="The calendar feed in BKRDY, ready to copy into a phone’s calendar" width="1400" height="706" fetchpriority="high" style="aspect-ratio: 1400 / 706" /></div>
+          <div class="v-dev"><img src="/images/mockups/v1/sync.webp" srcset="/images/mockups/v1/sync-s.webp 713w, /images/mockups/v1/sync.webp 1426w" sizes="(max-width: 860px) 92vw, 52vw" alt="Calendar sync in BKRDY, on real screens" width="1426" height="964" fetchpriority="high" /></div>
         </div>
       </section>
 
       <!-- ─── What you get ─── -->
       <section class="v-sec">
         <div class="v-wrap">
-          <div class="v-head">
-            <div class="v-head__title">
+          <div class="p-why" style="--tint: #E1E9DA">
+            <div class="p-why__side">
               <h2 class="v-h2">Calendar sync,<br />done properly<span class="d-dot">.</span></h2>
+              <div class="p-why__dev"><img src="/images/mockups/v1/two-sync.webp" srcset="/images/mockups/v1/two-sync-s.webp 492w, /images/mockups/v1/two-sync.webp 984w" sizes="(max-width: 860px) 86vw, 44vw" alt="" width="984" height="1042" loading="lazy" decoding="async" /></div>
             </div>
-            <span></span>
-          </div>
-          <div class="v-duo">
-            <article class="v-card v-point">
-              <p class="v-mono">One link</p>
-              <h3 class="v-h3">Works with the calendar you use.</h3>
-              <p class="v-body">Copy your private feed link from Settings and add it to Google Calendar, Apple Calendar on a Mac or iPhone, or Outlook. Your next 90 days of bookings show up with the service and client name.</p>
-            </article>
-            <article class="v-card v-point">
-              <p class="v-mono">One-way</p>
-              <h3 class="v-h3">Bookings go out, nothing comes in.</h3>
-              <p class="v-body">The feed is read-only. New bookings, moves and cancellations show up when your calendar refreshes, but busy times in your personal calendar don't block booking slots. Block that time in BKRDY instead.</p>
-            </article>
-            <article class="v-card v-point">
-              <p class="v-mono">Private</p>
-              <h3 class="v-h3">Your link, yours to reset.</h3>
-              <p class="v-body">Only someone with the link can see the feed. Reset it anytime and the old link stops working at once, so any calendar still using it has to subscribe again.</p>
-            </article>
-            <article class="v-card v-point">
-              <p class="v-mono">Clients too</p>
-              <h3 class="v-h3">Clients can subscribe as well.</h3>
-              <p class="v-body">Every confirmation email has an add-to-calendar link. Clients with a free client account can also subscribe to their own bookings, so their calendar keeps up when a visit moves.</p>
-            </article>
+            <ul class="p-why__list">
+              <li><h3>Works with the calendar you use.</h3><p>Copy your private feed link from Settings and add it to Google Calendar, Apple Calendar on a Mac or iPhone, or Outlook. Your next 90 days of bookings show up with the service and client name.</p></li>
+              <li><h3>Bookings go out, nothing comes in.</h3><p>The feed is read-only. New bookings, moves and cancellations show up when your calendar refreshes, but busy times in your personal calendar don't block booking slots. Block that time in BKRDY instead.</p></li>
+              <li><h3>Your link, yours to reset.</h3><p>Only someone with the link can see the feed. Reset it anytime and the old link stops working at once, so any calendar still using it has to subscribe again.</p></li>
+              <li><h3>Clients can subscribe as well.</h3><p>Every confirmation email has an add-to-calendar link. Clients with a free client account can also subscribe to their own bookings, so their calendar keeps up when a visit moves.</p></li>
+            </ul>
           </div>
         </div>
       </section>
 
       <!-- ─── How it works ─── -->
-      <section class="v-sec">
+      <section class="v-sec p-how">
         <div class="v-wrap">
-          <div class="v-head">
-            <div class="v-head__title">
-              <h2 class="v-h2">How it works<span class="d-dot">.</span></h2>
-            </div>
-            <span></span>
-          </div>
-          <div class="v-steps">
-            <article class="v-card v-step">
-              <p class="v-step__n">01</p>
-              <h3 class="v-h3">Copy your link.</h3>
-              <p class="v-body">Open Settings, then Integrations, and copy your private calendar feed link. It covers every booking in your studio.</p>
-            </article>
-            <article class="v-card v-step">
-              <p class="v-step__n">02</p>
-              <h3 class="v-h3">Add it to your calendar.</h3>
-              <p class="v-body">In Google Calendar, add a calendar from URL. In Apple Calendar or Outlook, subscribe to it. Paste the link and save.</p>
-            </article>
-            <article class="v-card v-step">
-              <p class="v-step__n">03</p>
-              <h3 class="v-h3">Bookings show up.</h3>
-              <p class="v-body">Your bookings sit beside your own events and update each time your calendar app refreshes the feed. Block personal time in BKRDY.</p>
-            </article>
-          </div>
+          <h2 class="v-h2">How it works<span class="d-dot">.</span></h2>
+          <ol class="p-steps" style="--n: 3">
+            <li><span class="p-steps__n" aria-hidden="true">1</span><h3>Copy your link.</h3><p>Open Settings, then Integrations, and copy your private calendar feed link. It covers every booking in your studio.</p></li>
+            <li><span class="p-steps__n" aria-hidden="true">2</span><h3>Add it to your calendar.</h3><p>In Google Calendar, add a calendar from URL. In Apple Calendar or Outlook, subscribe to it. Paste the link and save.</p></li>
+            <li><span class="p-steps__n" aria-hidden="true">3</span><h3>Bookings show up.</h3><p>Your bookings sit beside your own events and update each time your calendar app refreshes the feed. Block personal time in BKRDY.</p></li>
+          </ol>
         </div>
       </section>
 
-      <!-- ─── Plan and related ─── -->
-      <section class="v-sec">
-        <div class="v-wrap v-more">
-          <article class="v-card v-more__plan">
-            <p class="v-mono v-eyebrow">Plans</p>
-            <h3 class="v-h3">On every plan.</h3>
-            <p class="v-body">On every plan, including Free. BKRDY takes 0% commission on every booking.</p>
-            <a class="v-link" href="/pricing/#compare">Compare plans <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          </article>
-          <nav class="v-links v-more__links" aria-label="Related">
-            <a href="/platform/booking/calendar/"><span>Calendar <span style="color: var(--text-3); font-weight: 500">Your whole day, one screen.</span></span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a href="/platform/tools/notifications/"><span>Reminders <span style="color: var(--text-3); font-weight: 500">Every booking, confirmed and reminded.</span></span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a href="/platform/tools/team/"><span>Team <span style="color: var(--text-3); font-weight: 500">Every artist, one calendar.</span></span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a href="/platform/"><span>Everything in BKRDY</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <!-- ─── Plan ─── -->
+      <section class="v-sec p-planwrap">
+        <div class="v-wrap">
+          <div class="p-plan"><div><h3>On every plan.</h3><p>On every plan, including Free. BKRDY takes 0% commission on every booking.</p></div><a class="v-btn" href="/pricing/#compare">Compare plans <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </section>
+
+      <!-- ─── Goes well with ─── -->
+      <section class="v-sec p-next">
+        <div class="v-wrap">
+          <div class="p-next__hd"><h2 class="v-h2">Goes well with<span class="d-dot">.</span></h2><a class="v-btn v-btn--ghost p-next__all" href="/platform/">See every feature <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <nav class="p-cards" aria-label="Related features">
+            <a class="p-card" href="/platform/booking/calendar/" style="--tint: #E1E9DA"><span class="p-card__pic"><img src="/images/mockups/v1/calendar.webp" srcset="/images/mockups/v1/calendar-s.webp 714w, /images/mockups/v1/calendar.webp 1428w" sizes="(max-width: 860px) 86vw, 30vw" alt="" width="1428" height="964" loading="lazy" decoding="async" /></span><span class="p-card__txt"><b>Calendar</b><span>Your whole day, one screen.</span></span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            <a class="p-card" href="/platform/tools/notifications/" style="--tint: #DFE6EE"><span class="p-card__pic"><img src="/images/mockups/v1/notifications.webp" srcset="/images/mockups/v1/notifications-s.webp 654w, /images/mockups/v1/notifications.webp 1308w" sizes="(max-width: 860px) 86vw, 30vw" alt="" width="1308" height="900" loading="lazy" decoding="async" /></span><span class="p-card__txt"><b>Reminders</b><span>Every booking, confirmed and reminded.</span></span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            <a class="p-card" href="/platform/tools/team/" style="--tint: #DFE6EE"><span class="p-card__pic"><img src="/images/mockups/v1/team.webp" srcset="/images/mockups/v1/team-s.webp 553w, /images/mockups/v1/team.webp 1106w" sizes="(max-width: 860px) 86vw, 30vw" alt="" width="1106" height="874" loading="lazy" decoding="async" /></span><span class="p-card__txt"><b>Team</b><span>Every artist, one calendar.</span></span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
           </nav>
         </div>
       </section>
@@ -386,6 +354,6 @@
 
     <!-- Analytics, signup intent and referral passthrough (shared with every page) -->
     <script src="/nav.js"></script>
-    <script src="/site.js?v=20261214" defer></script>
+    <script src="/site.js?v=20261215" defer></script>
   </body>
 </html>

@@ -27,7 +27,7 @@
 
     <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/site.css?v=20261214" />
+    <link rel="stylesheet" href="/site.css?v=20261215" />
 
     <script type="application/ld+json">
       {
@@ -186,87 +186,55 @@
             <p class="v-mono v-hero__fine">On Studio and Studio+ · 0% commission</p>
           </div>
 
-          <div class="v-real"><img src="/images/product/v1/team.webp" alt="Three artists in BKRDY, and the list clients choose from" width="1400" height="661" fetchpriority="high" style="aspect-ratio: 1400 / 661" /></div>
+          <div class="v-dev"><img src="/images/mockups/v1/team.webp" srcset="/images/mockups/v1/team-s.webp 553w, /images/mockups/v1/team.webp 1106w" sizes="(max-width: 860px) 92vw, 52vw" alt="Team in BKRDY, on real screens" width="1106" height="874" fetchpriority="high" /></div>
         </div>
       </section>
 
       <!-- ─── What you get ─── -->
       <section class="v-sec">
         <div class="v-wrap">
-          <div class="v-head">
-            <div class="v-head__title">
+          <div class="p-why" style="--tint: #DFE6EE">
+            <div class="p-why__side">
               <h2 class="v-h2">Team,<br />done properly<span class="d-dot">.</span></h2>
+              <div class="p-why__dev"><img src="/images/mockups/v1/two-team.webp" srcset="/images/mockups/v1/two-team-s.webp 714w, /images/mockups/v1/two-team.webp 1428w" sizes="(max-width: 860px) 86vw, 44vw" alt="" width="1428" height="964" loading="lazy" decoding="async" /></div>
             </div>
-            <span></span>
-          </div>
-          <div class="v-duo">
-            <article class="v-card v-point">
-              <p class="v-mono">One grid</p>
-              <h3 class="v-h3">Everyone on one calendar.</h3>
-              <p class="v-body">Day, week or list view with each artist in their own column, so you see who is busy and who has room. Booking requests and open stretches show right on the grid too.</p>
-            </article>
-            <article class="v-card v-point">
-              <p class="v-mono">Services</p>
-              <h3 class="v-h3">Who does what.</h3>
-              <p class="v-body">Choose which artists do each service. Clients pick from the artists who do what they booked, or tap Any available staff and get whoever is free at that time.</p>
-            </article>
-            <article class="v-card v-point">
-              <p class="v-mono">Hours</p>
-              <h3 class="v-h3">Their own hours and time off.</h3>
-              <p class="v-body">Each artist keeps their own weekly hours and days off, and the booking site follows them. A week away for one artist leaves everyone else open for booking.</p>
-            </article>
-            <article class="v-card v-point">
-              <p class="v-mono">Logins</p>
-              <h3 class="v-h3">A login for each artist.</h3>
-              <p class="v-body">Send an invite and each artist signs in to see their own schedule and keep their own hours up to date. You see and run the whole studio, and can turn a login off any time.</p>
-            </article>
+            <ul class="p-why__list">
+              <li><h3>Everyone on one calendar.</h3><p>Day, week or list view with each artist in their own column, so you see who is busy and who has room. Booking requests and open stretches show right on the grid too.</p></li>
+              <li><h3>Who does what.</h3><p>Choose which artists do each service. Clients pick from the artists who do what they booked, or tap Any available staff and get whoever is free at that time.</p></li>
+              <li><h3>Their own hours and time off.</h3><p>Each artist keeps their own weekly hours and days off, and the booking site follows them. A week away for one artist leaves everyone else open for booking.</p></li>
+              <li><h3>A login for each artist.</h3><p>Send an invite and each artist signs in to see their own schedule and keep their own hours up to date. You see and run the whole studio, and can turn a login off any time.</p></li>
+            </ul>
           </div>
         </div>
       </section>
 
       <!-- ─── How it works ─── -->
-      <section class="v-sec">
+      <section class="v-sec p-how">
         <div class="v-wrap">
-          <div class="v-head">
-            <div class="v-head__title">
-              <h2 class="v-h2">How it works<span class="d-dot">.</span></h2>
-            </div>
-            <span></span>
-          </div>
-          <div class="v-steps">
-            <article class="v-card v-step">
-              <p class="v-step__n">01</p>
-              <h3 class="v-h3">Add an artist.</h3>
-              <p class="v-body">Enter their name, role, photo and email, then pick the services they do from your menu.</p>
-            </article>
-            <article class="v-card v-step">
-              <p class="v-step__n">02</p>
-              <h3 class="v-h3">Set their hours.</h3>
-              <p class="v-body">Give them a weekly schedule and add any days off. The booking site only offers times they can work.</p>
-            </article>
-            <article class="v-card v-step">
-              <p class="v-step__n">03</p>
-              <h3 class="v-h3">Send their login.</h3>
-              <p class="v-body">They accept the invite and see their own day, while clients can book them by name from your site.</p>
-            </article>
-          </div>
+          <h2 class="v-h2">How it works<span class="d-dot">.</span></h2>
+          <ol class="p-steps" style="--n: 3">
+            <li><span class="p-steps__n" aria-hidden="true">1</span><h3>Add an artist.</h3><p>Enter their name, role, photo and email, then pick the services they do from your menu.</p></li>
+            <li><span class="p-steps__n" aria-hidden="true">2</span><h3>Set their hours.</h3><p>Give them a weekly schedule and add any days off. The booking site only offers times they can work.</p></li>
+            <li><span class="p-steps__n" aria-hidden="true">3</span><h3>Send their login.</h3><p>They accept the invite and see their own day, while clients can book them by name from your site.</p></li>
+          </ol>
         </div>
       </section>
 
-      <!-- ─── Plan and related ─── -->
-      <section class="v-sec">
-        <div class="v-wrap v-more">
-          <article class="v-card v-more__plan">
-            <p class="v-mono v-eyebrow">Plans</p>
-            <h3 class="v-h3">On Studio and Studio+.</h3>
-            <p class="v-body">Studio: up to 6 staff. Studio+: up to 12. Free and Solo have one calendar. BKRDY takes 0% commission on every booking.</p>
-            <a class="v-link" href="/pricing/#compare">Compare plans <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          </article>
-          <nav class="v-links v-more__links" aria-label="Related">
-            <a href="/platform/booking/calendar/"><span>Calendar <span style="color: var(--text-3); font-weight: 500">Your whole day, one screen.</span></span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a href="/platform/tools/analytics/"><span>Analytics <span style="color: var(--text-3); font-weight: 500">Your numbers, in plain words.</span></span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a href="/platform/booking/online/"><span>Online booking <span style="color: var(--text-3); font-weight: 500">Booked while you work.</span></span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a href="/platform/"><span>Everything in BKRDY</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <!-- ─── Plan ─── -->
+      <section class="v-sec p-planwrap">
+        <div class="v-wrap">
+          <div class="p-plan"><div><h3>On Studio and Studio+.</h3><p>Studio: up to 6 staff. Studio+: up to 12. Free and Solo have one calendar. BKRDY takes 0% commission on every booking.</p></div><a class="v-btn" href="/pricing/#compare">Compare plans <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </section>
+
+      <!-- ─── Goes well with ─── -->
+      <section class="v-sec p-next">
+        <div class="v-wrap">
+          <div class="p-next__hd"><h2 class="v-h2">Goes well with<span class="d-dot">.</span></h2><a class="v-btn v-btn--ghost p-next__all" href="/platform/">See every feature <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <nav class="p-cards" aria-label="Related features">
+            <a class="p-card" href="/platform/booking/calendar/" style="--tint: #E1E9DA"><span class="p-card__pic"><img src="/images/mockups/v1/calendar.webp" srcset="/images/mockups/v1/calendar-s.webp 714w, /images/mockups/v1/calendar.webp 1428w" sizes="(max-width: 860px) 86vw, 30vw" alt="" width="1428" height="964" loading="lazy" decoding="async" /></span><span class="p-card__txt"><b>Calendar</b><span>Your whole day, one screen.</span></span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            <a class="p-card" href="/platform/tools/analytics/" style="--tint: #DFE6EE"><span class="p-card__pic"><img src="/images/mockups/v1/analytics.webp" srcset="/images/mockups/v1/analytics-s.webp 745w, /images/mockups/v1/analytics.webp 1490w" sizes="(max-width: 860px) 86vw, 30vw" alt="" width="1490" height="958" loading="lazy" decoding="async" /></span><span class="p-card__txt"><b>Analytics</b><span>Your numbers, in plain words.</span></span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            <a class="p-card" href="/platform/booking/online/" style="--tint: #E1E9DA"><span class="p-card__pic"><img src="/images/mockups/v1/online.webp" srcset="/images/mockups/v1/online-s.webp 669w, /images/mockups/v1/online.webp 1338w" sizes="(max-width: 860px) 86vw, 30vw" alt="" width="1338" height="934" loading="lazy" decoding="async" /></span><span class="p-card__txt"><b>Online booking</b><span>Booked while you work.</span></span><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
           </nav>
         </div>
       </section>
@@ -386,6 +354,6 @@
 
     <!-- Analytics, signup intent and referral passthrough (shared with every page) -->
     <script src="/nav.js"></script>
-    <script src="/site.js?v=20261214" defer></script>
+    <script src="/site.js?v=20261215" defer></script>
   </body>
 </html>
