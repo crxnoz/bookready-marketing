@@ -841,13 +841,13 @@ button { font: inherit; color: inherit; cursor: pointer; } :where(.d-nav a, .d-f
 .d-btn--white { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); } .d-btn--white:hover { background: var(--paper); } .d-btn--cream, .d-btn--cream:hover { background: var(--cream); color: var(--ink); }
 /* Nav: the card floats over the page, so the header takes no room of its own (64 + 14 above the hero). */
 .d-nav { position: sticky; top: 14px; z-index: 20; height: 64px; margin: 14px 0 -78px; pointer-events: none; }
-.d-nav__card { position: relative; pointer-events: auto; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px rgba(31, 42, 60, .06), 0 14px 40px -18px rgba(31, 42, 60, .35); } .d-nav__in { display: flex; align-items: center; min-height: 64px; padding: 0 8px; }
+.d-nav__card { position: relative; pointer-events: auto; border-radius: 32px; background: #fff; box-shadow: 0 0 0 1px rgba(31, 42, 60, .06), 0 14px 40px -18px rgba(31, 42, 60, .35); } .d-nav__in { display: flex; align-items: center; min-height: 64px; padding: 0 8px; }
 .d-logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: 23px; line-height: 1; font-weight: 700; letter-spacing: -.03em; } .d-logo svg { flex: none; width: 44px; height: 44px; } .d-nav .d-logo { gap: 12px; font-size: 21px; } .d-nav .d-logo svg { width: 48px; height: 48px; }
-.d-nav__links { display: flex; gap: 2px; margin: 0 auto; } .d-nav__links > * { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 14px; background: none; font-size: 16px; font-weight: 600; text-decoration: none; } .d-nav__links > :hover, .d-nav__links [aria-expanded=true] { background: var(--paper); }
+.d-nav__links { display: flex; gap: 2px; margin: 0 auto; } .d-nav__links > * { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 99px; background: none; font-size: 16px; font-weight: 600; text-decoration: none; } .d-nav__links > :hover, .d-nav__links [aria-expanded=true] { background: var(--paper); }
 .d-chev { transition: transform .2s; } [aria-expanded=true] .d-chev { transform: rotate(180deg); }
 .d-nav__right { display: flex; align-items: center; gap: 2px; } .d-nav__login { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; font-size: 16px; font-weight: 600; text-decoration: none; } .d-nav__login:hover { color: var(--terra); }
-/* The card's corner is 24 and things sit 8 inside it, so their corners are 16; the arrow sits 5 inside the button, so 11. The logo's 16 is in its SVG. */
-.d-nav .d-btn--go { gap: 12px; min-height: 48px; padding: 5px 5px 5px 20px; border-radius: 16px; white-space: nowrap; } .d-nav .d-btn i { width: 38px; height: 38px; border-radius: 11px; } .d-nav .d-btn i svg { width: 16px; height: 16px; }
+/* Fully round (founder, 2026-12-14): the bar is 64 tall so its corner is 32; the logo and the arrow are circles, the button a pill. The logo's circle is in its SVG. */
+.d-nav .d-btn--go { gap: 12px; min-height: 48px; padding: 5px 5px 5px 20px; border-radius: 99px; white-space: nowrap; } .d-nav .d-btn i { width: 38px; height: 38px; border-radius: 50%; } .d-nav .d-btn i svg { width: 16px; height: 16px; }
 .d-pop { position: absolute; left: 0; right: 0; top: calc(100% + 10px); padding: 20px; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px rgba(31, 42, 60, .06), 0 40px 80px -30px rgba(31, 42, 60, .45); font-size: 16px; animation: d-pop .18s ease-out; } @keyframes d-pop { from { opacity: 0; transform: translateY(-6px); } } .d-pop::before { content: ''; position: absolute; inset: -12px 0 auto; height: 12px; } .d-pop a { text-decoration: none; }
 .d-pop--sites { display: grid; grid-template-columns: repeat(4, 1fr) 220px; gap: 16px; font-weight: 600; } .d-pop img { width: 100%; height: auto; aspect-ratio: 1.45; margin-bottom: 12px; border-radius: 16px; background: var(--paper); object-fit: cover; object-position: top; box-shadow: 0 0 0 1px var(--line); transition: transform .2s; } .d-pop a:hover img { transform: translateY(-3px); }
 .d-pop__all { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; padding: 20px; border-radius: 16px; background: #F7E3D6; font: 400 25px/1.12 Fraunces, Georgia, serif; letter-spacing: -.01em; } .d-pop__all span { font: 600 16px/1.4 'Plus Jakarta Sans', sans-serif; letter-spacing: 0; text-decoration: underline; text-decoration-color: var(--terra); text-decoration-thickness: 2px; text-underline-offset: 5px; }
@@ -920,7 +920,7 @@ h1, h2, h3, p { text-wrap: pretty; }
 .v-group__h .v-h3, .v-typeset strong { font: 400 34px/1.15 var(--serif); letter-spacing: -0.015em; }
 .v-prose p { color: var(--text-2); } .v-log__label { top: 104px; font-size: 17px; }
 
-[data-here], .d-nav [aria-current] { background: var(--paper) !important; }
+[data-here], .d-nav__links [aria-current] { background: var(--paper) !important; } .d-drawer [aria-current] { color: var(--terra); }
 
 /* Templates */
 .v-tpl__img { border-radius: 18px; background: var(--paper); box-shadow: 0 0 0 1px var(--line), 0 24px 50px -34px rgba(31, 42, 60, 0.55); } .v-tpl__img img { aspect-ratio: 1.6; object-position: top; } .v-tpl__name .v-h3 { font-size: 20px; }
