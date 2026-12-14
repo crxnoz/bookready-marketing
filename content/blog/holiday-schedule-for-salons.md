@@ -58,7 +58,7 @@ Want me to hold one for you? Reply with a day and a rough time and I will book i
 
 ## Set the hours on your calendar, not in your head
 
-![A checklist for planning a holiday schedule: close the days first, add a few long days with a limit, give regulars first pick, set the hours on the calendar, post the holiday hours everywhere, and protect the week after.](/images/blog/holiday-schedule-for-salons-plan-night.webp)
+![A checklist for planning a holiday schedule: close the days first, add a few long days with a limit, give regulars first pick, set the hours on the calendar, post the holiday hours everywhere, and protect the week after.](/images/blog/holiday-schedule-for-salons-plan-day.webp)
 
 Whatever booking system you use, the plan only holds if the calendar enforces it. Check each of these:
 

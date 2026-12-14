@@ -62,7 +62,7 @@ Put the same link in your bio, on your new card and in the message itself. A BKR
 
 ## Do and do not
 
-![Two panels: what to do when you tell clients you are leaving a salon, from reading your agreement first to finishing your last appointments well, and what not to do, from posting months ahead to complaining about the old salon.](/images/blog/tell-clients-you-are-moving-announce-night.webp)
+![Two panels: what to do when you tell clients you are leaving a salon, from reading your agreement first to finishing your last appointments well, and what not to do, from posting months ahead to complaining about the old salon.](/images/blog/tell-clients-you-are-moving-announce-day.webp)
 
 Do:
 

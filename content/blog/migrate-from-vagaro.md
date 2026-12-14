@@ -10,7 +10,6 @@ pillar: switching
 keywords: migrate from vagaro, switch from vagaro
 photo: migrate-from-vagaro
 photoAlt: Hair salon interior
-shareCard: migrate-from-vagaro-share-2.jpg
 status: published
 migrated: true
 ---

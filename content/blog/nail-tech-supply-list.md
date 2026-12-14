@@ -20,7 +20,7 @@ Buy one system, learn it well, and add to it once clients are paying.
 Start with sanitation supplies your state board requires, then prep tools, one product system from a single brand line, the lamp that cures it, and finishing products. Add a stable table, a good task light and ventilation. Leave the wall of colors, extra systems and an electric file for later, once you know what your clients book.
 :::
 
-![A checklist of the nail supplies to buy first: sanitation, prep tools, one product system, a lamp that cures it, finishing products, and a station with light and ventilation.](/images/blog/nail-tech-supply-list-first-night.webp)
+![A checklist of the nail supplies to buy first: sanitation, prep tools, one product system, a lamp that cures it, finishing products, and a station with light and ventilation.](/images/blog/nail-tech-supply-list-first-day.webp)
 
 ## Sanitation first
 

@@ -32,7 +32,7 @@ The appointments those cards turn into mostly come in January and February, afte
 
 ## Pick three amounts, not ten
 
-![Five steps to set up gift cards before the holidays: turn them on early, offer three amounts that match real services, decide on expiry first, put the link where gift buyers look, and tell regulars in person.](/images/blog/salon-gift-cards-setup-night.webp)
+![Five steps to set up gift cards before the holidays: turn them on early, offer three amounts that match real services, decide on expiry first, put the link where gift buyers look, and tell regulars in person.](/images/blog/salon-gift-cards-setup-day.webp)
 
 A buyer standing at the choice needs it to be easy. Three amounts is enough, and each should match something real on your menu, so the recipient can book a whole service rather than a fraction of one.
 

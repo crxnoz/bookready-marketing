@@ -20,7 +20,7 @@ All three are fixed before you take the picture, not after.
 Shoot by a window in daylight, on a plain background, with the phone's main lens rather than zoom. Use the same two or three hand poses every time, tap the nails to focus, and lower the exposure if the shine blows out. Keep the polish its true color when you edit, and name the service in the caption so people know what to book.
 :::
 
-![Six steps to take a nail photo that books clients: shoot by a window, use a plain background, pick three poses, use the main lens and tap to focus, keep the true color, and name the service in the caption.](/images/blog/how-to-take-pictures-of-nails-steps-night.webp)
+![Six steps to take a nail photo that books clients: shoot by a window, use a plain background, pick three poses, use the main lens and tap to focus, keep the true color, and name the service in the caption.](/images/blog/how-to-take-pictures-of-nails-steps-day.webp)
 
 ## Light is most of it
 

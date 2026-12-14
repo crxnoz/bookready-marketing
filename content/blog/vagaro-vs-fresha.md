@@ -62,7 +62,7 @@ Neither is bad. They are built at different weights.
 
 ## Who each one genuinely suits
 
-![A comparison of who Vagaro and Fresha each suit: the kind of business, what you want from it, how you pay, and how deep the setup goes.](/images/blog/vagaro-vs-fresha-fit-night.webp)
+![A comparison of who Vagaro and Fresha each suit: the kind of business, what you want from it, how you pay, and how deep the setup goes.](/images/blog/vagaro-vs-fresha-fit-day.webp)
 
 Pick Vagaro if you run a multi-chair salon or spa, you want payroll, retail and classes in one place, and someone at the front desk will learn it properly. The subscription is predictable, and it does not grow with every new client.
 

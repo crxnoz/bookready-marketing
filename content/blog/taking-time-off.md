@@ -62,7 +62,7 @@ Reply with what suits you and I will book it in. Thank you for being so easy to 
 
 ## Set the out-of-office
 
-![A checklist for taking a week off without losing clients: pick the week early, close the dates before anyone books them, move anyone already booked, tell your regulars with a date they can book, set the out-of-office, and book your return week before you go.](/images/blog/taking-time-off-week-off-night.webp)
+![A checklist for taking a week off without losing clients: pick the week early, close the dates before anyone books them, move anyone already booked, tell your regulars with a date they can book, set the out-of-office, and book your return week before you go.](/images/blog/taking-time-off-week-off-day.webp)
 
 People will still message while you are away. Set an automatic reply on your email and, if your phone allows it, on your texts and messages. Keep it short: when you are back, and how to book in the meantime.
 

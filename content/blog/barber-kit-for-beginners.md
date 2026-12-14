@@ -20,7 +20,7 @@ Buy in the order you will use them.
 Start with one good adjustable clipper, a trimmer for lines and edges, a full set of guards, shears and a few combs, and a straight razor that takes single-use blades. Add capes, neck strips, a neck duster and the disinfectant your state board requires. A foil shaver, a second clipper and the extras can wait until you are booked.
 :::
 
-![A checklist of the barber kit to buy first: a clipper, a trimmer, guards, shears and combs, a razor with single-use blades, capes and neck strips, and disinfectant and cleaning.](/images/blog/barber-kit-for-beginners-kit-night.webp)
+![A checklist of the barber kit to buy first: a clipper, a trimmer, guards, shears and combs, a razor with single-use blades, capes and neck strips, and disinfectant and cleaning.](/images/blog/barber-kit-for-beginners-kit-day.webp)
 
 ## The four tools you use on every cut
 

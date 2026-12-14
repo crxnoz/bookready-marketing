@@ -67,7 +67,7 @@ Decide in advance what you offer without thinking (a free redo inside the window
 
 ## Say it in plain words
 
-![A six line salon refund policy: a window to tell you, a free fix, a refund when it cannot be fixed, deposits, products and gift cards.](/images/blog/refund-policy-for-salon-policy-night.webp)
+![A six line salon refund policy: a window to tell you, a free fix, a refund when it cannot be fixed, deposits, products and gift cards.](/images/blog/refund-policy-for-salon-policy-day.webp)
 
 The wording that works is short and starts with the promise, not the restriction. Nobody reads "all sales are final" as fair, even when it is the rule.
 

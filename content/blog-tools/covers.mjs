@@ -1,18 +1,17 @@
-// One share image per article: images/blog/<key>-share.jpg, 1200x630.
+// One share image per article: images/blog/<key>-card.jpg, 1200x630.
 //   SHARP=<path to sharp> node content/blog-tools/covers.mjs [key ...]
 //
 // This is the link preview people see when an article is shared in a WhatsApp
 // group, an Instagram DM, on Facebook or in Google's results, so it is usually
 // the first and sometimes the only BKRDY design a reader meets.
 //
-// The night look of bkrdy.com (card.mjs): the topic and the headline on the dark
-// ground, Kito in one of the site's two paintings on the right. The painting
-// alternates by article, so a run of shares does not look like one repeated
-// image. The headline shrinks until it fits four lines.
+// The Daylight look of bkrdy.com (card.mjs): the topic and the headline on the
+// sunset, over its hills. The sky alternates by article, so a run of shares does
+// not look like one repeated image. The headline shrinks until it fits four lines.
 //
 // Drafts get a share image too, so it is ready the day the article goes live.
 // Hostinger caches images for a year: a published card is never overwritten under
-// the same name (until 2026-11-01 the cards were the cream <key>-og.png).
+// the same name (the night cards, <key>-share.jpg, were used until 2026-12-14).
 import { createRequire } from 'node:module';
 import { readFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
@@ -37,12 +36,12 @@ const posts = files.map(n => frontMatter(readFileSync(join(SRC, n), 'utf8'))[0])
 
 for (const m of posts) {
   if (!m.key) continue;
-  const art = keys.indexOf(m.key) % 2 ? 'evening' : 'dusk';
+  const art = keys.indexOf(m.key) % 2 ? 'dawn' : 'sunset';
   await renderCard(sharp, ROOT, {
     eyebrow: label(m.pillar),
     title: m.title,
     url: `bkrdy.com/${m.section === 'guides' ? 'guides' : 'blog'}`,
     art,
-  }, join(ROOT, 'images', 'blog', m.shareCard || `${m.key}-share.jpg`));
-  console.log(`images/blog/${m.shareCard || `${m.key}-share.jpg`}`);
+  }, join(ROOT, 'images', 'blog', m.shareCard || `${m.key}-card.jpg`));
+  console.log(`images/blog/${m.shareCard || `${m.key}-card.jpg`}`);
 }

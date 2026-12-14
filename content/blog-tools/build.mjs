@@ -18,9 +18,9 @@
 //
 // Nav and footer are lifted at build time from pricing/index.html, a page this
 // script does not own, so the blog's chrome follows the rest of the site
-// without a copy of it living here to go stale. Since the rebrand (2026-10-31)
-// that is the v2 night shell: `header.v-nav` and `footer.v-foot`, styled by
-// /v2.css, which also carries the article (.bq-*) styles.
+// without a copy of it living here to go stale. Since
+// 2026-12-14 that is the Daylight shell: `header.d-nav` and `footer.d-foot`, styled by
+// /site.css, which also carries the article (.bq-*) styles.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -57,8 +57,8 @@ const shortDate = d => { try { return new Date(d + 'T12:00:00Z').toLocaleDateStr
 // ── the site shell ───────────────────────────────────────────────────────────
 function shell() {
   const src = readFileSync(SHELL_SOURCE, 'utf8');
-  const nav = src.match(/[ \t]*<header class="v-nav"[\s\S]*?<\/header>/);
-  const foot = src.match(/[ \t]*<footer class="v-foot"[\s\S]*?<\/footer>/);
+  const nav = src.match(/[ \t]*<header class="d-nav"[\s\S]*?<\/header>/);
+  const foot = src.match(/[ \t]*<footer class="d-foot"[\s\S]*?<\/footer>/);
   if (!nav || !foot) throw new Error(`could not lift the nav and footer out of ${SHELL_SOURCE}`);
   // The source page marks Pricing as the open link and tags its signup links
   // ref=pricing-*. Re-point both at the section being built.
@@ -123,8 +123,8 @@ const withGraphicSrcset = html => html.replace(/<img src="\/images\/blog\/([a-z0
     : all);
 
 function ogImage(p) {
-  const f = `/images/blog/${p.shareCard || `${p.key}-share.jpg`}`;
-  return existsSync(join(ROOT, f.slice(1))) ? ORIGIN + f : `${ORIGIN}/images/og/v2/${p.section === 'guides' ? 'guides' : 'blog'}.jpg`;
+  const f = `/images/blog/${p.shareCard || `${p.key}-card.jpg`}`;
+  return existsSync(join(ROOT, f.slice(1))) ? ORIGIN + f : `${ORIGIN}/images/og/v5/${p.section === 'guides' ? 'guides' : 'blog'}.jpg`;
 }
 
 function articlePage(p, all, sh) {
@@ -211,7 +211,7 @@ function hubPage(section, posts, sh) {
         ${used.map(x => `<button type="button" data-filter="${x.id}" aria-pressed="false">${esc(x.label)}</button>`).join('\n        ')}
       </div>` : ''}
       ${feat ? `<a class="bq-feat" href="${feat.url}" data-pillar="${esc(feat.pillar)}">
-        ${existsSync(join(ROOT, 'images', 'blog', `${feat.key}-share.jpg`)) ? `<img src="/images/blog/${feat.key}-share.jpg" width="1200" height="630" alt="" loading="eager">` : ''}
+        ${existsSync(join(ROOT, 'images', 'blog', `${feat.key}-card.jpg`)) ? `<img src="/images/blog/${feat.key}-card.jpg" width="1200" height="630" alt="" loading="eager">` : ''}
         <em>${esc(PILLAR(feat.pillar).label)} <span aria-hidden="true">·</span> ${shortDate(feat.date)}</em>
         <b>${esc(feat.title)}</b><s>${esc(feat.description)}</s>
       </a>` : '<p class="bq-hub__empty">The first articles are being written.</p>'}
@@ -231,11 +231,11 @@ function hubPage(section, posts, sh) {
       { '@type': 'ListItem', position: 2, name: S.crumb, item: `${ORIGIN}/${S.path}/` }] },
   ];
   return page({ title: `${S.title} | BKRDY`, description: S.lead, path: `/${S.path}/`,
-    og: `${ORIGIN}/images/og/v2/${S.path}.jpg`, ogType: 'website', ld, body, sh, section, head: '' });
+    og: `${ORIGIN}/images/og/v5/${S.path}.jpg`, ogType: 'website', ld, body, sh, section, head: '' });
 }
 
 // ── the page shell ───────────────────────────────────────────────────────────
-const FONTS = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap';
+const V = '?v=20261214'; // bump when site.css or site.js changes: the host caches them for an hour
 
 function page({ title, description, path, og, ogType, ld, body, sh, section, head }) {
   return `<!doctype html>
@@ -247,7 +247,7 @@ function page({ title, description, path, og, ogType, ld, body, sh, section, hea
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="theme-color" content="#08090D" />
+  <meta name="theme-color" content="#FCEADC" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
   <link rel="canonical" href="${ORIGIN}${path}" />
@@ -266,25 +266,24 @@ ${head}
   <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${og}" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="${FONTS}" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="${FONTS}" /></noscript>
-  <link rel="stylesheet" href="/v2.css" />
+  <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/site.css${V}" />
 
 ${ld.map(x => `  <script type="application/ld+json">\n${JSON.stringify(x, null, 2).split('\n').map(l => '  ' + l).join('\n')}\n  </script>`).join('\n')}
 </head>
 <body>
+  <a class="d-skip" href="#main">Skip to the page</a>
 
 ${sh.navFor(section)}
-  <main>
+  <main id="main">
 ${body}
   </main>
 
 ${sh.footer}
 
   <script src="/nav.js"></script>
-  <script src="/v2.js" defer></script>
+  <script src="/site.js${V}" defer></script>
   <script src="/blog.js"></script>
 </body>
 </html>

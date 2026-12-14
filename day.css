@@ -1,5 +1,5 @@
 /* The Daylight homepage (founder, 2026-12-13): the dashboard's own look. Homepage only;
-   every other page still uses v2.css. Fonts are the editor's: Fraunces and Plus Jakarta Sans. */
+   every other page uses site.css. Fonts are the editor's: Fraunces and Plus Jakarta Sans. */
 @font-face { font-family: Fraunces; font-style: normal; font-weight: 400 500; font-display: swap; src: url(/fonts/fraunces-v1-latin.woff2) format('woff2'); }
 @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 500 700; font-display: swap; src: url(/fonts/plus-jakarta-sans-v1-latin.woff2) format('woff2'); }
 :root { --ink: #1F2A3C; --ink2: #4A4F5C; --mut: #66625C; --terra: #B4532F; --paper: #F7F6F3; --cream: #F8F3EA; --line: rgba(31, 42, 60, .12); --r: 28px; --gap: clamp(80px, 9vw, 136px); }

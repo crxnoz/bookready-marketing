@@ -35,7 +35,7 @@ Square changes its prices and what each tier includes, so do not trust a figure 
 
 ## What really decides your monthly cost
 
-![A checklist of what to add up before you pick a Square Appointments plan: the plan, the processing on every payment, your staff count, hardware, deposits and the cost of leaving.](/images/blog/square-appointments-pricing-addup-night.webp)
+![A checklist of what to add up before you pick a Square Appointments plan: the plan, the processing on every payment, your staff count, hardware, deposits and the cost of leaving.](/images/blog/square-appointments-pricing-addup-day.webp)
 
 **Processing on every payment.** This is the big one. Take last month's card takings and apply the processing rate to it. A worked example, with round numbers that are not Square's: say you take $6,000 by card in a month at a rate around three percent. That is about $180, every month, before the plan costs anything. A free plan with that processing is not free; it is a $180 bill with a different name.
 

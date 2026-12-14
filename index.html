@@ -31,7 +31,7 @@
     <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <!-- ?v= because the host caches CSS for an hour. -->
-    <link rel="stylesheet" href="/day.css?v=20261213" />
+    <link rel="stylesheet" href="/day.css?v=20261214" />
     <!-- Which phone, before paint: the line about the iPhone app is for computers only. -->
     <script>(function (u) { var c = document.documentElement.classList; if (/iPhone|iPod/.test(u)) c.add('v-iphone'); else if (/Android/.test(u)) c.add('v-android'); })(navigator.userAgent);</script>
 
@@ -165,7 +165,7 @@
   <body>
     <a class="d-skip" href="#main">Skip to the page</a>
 
-    <!-- ─── Nav: a card that floats over the page (data-v-* hooks are v2.js: the phone menu and the price switch) ─── -->
+    <!-- ─── Nav: a card that floats over the page (data-v-* hooks are site.js: the phone menu and the price switch) ─── -->
     <header class="d-nav" data-v-nav>
       <div class="d-wrap">
         <div class="d-nav__card" data-nav>
@@ -598,7 +598,7 @@
 
     <!-- Analytics, signup intent and referral passthrough (shared with every page) -->
     <script src="/nav.js"></script>
-    <script src="/v2.js" defer></script>
-    <script src="/day.js?v=20261213" defer></script>
+    <script src="/site.js?v=20261214" defer></script>
+    <script src="/day.js?v=20261214" defer></script>
   </body>
 </html>

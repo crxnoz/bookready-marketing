@@ -36,7 +36,7 @@ Over a day of eight cuts on the 30 minute step, that is two hours in fifteen min
 
 ## Short steps: full days, scattered gaps
 
-![A comparison of a 15 minute interval and a 30 minute interval: what each suits, what it does to the day, the gaps it leaves, and what it costs.](/images/blog/booking-time-slot-intervals-interval-night.webp)
+![A comparison of a 15 minute interval and a 30 minute interval: what each suits, what it does to the day, the gaps it leaves, and what it costs.](/images/blog/booking-time-slot-intervals-interval-day.webp)
 
 A 15 minute interval lets a booking start right where the last one ends, which is why it suits menus with uneven lengths: a 45 minute fill, a 75 minute set, a 20 minute brow tidy. Nothing has to round up.
 

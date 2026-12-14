@@ -35,8 +35,8 @@ One common misconception is that building a digital presence means chasing follo
 ## Table of Contents
 
 - [Why your digital presence directly affects how full your books are](#why-your-digital-presence-directly-affects-how-full-your-books-are)
-- [Key components of a hairstylist’s digital presence and how they work together](#key-components-of-a-hairstylists-digital-presence-and-how-they-work-together)
-- [How to build your salon’s digital presence step by step](#how-to-build-your-salons-digital-presence-step-by-step)
+- [Key components of a hairstylist’s digital presence and how they work together](#key-components-of-a-hairstylist-s-digital-presence-and-how-they-work-together)
+- [How to build your salon’s digital presence step by step](#how-to-build-your-salon-s-digital-presence-step-by-step)
 - [Why brand consistency across every platform is what converts browsers into clients](#why-brand-consistency-across-every-platform-is-what-converts-browsers-into-clients)
 - [Key Takeaways](#key-takeaways)
 

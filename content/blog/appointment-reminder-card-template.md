@@ -28,7 +28,7 @@ This is not a guide to reminder messages. Those have their own [appointment remi
 
 ## What goes on the card
 
-![The wording for an appointment reminder card: the date and time, the service, how to change it, the policy in one line, and your booking link.](/images/blog/appointment-reminder-card-template-card-night.webp)
+![The wording for an appointment reminder card: the date and time, the service, how to change it, the policy in one line, and your booking link.](/images/blog/appointment-reminder-card-template-card-day.webp)
 
 Six lines, in the order the client reads them.
 

@@ -33,7 +33,7 @@ Save the link somewhere you can paste it in two taps: a note on your phone, a te
 
 ## Ask every client, the same way
 
-![Two lists of Google's rules for reviews: what to do, such as asking every client the same way and answering every review, and what never to do, such as offering incentives or asking how they felt first.](/images/blog/google-reviews-for-hair-salon-rules-night.webp)
+![Two lists of Google's rules for reviews: what to do, such as asking every client the same way and answering every review, and what never to do, such as offering incentives or asking how they felt first.](/images/blog/google-reviews-for-hair-salon-rules-day.webp)
 
 The rule that matters most is the one people break without meaning to: you ask everyone, not only the clients who seemed thrilled. Asking only the happy ones is selective solicitation, and Google treats it as against its policy even if every review it produces is genuine.
 

@@ -24,7 +24,7 @@ Most deposit trouble comes from doing it the other way round: switching on a car
 To set up deposit payments for appointments, pick flat or percent and the amount, write a one-paragraph deposit policy, decide what happens when a client cancels inside and outside your window, connect a payment processor in your own name, make clients see and agree to the policy before they pay, and book yourself once to test it. The rule comes first and the software second.
 :::
 
-![Six steps for setting up deposits, from picking flat or percent and the amount to booking yourself as a test.](/images/blog/set-up-deposit-payments-setup-night.webp)
+![Six steps for setting up deposits, from picking flat or percent and the amount to booking yourself as a test.](/images/blog/set-up-deposit-payments-setup-day.webp)
 
 If you want to know what happens to the money once it moves, that is covered in [how deposits work for appointments](/blog/how-deposits-work-for-appointments/). This one is the setup.
 

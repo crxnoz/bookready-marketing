@@ -43,7 +43,7 @@ If you came from a booth, you already did much of this. If you came from commiss
 
 ## Month two: fill the gaps
 
-![The first ninety days of going independent in four steps: before day one, sort out what is yours; month one, book the clients you have; month two, fill the gaps; month three, look at the numbers and fix one thing.](/images/blog/first-90-days-going-independent-months-night.webp)
+![The first ninety days of going independent in four steps: before day one, sort out what is yours; month one, book the clients you have; month two, fill the gaps; month three, look at the numbers and fix one thing.](/images/blog/first-90-days-going-independent-months-day.webp)
 
 By week five you will see the shape of your week. Some days fill, some have holes in the middle. Month two is about the holes.
 

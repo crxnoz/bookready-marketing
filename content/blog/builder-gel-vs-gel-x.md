@@ -38,7 +38,7 @@ BIAB stands for "builder in a bottle", a brand of builder gel from The GelBottle
 
 ## Side by side
 
-![A comparison of builder gel and Gel-X: what each does, how much length it gives, who it suits best, and what happens at the next appointment.](/images/blog/builder-gel-vs-gel-x-fit-night.webp)
+![A comparison of builder gel and Gel-X: what each does, how much length it gives, who it suits best, and what happens at the next appointment.](/images/blog/builder-gel-vs-gel-x-fit-day.webp)
 
 | | Builder gel | Gel-X |
 |---|---|---|

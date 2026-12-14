@@ -30,7 +30,7 @@
 
 export const GRAPHICS = [
   {
-    key: 'how-deposits-work-for-appointments', name: 'money-night', type: 'steps', label: 'Money on the table',
+    key: 'how-deposits-work-for-appointments', name: 'money-day', type: 'steps', label: 'Money on the table',
     title: 'Where a deposit actually goes',
     alt: 'Four steps following a deposit from the moment a client books, into your own account, off the total at the appointment, and what happens if they cancel.',
     steps: [
@@ -42,7 +42,7 @@ export const GRAPHICS = [
     note: 'Whatever you pick, they have to have read it before they paid.',
   },
   {
-    key: 'website-for-a-barbershop', name: 'order-night', type: 'steps', label: 'Your own site',
+    key: 'website-for-a-barbershop', name: 'order-day', type: 'steps', label: 'Your own site',
     title: 'A barbershop page, in the order that matters',
     alt: 'The eight things a barbershop website needs, numbered in order of how many clients you lose when you skip each one.',
     steps: [
@@ -58,7 +58,7 @@ export const GRAPHICS = [
     note: 'Build only the first four and you still have a working barbershop site.',
   },
   {
-    key: 'booth-rent-vs-commission', name: 'stay-night', type: 'flow', label: 'Going solo',
+    key: 'booth-rent-vs-commission', name: 'stay-day', type: 'flow', label: 'Going solo',
     title: 'Who should stay on commission',
     alt: 'Three situations in which commission is still the better deal, and the one situation in which booth rent starts to pay.',
     ifLabel: 'Where you are now',
@@ -71,7 +71,7 @@ export const GRAPHICS = [
     note: 'Going independent is not a promotion. It is a different job with different risks.',
   },
   {
-    key: 'is-booksy-worth-it', name: 'count-night', type: 'steps', label: 'Switching',
+    key: 'is-booksy-worth-it', name: 'count-day', type: 'steps', label: 'Switching',
     title: 'Count your last thirty bookings',
     alt: 'Three buckets for sorting your last thirty appointments, to work out whether a marketplace is still finding you new clients.',
     steps: [
@@ -82,7 +82,7 @@ export const GRAPHICS = [
     note: 'Count bucket one. If it is one or two, you are paying for distribution you have stopped using.',
   },
   {
-    key: 'free-salon-booking-software', name: 'four-night', type: 'flow', label: 'Switching',
+    key: 'free-salon-booking-software', name: 'four-day', type: 'flow', label: 'Switching',
     title: 'Four kinds of free',
     alt: 'The four things free booking software usually turns out to be, and what each one really costs.',
     ifLabel: 'Free because',
@@ -95,7 +95,7 @@ export const GRAPHICS = [
     note: 'Check you can export your client list before you commit it.',
   },
   {
-    key: 'what-is-double-booking', name: 'overlap-night', type: 'dodont', label: 'Running the week',
+    key: 'what-is-double-booking', name: 'overlap-day', type: 'dodont', label: 'Running the week',
     title: 'Overlapping two clients',
     alt: 'Two panels: the four conditions under which deliberately overlapping two clients works, and the four situations where it reliably fails.',
     doLabel: 'It works when',
@@ -114,7 +114,7 @@ export const GRAPHICS = [
     ],
   },
   {
-    key: 'the-squeeze-in', name: 'three-night', type: 'checklist', label: 'Running the week',
+    key: 'the-squeeze-in', name: 'three-day', type: 'checklist', label: 'Running the week',
     title: 'Three conditions, and all three have to be true',
     alt: 'The three conditions that make a last minute squeeze-in safe: a short service, a real gap, and a client you want more of.',
     items: [
@@ -125,7 +125,7 @@ export const GRAPHICS = [
     note: 'Two out of three is a no. The honest answer is a waitlist place, not a yes.',
   },
   {
-    key: 'card-on-file-for-appointments', name: 'wording-night', type: 'policy', label: 'Money on the table',
+    key: 'card-on-file-for-appointments', name: 'wording-day', type: 'policy', label: 'Money on the table',
     title: 'Card on file, in four lines',
     alt: 'The four lines of booking page wording that cover a cancellation window, the fee, the card and lateness.',
     lines: [
@@ -137,7 +137,7 @@ export const GRAPHICS = [
     note: 'Short, neutral, and states the condition: the window, the amount, and that the card is charged only if that happens.',
   },
   {
-    key: 'how-many-clients-per-day', name: 'signs-night', type: 'checklist', label: 'Running the week',
+    key: 'how-many-clients-per-day', name: 'signs-day', type: 'checklist', label: 'Running the week',
     title: 'The signs you have already crossed it',
     alt: 'Five signs that a day holds more clients than it should, from the last client getting the worst version of you to complaints in work you would normally be proud of.',
     items: [
@@ -150,7 +150,7 @@ export const GRAPHICS = [
     note: 'These are capacity readings, not character flaws.',
   },
   {
-      key: 'vagaro-vs-fresha', name: 'fit-night', type: 'compare', label: 'Switching',
+      key: 'vagaro-vs-fresha', name: 'fit-day', type: 'compare', label: 'Switching',
       title: 'Who each one genuinely suits',
       alt: 'A comparison of who Vagaro and Fresha each suit: the kind of business, what you want from it, how you pay, and how deep the setup goes.',
       cols: ['Vagaro', 'Fresha'],
@@ -163,7 +163,7 @@ export const GRAPHICS = [
       note: 'If your book is mostly regulars, you are paying marketplace prices for clients you already have.',
     },
   {
-    key: 'set-up-deposit-payments', name: 'setup-night', type: 'steps', label: 'Money on the table',
+    key: 'set-up-deposit-payments', name: 'setup-day', type: 'steps', label: 'Money on the table',
     title: 'Setting up deposits, in order',
     alt: 'Six steps for setting up deposits, from picking flat or percent and the amount to booking yourself as a test.',
     steps: [
@@ -177,7 +177,7 @@ export const GRAPHICS = [
     note: 'The rule comes first and the software second.'
   },
   {
-    key: 'holiday-schedule-for-salons', name: 'plan-night', type: 'checklist', label: 'Running the week',
+    key: 'holiday-schedule-for-salons', name: 'plan-day', type: 'checklist', label: 'Running the week',
     title: 'Plan your holiday schedule',
     alt: 'A checklist for planning a holiday schedule: close the days first, add a few long days with a limit, give regulars first pick, set the hours on the calendar, post the holiday hours everywhere, and protect the week after.',
     items: [
@@ -191,7 +191,7 @@ export const GRAPHICS = [
     note: 'Every extra hour you work in December comes out of you in January.'
   },
   {
-      key: 'appointment-reminder-card-template', name: 'card-night', type: 'policy', label: 'Getting them back',
+      key: 'appointment-reminder-card-template', name: 'card-day', type: 'policy', label: 'Getting them back',
       title: 'What goes on the card',
       alt: 'The wording for an appointment reminder card: the date and time, the service, how to change it, the policy in one line, and your booking link.',
       lines: [
@@ -204,7 +204,7 @@ export const GRAPHICS = [
       note: 'Print the fixed parts, write the rest by hand.'
     },
   {
-    key: 'refund-policy-for-salon', name: 'policy-night', type: 'policy', label: 'Money on the table',
+    key: 'refund-policy-for-salon', name: 'policy-day', type: 'policy', label: 'Money on the table',
     title: 'A salon refund policy, in six lines',
     alt: 'A six line salon refund policy: a window to tell you, a free fix, a refund when it cannot be fixed, deposits, products and gift cards.',
     lines: [
@@ -218,7 +218,7 @@ export const GRAPHICS = [
     note: 'The wording that works is short and starts with the promise, not the restriction.'
   },
   {
-    key: 'first-90-days-going-independent', name: 'months-night', type: 'steps', label: 'Going solo',
+    key: 'first-90-days-going-independent', name: 'months-day', type: 'steps', label: 'Going solo',
     title: 'Your first 90 days, month by month',
     alt: 'The first ninety days of going independent in four steps: before day one, sort out what is yours; month one, book the clients you have; month two, fill the gaps; month three, look at the numbers and fix one thing.',
     steps: [
@@ -230,7 +230,7 @@ export const GRAPHICS = [
     note: 'You cannot tell what worked if you changed five things at once.'
   },
   {
-    key: 'taking-time-off', name: 'week-off-night', type: 'checklist', label: 'Running the week',
+    key: 'taking-time-off', name: 'week-off-day', type: 'checklist', label: 'Running the week',
     title: 'How to take a week off without losing clients',
     alt: 'A checklist for taking a week off without losing clients: pick the week early, close the dates before anyone books them, move anyone already booked, tell your regulars with a date they can book, set the out-of-office, and book your return week before you go.',
     items: [
@@ -244,7 +244,7 @@ export const GRAPHICS = [
     note: 'A week away now costs less than the month you lose to an injury later.'
   },
   {
-      key: 'client-notes-after-appointment', name: 'five-night', type: 'checklist', label: 'Getting them back',
+      key: 'client-notes-after-appointment', name: 'five-day', type: 'checklist', label: 'Getting them back',
       title: 'The five lines every note needs',
       alt: 'A checklist of the five lines in a client note: what you did, how it turned out, what they said, what to suggest next time, and the rebooking gap.',
       items: [
@@ -257,7 +257,7 @@ export const GRAPHICS = [
       note: 'Keep health information to what changes the service, and never share it.'
     },
   {
-    key: 'how-to-price-nails-as-a-beginner', name: 'sum-night', type: 'steps', label: 'Money on the table',
+    key: 'how-to-price-nails-as-a-beginner', name: 'sum-day', type: 'steps', label: 'Money on the table',
     title: 'The pricing sum, worked through',
     alt: 'The pricing sum in six steps: product, fixed costs per hour, what you need to earn, your real time, the sum itself, and when to raise.',
     steps: [
@@ -271,7 +271,7 @@ export const GRAPHICS = [
     note: 'A worked example with round numbers. Put your own in.'
   },
   {
-    key: 'booking-time-slot-intervals', name: 'interval-night', type: 'compare', label: 'Running the week',
+    key: 'booking-time-slot-intervals', name: 'interval-day', type: 'compare', label: 'Running the week',
     title: 'Where a booking is allowed to begin',
     alt: 'A comparison of a 15 minute interval and a 30 minute interval: what each suits, what it does to the day, the gaps it leaves, and what it costs.',
     cols: ['15 minute interval', '30 minute interval'],
@@ -285,7 +285,7 @@ export const GRAPHICS = [
     note: 'Pick the step that your most common service length divides into cleanly.'
   },
   {
-      key: 'google-reviews-for-hair-salon', name: 'rules-night', type: 'dodont', label: 'Getting them back',
+      key: 'google-reviews-for-hair-salon', name: 'rules-day', type: 'dodont', label: 'Getting them back',
       title: 'Google reviews, done by the rules',
       alt: 'Two lists of Google’s rules for reviews: what to do, such as asking every client the same way and answering every review, and what never to do, such as offering incentives or asking how they felt first.',
       doLabel: 'What to do',
@@ -304,7 +304,7 @@ export const GRAPHICS = [
       ]
     },
   {
-    key: 'tell-clients-you-are-moving', name: 'announce-night', type: 'dodont', label: 'Going solo',
+    key: 'tell-clients-you-are-moving', name: 'announce-day', type: 'dodont', label: 'Going solo',
     title: 'How to tell clients you are leaving a salon',
     alt: 'Two panels: what to do when you tell clients you are leaving a salon, from reading your agreement first to finishing your last appointments well, and what not to do, from posting months ahead to complaining about the old salon.',
     doLabel: 'Do',
@@ -325,7 +325,7 @@ export const GRAPHICS = [
     ]
   },
   {
-      key: 'square-appointments-pricing', name: 'addup-night', type: 'checklist', label: 'Switching',
+      key: 'square-appointments-pricing', name: 'addup-day', type: 'checklist', label: 'Switching',
       title: 'What to add up before you pick a plan',
       alt: 'A checklist of what to add up before you pick a Square Appointments plan: the plan, the processing on every payment, your staff count, hardware, deposits and the cost of leaving.',
       items: [
@@ -339,7 +339,7 @@ export const GRAPHICS = [
       note: 'The cheapest plan name is rarely the cheapest month.',
     },
     {
-      key: 'salon-gift-cards', name: 'setup-night', type: 'steps', label: 'Money on the table',
+      key: 'salon-gift-cards', name: 'setup-day', type: 'steps', label: 'Money on the table',
       title: 'Gift cards before December fills',
       alt: 'Five steps to set up gift cards before the holidays: turn them on early, offer three amounts that match real services, decide on expiry first, put the link where gift buyers look, and tell regulars in person.',
       steps: [
@@ -352,7 +352,7 @@ export const GRAPHICS = [
       note: 'The money arrives now and the appointments land in January.',
     },
     {
-      key: 'how-to-take-pictures-of-nails', name: 'steps-night', type: 'steps', label: 'Your own site',
+      key: 'how-to-take-pictures-of-nails', name: 'steps-day', type: 'steps', label: 'Your own site',
       title: 'A nail photo that books clients',
       alt: 'Six steps to take a nail photo that books clients: shoot by a window, use a plain background, pick three poses, use the main lens and tap to focus, keep the true color, and name the service in the caption.',
       steps: [
@@ -366,7 +366,7 @@ export const GRAPHICS = [
       note: 'Light is most of it. Daylight from a window is free.',
     },
     {
-      key: 'barber-kit-for-beginners', name: 'kit-night', type: 'checklist', label: 'Going solo',
+      key: 'barber-kit-for-beginners', name: 'kit-day', type: 'checklist', label: 'Going solo',
       title: 'The barber kit to buy first',
       alt: 'A checklist of the barber kit to buy first: a clipper, a trimmer, guards, shears and combs, a razor with single-use blades, capes and neck strips, and disinfectant and cleaning.',
       items: [
@@ -381,7 +381,7 @@ export const GRAPHICS = [
       note: 'Spend on the two tools in your hand all day and keep the rest simple.',
     },
     {
-      key: 'nail-tech-supply-list', name: 'first-night', type: 'checklist', label: 'Going solo',
+      key: 'nail-tech-supply-list', name: 'first-day', type: 'checklist', label: 'Going solo',
       title: 'Nail supplies to buy first',
       alt: 'A checklist of the nail supplies to buy first: sanitation, prep tools, one product system, a lamp that cures it, finishing products, and a station with light and ventilation.',
       items: [
@@ -395,7 +395,7 @@ export const GRAPHICS = [
       note: 'Buy one system, learn it well, and add to it once clients are paying.',
     },
     {
-      key: 'builder-gel-vs-gel-x', name: 'fit-night', type: 'compare', label: 'Money on the table',
+      key: 'builder-gel-vs-gel-x', name: 'fit-day', type: 'compare', label: 'Money on the table',
       title: 'Builder gel or Gel-X',
       alt: 'A comparison of builder gel and Gel-X: what each does, how much length it gives, who it suits best, and what happens at the next appointment.',
       cols: ['Builder gel', 'Gel-X'],

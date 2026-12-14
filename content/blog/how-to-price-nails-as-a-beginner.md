@@ -26,7 +26,7 @@ As a beginner, price each nail service from four things: the product it uses, yo
 
 ## The pricing sum, worked through
 
-![The pricing sum in six steps: product, fixed costs per hour, what you need to earn, your real time, the sum itself, and when to raise.](/images/blog/how-to-price-nails-as-a-beginner-sum-night.webp)
+![The pricing sum in six steps: product, fixed costs per hour, what you need to earn, your real time, the sum itself, and when to raise.](/images/blog/how-to-price-nails-as-a-beginner-sum-day.webp)
 
 Here is a worked example with round numbers. Put your own in.
 

@@ -22,7 +22,7 @@ After every visit, write down what you did in a form you could repeat exactly (t
 
 ## The five lines every note needs
 
-![A checklist of the five lines in a client note: what you did, how it turned out, what they said, what to suggest next time, and the rebooking gap.](/images/blog/client-notes-after-appointment-five-night.webp)
+![A checklist of the five lines in a client note: what you did, how it turned out, what they said, what to suggest next time, and the rebooking gap.](/images/blog/client-notes-after-appointment-five-day.webp)
 
 Write them in the same order every time. A note you can scan in ten seconds is one you will actually read before the next appointment.
 
