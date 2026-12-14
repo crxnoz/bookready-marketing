@@ -139,4 +139,4 @@ Share your preferences clearly during the consultation, bring reference photos, 
 - [Nail Tech Booking Websites | BKRDY](/for-nail-techs)
 - [Nail Client Retention Best Practices for Nail Techs | BKRDY](/blog/nail-client-retention-best-practices-for-nail-techs/)
 - [Nail Salon Booking Software, Compared 2026 | BKRDY](/blog/nail-salon-booking-software)
-- [Lush Studio, Nail & Skincare Booking Template | BKRDY](/templates/lushstudio)
+- [Sunday Best, Nail & Skincare Booking Template | BKRDY](/templates/lushstudio)

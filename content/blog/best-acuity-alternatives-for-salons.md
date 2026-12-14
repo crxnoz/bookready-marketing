@@ -33,7 +33,7 @@ The part most owners do not see coming is the brand cost. You spend two years bu
 
 **Price.** The Free plan is $0. Paid plans run $18 to $47 a month billed annually, or $21 to $55 monthly, depending on team size, with Salon quoted, and 0% platform markup. The Free plan needs no card; the trial does. **Best for.** Owners who treat their brand like the product and do not want to lose a percentage of every booking.
 
-BKRDY is built around one idea: your booking page should be a real website, not a widget. You get fifteen editorial templates on paid plans, four on the Free plan, named and designed rather than generic color swaps, plus all the booking, deposit, and reminder features built in. The BKRDY team moves you over from Acuity for free, usually the same day, and you pay 0% on top of Stripe's standard processing rate.
+BKRDY is built around one idea: your booking page should be a real website, not a widget. You get twenty-one editorial templates on paid plans, four on the Free plan, named and designed rather than generic color swaps, plus all the booking, deposit, and reminder features built in. The BKRDY team moves you over from Acuity for free, usually the same day, and you pay 0% on top of Stripe's standard processing rate.
 
 **What stood out.** The templates are genuinely designed. Pick Petale and you get a romantic, soft layout that suits a color-focused salon, with photography that carries the page instead of a form that fights it. Per-stylist calendars work cleanly, each stylist gets their own login and schedule on the team plans, with payments landing in the studio's one Stripe account, and deposits are enforced in the booking flow rather than on a sign at the desk. Browse the full set on the [templates page](/templates/) to see the range.
 
@@ -105,7 +105,7 @@ Booksy runs one of the largest beauty marketplaces, with especially strong adopt
 
 |  | Monthly | Transaction fee | Designed templates | Marketplace | POS | Best for |
 |---|---|---|---|---|---|---|
-| **BKRDY** | $0-$55 | **0%** | **Yes (15 named)** | No | None | Design-led salons |
+| **BKRDY** | $0-$55 | **0%** | **Yes (21 named)** | No | None | Design-led salons |
 | GlossGenius | $24-$56 | 2.4-3.4% + 15¢ | Generic | No | **Full** | Solo POS + tipping |
 | Fresha | $19.95+ | New-client fee | Thin | Yes | Yes | High-volume |
 | Vagaro | $30 + $10/calendar | Markup | Dated | No | **Full** | Retail-heavy spas |

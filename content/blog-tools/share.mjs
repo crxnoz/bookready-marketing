@@ -55,8 +55,10 @@ for (const rel of pages.sort()) {
   const tpl = rel.match(/^templates\/([^/]+)\/index\.html$/);
   let img;
   if (tpl) {
-    if (!existsSync(join(ROOT, 'images', 'og', 'v3', `template-${tpl[1]}.jpg`))) continue;
-    img = `${ORIGIN}/images/og/v3/template-${tpl[1]}.jpg`;
+    // v6 holds the cards remade after a template was renamed (a new folder: images are cached for a year)
+    const dir = ['v6', 'v3'].find(d => existsSync(join(ROOT, 'images', 'og', d, `template-${tpl[1]}.jpg`)));
+    if (!dir) continue;
+    img = `${ORIGIN}/images/og/${dir}/template-${tpl[1]}.jpg`;
   } else {
     img = `${ORIGIN}/images/og/v5/${name}.jpg`;
     if (!only.size || only.has(name)) {

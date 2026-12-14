@@ -140,4 +140,4 @@ A single-session deluxe package offers the best value for clients who visit once
 - [Client Preference Tracking for Nail Services: 2026 Guide | BKRDY](/blog/client-preference-tracking-for-nail-services-2026-guide/)
 - [Nail Tech Booking Websites | BKRDY](/for-nail-techs)
 - [Nail Salon Booking Software, Compared 2026 | BKRDY](/blog/nail-salon-booking-software)
-- [Lush Studio, Nail & Skincare Booking Template | BKRDY](/templates/lushstudio)
+- [Sunday Best, Nail & Skincare Booking Template | BKRDY](/templates/lushstudio)

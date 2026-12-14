@@ -42,7 +42,7 @@ Clients and reminders:
 - Content studio (paid plans): ready-made social posts and stories made from the studio's services and openings, in three sizes.
 
 The booking website:
-- 15 designed templates: Opaline, Bleeker, Velvet Theory, Pétale, Chroma, Bottega, Riso, Lush Studio, Arcanum, Clarity, The Fade Room, Inkhouse, Blackline, Blush Gallery, Savile Row. The Free plan includes Opaline, Blackline, The Fade Room and Lush Studio; paid plans include all 15.
+- 21 designed templates: Opaline, Bleeker, Velvet Theory, Pétale, Chroma, Bottega, Riso, Sunday Best, Arcanum, Clarity, After Dark, Inkhouse, Blackline, Blush Gallery, Savile Row, Mochi, Mochi Midnight, Shortcake, Crown, Crown Sunrise, Cherry Cola. The Free plan includes Opaline, Blackline, After Dark and Sunday Best; paid plans include all 21.
 - Every template has the same 12 sections in its own style (header, booking, gallery, results, about, policy, advice, timeline, FAQ, reviews, thank-you, footer); owners rename, hide and reorder the tab sections. Switching templates keeps services, clients and bookings.
 - Built for phones first. Gallery: 6 photos on Free, up to 18 on paid plans (3 collections of 6). Free sites show a Powered by BKRDY badge.
 - Every site lives at {slug}.bkrdy.me, on every plan.
@@ -61,7 +61,7 @@ What BKRDY does not have today:
 - [Pricing](https://bkrdy.com/pricing/): Free plan $0, Solo $18/mo billed yearly ($21 monthly), Studio $29/mo billed yearly ($34 monthly), Studio+ $47/mo billed yearly ($55 monthly), Salon priced per project. 0% commission.
 - [Free plan](https://bkrdy.com/free/): a real booking site with deposits and email reminders, free for good.
 - [Everything in BKRDY](https://bkrdy.com/platform/): booking, the calendar, payments, reminders, the client book and the website, page by page.
-- [Templates](https://bkrdy.com/templates/): 15 designed booking sites, 4 on the Free plan.
+- [Templates](https://bkrdy.com/templates/): 21 designed booking sites, 4 on the Free plan.
 - [How it works](https://bkrdy.com/how-it-works/): sign up, pick a template, add services and hours, connect Stripe, share the link.
 - [Migration](https://bkrdy.com/migration/): free, done for you, usually the same day.
 - [Roadmap](https://bkrdy.com/roadmap/) and [Changelog](https://bkrdy.com/changelog/).

@@ -109,7 +109,7 @@ BKRDY’s approach is built around the idea that your booking page should look l
 | [Client profiles and history](/platform/tools/customers) | Enables personalized follow-ups and repeat bookings |
 | Boutique design aesthetic | Reinforces premium brand perception at every touchpoint |
 
-The design side is not decorative. Fifteen templates, clean typography, and intentional spacing communicate a premium experience before a client reads a single word. That visual consistency, from the first Google result through to the booking confirmation, is what turns a one-time visitor into a regular.
+The design side is not decorative. Twenty-one templates, clean typography, and intentional spacing communicate a premium experience before a client reads a single word. That visual consistency, from the first Google result through to the booking confirmation, is what turns a one-time visitor into a regular.
 
 ## Comparing popular spa booking software options
 

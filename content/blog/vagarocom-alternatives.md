@@ -247,7 +247,7 @@ For [beauty industry trends](https://blog.theultimatebeauty-you.com/blog/beauty-
 
 BKRDY is not trying to compete with Mangomint on payroll reporting or with Mindbody on class scheduling. It is built for a specific kind of beauty professional: the independent lash artist, nail tech, hairstylist, or esthetician who wants a booking website that looks and feels like their brand, not like a generic scheduling portal.
 
-The aesthetic is intentional. Fifteen templates give BKRDY’s booking pages a boutique editorial quality that most scheduling tools simply do not attempt. Each has its own look, from warm and earthy to dark and electric, with the kind of polish that shows up in the negative space rather than in loud feature announcements.
+The aesthetic is intentional. Twenty-one templates give BKRDY’s booking pages a boutique editorial quality that most scheduling tools simply do not attempt. Each has its own look, from warm and earthy to dark and electric, with the kind of polish that shows up in the negative space rather than in loud feature announcements.
 
 Beyond the visual design, BKRDY includes the operational tools an independent studio actually needs:
 

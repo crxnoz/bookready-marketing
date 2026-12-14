@@ -139,4 +139,4 @@ Native integration builds Stripe directly into the platform, producing faster pr
 - [How to Make a Booking Website (No Code) | BKRDY](/guides/how-to-make-a-booking-website/)
 - [BKRDY booking sites](/templates/)
 - [Esthetician Booking Websites, Designed | BKRDY](/for-estheticians)
-- [Lush Studio, Nail & Skincare Booking Template | BKRDY](/templates/lushstudio)
+- [Sunday Best, Nail & Skincare Booking Template | BKRDY](/templates/lushstudio)

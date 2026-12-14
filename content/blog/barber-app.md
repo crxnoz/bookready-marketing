@@ -109,7 +109,7 @@ For a detailed walkthrough, BKRDY’s [online booking setup guide](/guides/how-t
 
 BKRDY builds [branded booking websites for barbers](/for-barbers) and independent beauty studios, with design-first templates that look nothing like a generic scheduling tool.
 
-- **Designer-led templates.** The Fade Room template, for example, is a barber template that gives studios a premium online presence without hiring a designer. The aesthetic is dark, after-hours, and electric.
+- **Designer-led templates.** After Dark template, for example, is a barber template that gives studios a premium online presence without hiring a designer. The aesthetic is dark, after-hours, and electric.
 - **Stripe deposits with 0% platform fee.** BKRDY’s payment setup lets you collect deposits through Stripe without a platform cut on those transactions, which means your cancellation policy actually has teeth.
 - **Client profiles and saved payments.** Service history and client notes are stored per client, and on paid plans Stripe can save a client’s card with their consent, making repeat bookings faster and checkout simpler.
 - **Automated reminders.** One reminder before each appointment, at the number of hours you set, by email on every plan and by text on paid plans, with no manual follow-up from you.

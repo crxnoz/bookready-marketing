@@ -28,13 +28,13 @@ Six criteria we used to evaluate each platform. Each matters for a different rea
 
 **Price.** The Free plan is $0, Solo $18/mo and Studio $29/mo billed annually ($21 and $34 monthly), 0% platform markup. The Free plan needs no card. **Best for.** Barbers who want their site to look like a brand and do not want a platform cut on top of card processing.
 
-BKRDY gives you a designed booking website (templates are named, not generic, with The Fade Room as the natural fit for barbershops) and all the booking, deposit, and reminder features built in. You get online booking, deposits and reminders as you would on GlossGenius or Booksy, but the surface your clients touch is a designed website, not a booking widget.
+BKRDY gives you a designed booking website (templates are named, not generic, with After Dark as the natural fit for barbershops) and all the booking, deposit, and reminder features built in. You get online booking, deposits and reminders as you would on GlossGenius or Booksy, but the surface your clients touch is a designed website, not a booking widget.
 
-**What stood out.** Per-chair calendars work cleanly, each barber gets their own login and schedule on the Studio plan, and all payments land in the one shop Stripe account. Deposits at booking are Stripe-backed and the cancellation rules are enforced in the booking flow, not on a paper sign. The Fade Room template is genuinely well-designed (dark, neon, after-hours) and looks like a real shop. 0% platform markup means the only card cost is Stripe's own rate, roughly 2.9% plus 30 cents. Free migration from Booksy, Square, or Acuity. Usually same day. On Squire or anything else, ask first what can come over.
+**What stood out.** Per-chair calendars work cleanly, each barber gets their own login and schedule on the Studio plan, and all payments land in the one shop Stripe account. Deposits at booking are Stripe-backed and the cancellation rules are enforced in the booking flow, not on a paper sign. After Dark template is genuinely well-designed (dark, neon, after-hours) and looks like a real shop. 0% platform markup means the only card cost is Stripe's own rate, roughly 2.9% plus 30 cents. Free migration from Booksy, Square, or Acuity. Usually same day. On Squire or anything else, ask first what can come over.
 
 **What is missing.** No native mobile app for owners (web-only, though mobile-optimized). No POS hardware or tap to pay (payment links, saved cards, or Mark paid for cash). No multi-location management.
 
-**Verdict.** Strongest pick for the majority of barbershops, especially shops that care about brand. Try the [The Fade Room template demo](https://thefaderoom.bkrdy.me/) for the cleanest sense of what a BKRDY barbershop site feels like. Or read the dedicated [For barbers](/for-barbers/) page.
+**Verdict.** Strongest pick for the majority of barbershops, especially shops that care about brand. Try the [After Dark template demo](https://thefaderoom.bkrdy.me/) for the cleanest sense of what a BKRDY barbershop site feels like. Or read the dedicated [For barbers](/for-barbers/) page.
 
 ## Squire. Barber-only, from $30 a month.
 
@@ -100,7 +100,7 @@ Setmore is the budget pick. Their free tier handles basic online booking for up 
 
 |  | Monthly | Transaction fee | Designed templates | Marketplace | POS | Best for |
 |---|---|---|---|---|---|---|
-| **BKRDY** | $0-$55 | **0% markup**, Stripe's fee applies | **Yes (15 named)** | No | None | Brand-first shops |
+| **BKRDY** | $0-$55 | **0% markup**, Stripe's fee applies | **Yes (21 named)** | No | None | Brand-first shops |
 | Squire | $30-$250 | Not on its pricing page | No (Squire-branded) | No | **Full** | Full shops |
 | TheCut | $0-$25 | 2.75% | No (TheCut-branded) | Yes | Card reader | Marketplace-first barbers |
 | Booksy | $29.99 + $20 per extra barber | From 2.49% + 10¢, plus 30% on Boost clients | No (Booksy-branded) | Yes | Card reader | Marketplace + loyalty |
@@ -161,4 +161,4 @@ BKRDY templates are customizable (your photos, your services, your colors), but 
 
 ### Which BKRDY template should a barbershop pick?
 
-The Fade Room is the natural fit for barbershops (dark, neon, late-hours). Blackline is the architectural option (brushed brass, clean lines). Bottega is the warm, handcrafted option. A good start is trying The Fade Room demo at thefaderoom.bkrdy.me.
+After Dark is the natural fit for barbershops (dark, neon, late-hours). Blackline is the architectural option (brushed brass, clean lines). Bottega is the warm, handcrafted option. A good start is trying After Dark demo at thefaderoom.bkrdy.me.

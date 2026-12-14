@@ -54,7 +54,7 @@ Skip the feature checklist. For a salon, five things decide whether software hel
 
 ## Six platforms, one honest read each.
 
-**BKRDY.** A designed booking website (fifteen named editorial templates) with booking, deposits, and reminders built in, 0% transaction markup, and free migration, usually the same day. $0 to $47 a month billed annually, flat, with Salon quoted. Best for owners who treat their brand as the product. Weak spots: no barcode retail inventory, no POS hardware, and no per-artist payouts, since all payments land in one Stripe account. It is the only option here that puts the booking experience on a designed site of your own by default, which matters for SEO and for reading as an established business rather than a marketplace listing. Browse the [templates](/templates/).
+**BKRDY.** A designed booking website (twenty-one named editorial templates) with booking, deposits, and reminders built in, 0% transaction markup, and free migration, usually the same day. $0 to $47 a month billed annually, flat, with Salon quoted. Best for owners who treat their brand as the product. Weak spots: no barcode retail inventory, no POS hardware, and no per-artist payouts, since all payments land in one Stripe account. It is the only option here that puts the booking experience on a designed site of your own by default, which matters for SEO and for reading as an established business rather than a marketplace listing. Browse the [templates](/templates/).
 
 **Fresha.** From $19.95 a month, or $14.95 per team member on a team plan, with a large marketplace and multi-location support. The revenue model is the catch: a new-client fee (a cut of first visits from its marketplace) plus processing, and your data lives in their marketplace. Best for high-volume salons that prize marketplace traffic over owning the funnel. See the [Fresha comparison](/compare/fresha-alternative/).
 
@@ -70,7 +70,7 @@ Skip the feature checklist. For a salon, five things decide whether software hel
 
 |  | Monthly | Transaction fee | Designed site | Marketplace | POS | Best for |
 |---|---|---|---|---|---|---|
-| **BKRDY** | $0-$55 | **0%** + Stripe | **Yes (15 named)** | No | None | Brand-first salons |
+| **BKRDY** | $0-$55 | **0%** + Stripe | **Yes (21 named)** | No | None | Brand-first salons |
 | Fresha | $19.95+ | New-client fee | Template-thin | Yes | Yes | High-volume |
 | Vagaro | $30+ | Markup | Dated | Yes | **Full** | Retail-heavy spas |
 | GlossGenius | $28+ | 2.4%-3.4% + 15¢ | Generic | No | **Full** | Solo POS |
@@ -95,7 +95,7 @@ Every platform here can take a booking. The difference is what your client sees 
 
 A beauty business sells aesthetic. The site is the aesthetic. When a new client lands on a designed page that matches the work you do, they assume the work is good before they have read a word. When they land on a generic form, they start comparing you on price.
 
-This is the gap BKRDY is built to close, with fifteen editorial templates (The Fade Room, Lush Studio, Velvet Theory, Blackline, Opaline, Petale, Bottega) that ship as full marketing sites, not widgets. Browse them on the [templates page](/templates/) and compare them honestly to the booking pages you are weighing. The test is simple: open your current booking link next to a template you like, both on a phone, and ask which one you would trust with your money.
+This is the gap BKRDY is built to close, with twenty-one editorial templates (After Dark, Sunday Best, Velvet Theory, Blackline, Opaline, Petale, Bottega) that ship as full marketing sites, not widgets. Browse them on the [templates page](/templates/) and compare them honestly to the booking pages you are weighing. The test is simple: open your current booking link next to a template you like, both on a phone, and ask which one you would trust with your money.
 
 ## A three-question decision framework.
 

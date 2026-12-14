@@ -58,7 +58,7 @@ When you run a shop with a physical space, the room does the work of the brand. 
 
 Most apps drop your clients onto a generic widget that looks identical to every other business using the same software. A gray form, a dropdown, a logo slot. It works, but it says nothing about you, and worse, it says you are one of many. A page that looks considered and specific to your work quietly justifies your prices before a client has even picked a service. Premium is communicated, not announced.
 
-This is where BKRDY's editorial [templates](/templates/) earn their keep. Clarity is the clean, uncluttered, solo-leaning look: calm, confident, gets out of the way of your photos. If your work has more edge, The Fade Room leans dark and after-hours, and Opaline leans quiet-luxury for a softer, high-end feel. Put your name and photos on one of them, and the page reads as a real business, not a listing on someone else's app. That is the difference between looking like a professional and looking like a search result.
+This is where BKRDY's editorial [templates](/templates/) earn their keep. Clarity is the clean, uncluttered, solo-leaning look: calm, confident, gets out of the way of your photos. If your work has more edge, After Dark leans dark and after-hours, and Opaline leans quiet-luxury for a softer, high-end feel. Put your name and photos on one of them, and the page reads as a real business, not a listing on someone else's app. That is the difference between looking like a professional and looking like a search result.
 
 ## What these apps actually cost a solo pro per year.
 
@@ -86,7 +86,7 @@ Practically, this is easy to start. Export your existing client list as a CSV fr
 
 ## The fastest path to live as a solo pro.
 
-You do not need a project plan. You need an afternoon. Here is the tight version. One, pick a template: Clarity for a clean, uncluttered look, The Fade Room or Opaline if your work wants more mood. Two, add your services with real prices and turn on a deposit. Three, connect Stripe, which is the only account you need to take money. Four, share your yourname.bkrdy.me link, which is live the moment you publish.
+You do not need a project plan. You need an afternoon. Here is the tight version. One, pick a template: Clarity for a clean, uncluttered look, After Dark or Opaline if your work wants more mood. Two, add your services with real prices and turn on a deposit. Three, connect Stripe, which is the only account you need to take money. Four, share your yourname.bkrdy.me link, which is live the moment you publish.
 
 Five, check your reminder setting so the confirmation and the reminder go out automatically from your first booking. Six, put the link in your Instagram bio, because that is where most solo pros are actually found. That is the whole setup, and you can be live in a single afternoon, taking real bookings by the evening. You can refine photos and copy later. The point is to be open for business fast.
 

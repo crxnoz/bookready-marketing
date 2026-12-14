@@ -52,7 +52,7 @@ Four honest one-liners, then a table. None of these is bad. They are built for d
 
 |  | Monthly | Transaction fee | Designed page | Per-tech | Best for |
 |---|---|---|---|---|---|
-| **BKRDY** | $0-$55 | **0%**, plus Stripe's 2.9% + 30¢ | **Yes (15 named)** | Calendars (Studio) | Design-led nail brands |
+| **BKRDY** | $0-$55 | **0%**, plus Stripe's 2.9% + 30¢ | **Yes (21 named)** | Calendars (Studio) | Design-led nail brands |
 | GlossGenius | $28+ | 2.4% + 15¢ in person, 3.4% + 15¢ online | Generic | Add-on | In-person checkout |
 | Vagaro | $30+ | varies | No | Per add-on | Retail-heavy shops |
 | Free tier | $0 | per-txn | No | Limited | Just starting out |

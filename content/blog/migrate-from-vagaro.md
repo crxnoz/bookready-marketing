@@ -46,7 +46,7 @@ This is the part owners dread and it is the part we take off your plate entirely
 
 This is the fun step, and it is the one Vagaro never really gave you. On Vagaro your booking page looked like every other Vagaro page. On BKRDY you pick a designed template that looks like your brand, not a scheduling tool. There are fifteen to choose from, four of them on the Free plan.
 
-Pick by mood, not just by industry. A hair salon could land on Lush Studio for something soft and feminine, on Velvet Theory for moody and luxe, or on Opaline for quiet luxury. The right question is what your shop feels like when someone walks in, then match the template to that feeling. Browse them all on the [templates](/templates/) page and try a couple before you settle.
+Pick by mood, not just by industry. A hair salon could land on Sunday Best for something soft and feminine, on Velvet Theory for moody and luxe, or on Opaline for quiet luxury. The right question is what your shop feels like when someone walks in, then match the template to that feeling. Browse them all on the [templates](/templates/) page and try a couple before you settle.
 
 Once you choose, budget 45 to 60 minutes on copy and gallery photos. Write your intro like you talk, drop in real photos of your space and your work, and set your service descriptions so they read like you wrote them. This hour is where a template stops looking like a template and starts looking like your business. It is the difference between a booking form and a website clients trust.
 
