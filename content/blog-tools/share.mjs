@@ -3,7 +3,7 @@
 // headline (card.mjs). Then points the page's og:image and twitter:image at it.
 //   SHARP=<path to sharp> node content/blog-tools/share.mjs [page ...]
 // A page is its path without slashes: home, pricing, platform-booking-calendar.
-// Template pages point at images/og/v3/template-<key>.jpg when that file exists
+// Template pages point at images/og/v7/template-<key>.jpg when that file exists
 // (content/template-covers/share.js makes those).
 //
 // Hostinger serves images with a one-year immutable cache: a changed card needs a
@@ -55,8 +55,8 @@ for (const rel of pages.sort()) {
   const tpl = rel.match(/^templates\/([^/]+)\/index\.html$/);
   let img;
   if (tpl) {
-    // v6 holds the cards remade after a template was renamed (a new folder: images are cached for a year)
-    const dir = ['v6', 'v3'].find(d => existsSync(join(ROOT, 'images', 'og', d, `template-${tpl[1]}.jpg`)));
+    // v7 holds the Daylight cards (2026-12-14); v6 and v3 are the dark ones before it (a new folder each time: images are cached for a year)
+    const dir = ['v7', 'v6', 'v3'].find(d => existsSync(join(ROOT, 'images', 'og', d, `template-${tpl[1]}.jpg`)));
     if (!dir) continue;
     img = `${ORIGIN}/images/og/${dir}/template-${tpl[1]}.jpg`;
   } else {
