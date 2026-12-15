@@ -98,6 +98,50 @@ export function loadPosts() {
 const live = p => p.status === 'published' && String(p.date || '9999') <= TODAY;
 const byDate = (a, b) => String(b.date).localeCompare(String(a.date));
 
+// ── read next ──────────────────────────────────────────────────────────────
+// Three articles under each one, picked by what they're about. It used to be the
+// two newest, so a guide from June was linked from nowhere and Google read it
+// and left it out (15 of 160 pages, 2026-12-15). Two rules: nobody has fewer
+// than FEWEST articles pointing at them, and after that the closest in topic win.
+const SHOWN = 3, FEWEST = 3;
+const COMMON = new Set('the and for with you your that this from are not have will can who what when how they their them our one all but was has more out get into than then there its just about only over before after every'.split(' '));
+
+function readNext(posts) {
+  const docs = posts.map(p => {
+    const tf = {};
+    for (const w of stripTags(`${p.title} ${p.title} ${p.title} ${p.keywords || ''} ${p.html}`).toLowerCase().match(/[a-z]{3,}/g) || [])
+      if (!COMMON.has(w)) tf[w] = (tf[w] || 0) + 1;
+    return tf;
+  });
+  const df = {};
+  for (const d of docs) for (const w in d) df[w] = (df[w] || 0) + 1;
+  const vecs = docs.map(d => {
+    const v = {}; let n = 0;
+    for (const w in d) { v[w] = (1 + Math.log(d[w])) * Math.log(posts.length / df[w]); n += v[w] ** 2; }
+    for (const w in v) v[w] /= Math.sqrt(n) || 1;
+    return v;
+  });
+  const near = posts.map((p, i) => posts.map((q, j) => {
+    let s = 0;
+    if (i !== j) for (const w in vecs[i]) if (vecs[j][w]) s += vecs[i][w] * vecs[j][w];
+    return { j, s };
+  }).filter(x => x.j !== i).sort((a, b) => b.s - a.s || posts[a.j].key.localeCompare(posts[b.j].key)));
+
+  // Each article's closest one first, then the ones nobody points at, then closest again.
+  const picks = posts.map((p, i) => new Set(near[i].slice(0, 1).map(x => x.j)));
+  const into = posts.map((p, j) => picks.filter(s => s.has(j)).length);
+  const order = posts.map((p, j) => j).sort((a, b) => into[a] - into[b] || posts[a].key.localeCompare(posts[b].key));
+  for (const j of order) for (const { j: i } of near[j]) {
+    if (into[j] >= FEWEST) break;
+    if (picks[i].size < SHOWN && !picks[i].has(j)) { picks[i].add(j); into[j]++; }
+  }
+  return new Map(posts.map((p, i) => {
+    for (const { j } of near[i]) { if (picks[i].size >= SHOWN) break; picks[i].add(j); }
+    const rank = new Map(near[i].map((x, r) => [x.j, r]));
+    return [p.key, [...picks[i]].sort((a, b) => rank.get(a) - rank.get(b)).map(j => posts[j])];
+  }));
+}
+
 // ── one article ──────────────────────────────────────────────────────────────
 function photoFigure(p) {
   const big = `/images/blog/${p.photo}-photo-1600.webp`;
@@ -127,10 +171,8 @@ function ogImage(p) {
   return existsSync(join(ROOT, f.slice(1))) ? ORIGIN + f : `${ORIGIN}/images/og/v5/${p.section === 'guides' ? 'guides' : 'blog'}.jpg`;
 }
 
-function articlePage(p, all, sh) {
+function articlePage(p, related, sh) {
   const S = SECTIONS[p.section], pil = PILLAR(p.pillar);
-  const related = all.filter(x => x.key !== p.key && x.pillar === p.pillar).sort(byDate)
-    .concat(all.filter(x => x.key !== p.key && x.pillar !== p.pillar).sort(byDate)).slice(0, 2);
   const og = ogImage(p);
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
@@ -425,10 +467,11 @@ export function build() {
   }
 
   let written = 0;
+  const next = readNext(posts);
   for (const p of posts) {
     const rel = `${SECTIONS[p.section].path}/${p.slug}`;
     mkdirSync(join(ROOT, rel), { recursive: true });
-    const html = articlePage(p, posts, sh);
+    const html = articlePage(p, next.get(p.key), sh);
     const out = join(ROOT, rel, 'index.html');
     const before = existsSync(out) ? readFileSync(out, 'utf8') : '';
     if (before !== html) { writeFileSync(out, html); written++; log(`wrote /${rel}/`); }
