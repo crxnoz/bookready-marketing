@@ -414,5 +414,29 @@
   "photographerUrl": "https://www.pexels.com/@gabrielpuyen",
   "url": "https://www.pexels.com/photo/woman-getting-acrylic-nails-6135680/",
   "added": "2026-12-15"
+ },
+ "korean-lash-lift": {
+  "source": "pexels",
+  "id": "41394039",
+  "photographer": "Kerliane Fernandes",
+  "photographerUrl": "https://www.pexels.com/@eukerli",
+  "url": "https://www.pexels.com/photo/close-up-of-a-human-eye-with-brown-iris-41394039/",
+  "added": "2026-12-15"
+ },
+ "hair-gloss-service": {
+  "source": "pexels",
+  "id": "4981460",
+  "photographer": "Maria Geller",
+  "photographerUrl": "https://www.pexels.com/@maria-geller-801267",
+  "url": "https://www.pexels.com/photo/woman-having-her-hair-done-by-the-hairdresser-4981460/",
+  "added": "2026-12-15"
+ },
+ "how-long-does-a-full-set-of-lashes-take": {
+  "source": "pexels",
+  "id": "5128086",
+  "photographer": "Nataliya Vaitkevich",
+  "photographerUrl": "https://www.pexels.com/@n-voitkevich",
+  "url": "https://www.pexels.com/photo/stainless-steel-bread-knife-on-white-textile-5128086/",
+  "added": "2026-12-15"
  }
 }

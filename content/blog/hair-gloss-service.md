@@ -8,6 +8,10 @@ description: What a hair gloss is, how long it lasts, how it differs from a glaz
 date: 2027-01-13
 pillar: money
 keywords: hair gloss, what is a hair gloss, how long does hair gloss last, hair glaze vs gloss, hair gloss near me
+photo: hair-gloss-service
+photoAlt: A colorist in black gloves brushes color through a client's damp brown hair.
+photoCredit: Maria Geller
+photoCreditUrl: https://www.pexels.com/photo/woman-having-her-hair-done-by-the-hairdresser-4981460/
 photoTerms: colorist applying gloss to client hair at salon bowl | stylist blow drying shiny brunette hair in salon | hair color bowl and brush on salon station
 status: draft
 ---
