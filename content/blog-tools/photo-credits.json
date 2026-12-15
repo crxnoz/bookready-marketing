@@ -334,5 +334,45 @@
   "photographerUrl": "https://www.pexels.com/@rdne",
   "url": "https://www.pexels.com/photo/woman-in-white-button-up-shirt-sitting-on-chair-7755224/",
   "added": "2026-12-15"
+ },
+ "about-page-for-beauty-pros": {
+  "source": "pexels",
+  "id": "7388933",
+  "photographer": "John Diez",
+  "photographerUrl": "https://www.pexels.com/@john-diez",
+  "url": "https://www.pexels.com/photo/concentrated-hairdresser-dying-hair-of-black-male-client-7388933/",
+  "added": "2026-12-15"
+ },
+ "client-notes-after-appointment": {
+  "source": "pexels",
+  "id": "20224385",
+  "photographer": "Ionela Mat",
+  "photographerUrl": "https://www.pexels.com/@ionela-mat-268382825",
+  "url": "https://www.pexels.com/photo/beauty-salon-wallpaper-20224385/",
+  "added": "2026-12-15"
+ },
+ "booking-qr-code": {
+  "source": "pexels",
+  "id": "7697324",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/man-in-orange-polo-shirt-wearing-white-hat-7697324/",
+  "added": "2026-12-15"
+ },
+ "how-to-build-clientele": {
+  "source": "pexels",
+  "id": "8834079",
+  "photographer": "Kampus Production",
+  "photographerUrl": "https://www.pexels.com/@kampus",
+  "url": "https://www.pexels.com/photo/elderly-woman-getting-a-haircut-8834079/",
+  "added": "2026-12-15"
+ },
+ "cancellation-waitlist": {
+  "source": "pexels",
+  "id": "7755653",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/a-client-choosing-on-a-nail-color-palette-7755653/",
+  "added": "2026-12-15"
  }
 }

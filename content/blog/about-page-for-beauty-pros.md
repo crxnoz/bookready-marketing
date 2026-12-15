@@ -8,6 +8,10 @@ description: What a new client checks on your about section, the five sentences 
 date: 2026-12-24
 pillar: your-site
 keywords: about page for salon, about me for hairstylist
+photo: about-page-for-beauty-pros
+photoAlt: A hair stylist with pink hair brushes color onto a client's curly hair.
+photoCredit: John Diez
+photoCreditUrl: https://www.pexels.com/photo/concentrated-hairdresser-dying-hair-of-black-male-client-7388933/
 photoTerms: hair colorist smiling with client during color appointment | lash artist portrait in a home lash studio | brow specialist talking with new client before service
 status: draft
 ---
