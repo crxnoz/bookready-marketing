@@ -8,11 +8,11 @@ description: How to take pictures of nails on your phone: window light, a plain 
 date: 2027-01-01
 pillar: your-site
 keywords: how to take pictures of nails, how to take pictures of your nails
+photoTerms: nail technician photographing client manicure with phone | manicured hands on plain background natural light | nail artist taking photo of nail art in studio
 photo: how-to-take-pictures-of-nails
 photoAlt: Two hands with neat nude almond nails rest on a red dress in daylight.
 photoCredit: Zulfugar Karimov
 photoCreditUrl: https://www.pexels.com/photo/close-up-of-hands-with-elegant-manicure-and-orange-bag-39365948/
-photoTerms: nail technician photographing client manicure with phone | manicured hands on plain background natural light | nail artist taking photo of nail art in studio
 status: draft
 ---
 

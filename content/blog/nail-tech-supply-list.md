@@ -8,11 +8,11 @@ description: A nail tech supply list for beginners, in the order to buy it: sani
 date: 2027-01-08
 pillar: going-solo
 keywords: nail tech supply list, nail tech kit for beginners, how to become a nail tech at home
+photoTerms: nail technician organizing polish and tools at station | nail tools laid out on manicure table | nail tech setting up home nail studio
 photo: nail-tech-supply-list
 photoAlt: A nail station with a cup of art brushes, a small bottle of oil and a potted plant on a white table.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/green-plant-on-the-table-7755452/
-photoTerms: nail technician organizing polish and tools at station | nail tools laid out on manicure table | nail tech setting up home nail studio
 status: draft
 ---
 

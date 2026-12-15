@@ -8,11 +8,11 @@ description: Put a QR code for your booking page where clients already stand: th
 date: 2026-12-30
 pillar: your-site
 keywords: booking qr code, qr code for booking appointments
+photoTerms: barber showing client finished cut in station mirror | hair stylist styling client hair salon mirror reflection | braider handing business card to client after appointment
 photo: booking-qr-code
 photoAlt: A smiling client holds a mirror in the barber chair while the barber stands behind him.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/man-in-orange-polo-shirt-wearing-white-hat-7697324/
-photoTerms: barber showing client finished cut in station mirror | hair stylist styling client hair salon mirror reflection | braider handing business card to client after appointment
 status: draft
 ---
 

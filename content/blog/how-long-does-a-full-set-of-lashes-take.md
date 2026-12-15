@@ -8,11 +8,11 @@ description: How long a full set of lash extensions takes, classic to volume, ho
 date: 2027-01-07
 pillar: the-week
 keywords: how long does a full set of lashes take, lash fill vs full set, how often lash extensions, how long does a full set of lashes last
+photoTerms: lash artist applying eyelash extensions to relaxed client | client lying on lash bed during extension appointment | lash technician isolating lashes with tweezers
 photo: how-long-does-a-full-set-of-lashes-take
 photoAlt: Two pairs of fine lash tweezers, one curved and one straight, on a marble table.
 photoCredit: Nataliya Vaitkevich
 photoCreditUrl: https://www.pexels.com/photo/stainless-steel-bread-knife-on-white-textile-5128086/
-photoTerms: lash artist applying eyelash extensions to relaxed client | client lying on lash bed during extension appointment | lash technician isolating lashes with tweezers
 status: draft
 ---
 

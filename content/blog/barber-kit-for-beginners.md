@@ -8,11 +8,11 @@ description: A barber kit for beginners, in the order to buy it: clippers, a tri
 date: 2027-01-05
 pillar: going-solo
 keywords: barber kit for beginners, best barber kit for beginners, barber starter kit for beginners, barber tips for beginners
+photoTerms: barber tools laid out on station counter | barber cleaning clippers at station | young barber cutting client hair with clippers
 photo: barber-kit-for-beginners
 photoAlt: Barber tools laid out on a towel: clippers, a trimmer, shears, a razor, a comb and a brush.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/tools-at-barbershop-7697712/
-photoTerms: barber tools laid out on station counter | barber cleaning clippers at station | young barber cutting client hair with clippers
 status: draft
 ---
 

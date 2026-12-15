@@ -8,11 +8,11 @@ description: Client notes that let the next visit start where this one ended: th
 date: 2026-12-29
 pillar: coming-back
 keywords: client notes, what to write in client notes
+photoTerms: hair colorist mixing color formula at salon station | lash artist checking eyelash extensions with client in mirror | brow specialist shaping client eyebrows in studio
 photo: client-notes-after-appointment
 photoAlt: A hair colorist brushes color onto a foil over a client's dark hair.
 photoCredit: Ionela Mat
 photoCreditUrl: https://www.pexels.com/photo/beauty-salon-wallpaper-20224385/
-photoTerms: hair colorist mixing color formula at salon station | lash artist checking eyelash extensions with client in mirror | brow specialist shaping client eyebrows in studio
 status: draft
 ---
 

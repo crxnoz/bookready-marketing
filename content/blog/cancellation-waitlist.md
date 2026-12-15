@@ -8,11 +8,11 @@ description: Who goes on a cancellation waitlist, what they tell you, how fast t
 date: 2026-12-28
 pillar: coming-back
 keywords: cancellation waitlist, salon waitlist
+photoTerms: wax specialist shaping client eyebrows with wax | nail technician giving client pedicure in salon chair | esthetician applying face mask to relaxed client
 photo: cancellation-waitlist
 photoAlt: A client and a nail tech choose a color from a fan of polish samples.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/a-client-choosing-on-a-nail-color-palette-7755653/
-photoTerms: wax specialist shaping client eyebrows with wax | nail technician giving client pedicure in salon chair | esthetician applying face mask to relaxed client
 status: draft
 ---
 

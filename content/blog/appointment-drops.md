@@ -8,11 +8,11 @@ description: Appointment drops open a batch of dates on a set day. Who they suit
 date: 2026-12-23
 pillar: the-week
 keywords: appointment drops, booking drops
+photoTerms: nail artist painting detailed nail art on client | barber lining up client hairline with clippers | massage therapist working on client shoulders in calm studio
 photo: appointment-drops
 photoAlt: A nail tech in gloves works on a client's hand at a manicure table.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/woman-in-white-button-up-shirt-sitting-on-chair-7755224/
-photoTerms: nail artist painting detailed nail art on client | barber lining up client hairline with clippers | massage therapist working on client shoulders in calm studio
 status: draft
 ---
 

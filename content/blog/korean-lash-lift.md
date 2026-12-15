@@ -8,11 +8,11 @@ description: What a Korean lash lift is, how it differs from a regular lift, how
 date: 2027-01-11
 pillar: money
 keywords: korean lash lift, what is a korean lash lift, korean lash lift vs regular lash lift, how long does a korean lash lift last
+photoTerms: lash artist performing lash lift on client in studio | close up of lifted natural lashes after treatment | brow and lash technician working on client in bright studio
 photo: korean-lash-lift
 photoAlt: A close-up of a brown eye with long natural lashes and no extensions.
 photoCredit: Kerliane Fernandes
 photoCreditUrl: https://www.pexels.com/photo/close-up-of-a-human-eye-with-brown-iris-41394039/
-photoTerms: lash artist performing lash lift on client in studio | close up of lifted natural lashes after treatment | brow and lash technician working on client in bright studio
 status: draft
 ---
 

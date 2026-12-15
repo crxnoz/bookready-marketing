@@ -8,11 +8,11 @@ description: How Square Appointments pricing is shaped, what really decides your
 date: 2026-12-21
 pillar: switching
 keywords: square appointments pricing plans, square appointments fees, square appointments app, square appointments cost per month, square appointments pricing
+photoTerms: salon owner ringing up client retail products at counter | barber taking card payment from client in shop | hair stylist checking client in at salon front desk
 photo: square-appointments-pricing
 photoAlt: A woman looks at a product beside shelves of retail bottles and jars in a salon.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/woman-in-black-and-white-floral-long-sleeve-shirt-and-blue-denim-jeans-holding-wine-glass-7755660/
-photoTerms: salon owner ringing up client retail products at counter | barber taking card payment from client in shop | hair stylist checking client in at salon front desk
 status: draft
 ---
 

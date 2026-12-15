@@ -8,11 +8,11 @@ description: How to build a clientele as a new hairstylist or barber: start with
 date: 2026-12-31
 pillar: going-solo
 keywords: how to build clientele, how to build a clientele as a hairstylist, how to build clients as a hairstylist, how to get clients as a hairstylist, how to gain clients as a hairstylist, how to get more clients as a hairdresser
+photoTerms: young hairstylist cutting client hair in small salon | new barber talking with client in chair | hairstylist smiling with client at mirror after haircut
 photo: how-to-build-clientele
 photoAlt: A hair stylist trims an older client's short gray hair while the client smiles.
 photoCredit: Kampus Production
 photoCreditUrl: https://www.pexels.com/photo/elderly-woman-getting-a-haircut-8834079/
-photoTerms: young hairstylist cutting client hair in small salon | new barber talking with client in chair | hairstylist smiling with client at mirror after haircut
 status: draft
 ---
 
