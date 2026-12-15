@@ -270,5 +270,29 @@
   "photographerUrl": "https://www.pexels.com/@felix-adams-2546767",
   "url": "https://www.pexels.com/photo/close-up-of-a-woman-getting-a-manicure-5484946/",
   "added": "2026-12-08"
+ },
+ "mindbody-vs-vagaro": {
+  "source": "pexels",
+  "id": "25642668",
+  "photographer": "Тарапата Анна",
+  "photographerUrl": "https://www.pexels.com/@104274529",
+  "url": "https://www.pexels.com/photo/woman-at-beautician-25642668/",
+  "added": "2026-12-15"
+ },
+ "service-menu-descriptions": {
+  "source": "pexels",
+  "id": "7755520",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/a-woman-in-pink-and-white-stripe-shirt-lying-on-the-bed-7755520/",
+  "added": "2026-12-15"
+ },
+ "booking-time-slot-intervals": {
+  "source": "pexels",
+  "id": "7697476",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/a-barber-shaving-a-client-7697476/",
+  "added": "2026-12-15"
  }
 }

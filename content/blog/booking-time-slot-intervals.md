@@ -8,8 +8,12 @@ description: Start times every 15, 30 or 60 minutes shape your day more than you
 date: 2026-12-16
 pillar: the-week
 keywords: appointment time slots, booking time slot interval
+photo: booking-time-slot-intervals
+photoAlt: A barber shapes a client's mustache with a straight razor in a barbershop.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/a-barber-shaving-a-client-7697476/
 photoTerms: barber shaving client with straight razor | hair colorist applying foil highlights to client | nail technician curing gel polish under lamp with client
-status: draft
+status: published
 ---
 
 The start times your booking page offers shape your day more than your opening hours do. Open nine to six with start times every fifteen minutes and you get a different week from nine to six with start times on the hour, even with the same clients and the same services.

@@ -8,8 +8,12 @@ description: How to name and describe each service on your salon menu so clients
 date: 2026-12-15
 pillar: your-site
 keywords: salon service menu, service descriptions for salon
+photo: service-menu-descriptions
+photoAlt: A client lies back with eye pads on while a lash artist prepares her lashes for extensions.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/a-woman-in-pink-and-white-stripe-shirt-lying-on-the-bed-7755520/
 photoTerms: lash artist applying eyelash extensions to relaxed client | barber giving client a skin fade in barbershop | hair colorist applying balayage to client hair
-status: draft
+status: published
 ---
 
 A service menu has one job: to get a client to book the right thing without messaging you first. Every "which one do I book?" DM is a menu that did not do its job, and every client who books a fill when they needed a full set is an appointment that starts with a problem.
