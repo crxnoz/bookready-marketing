@@ -117,9 +117,9 @@ For the large middle (salons that live or die on their brand and their regulars)
 
 The fear of switching keeps a lot of owners on software they have outgrown. In practice it is lighter than it feels. Your client list exports as a CSV from almost any platform, and a good destination imports it for you.
 
-A clean move looks like this: start a trial without touching your current setup, export your client list, hand it over for import, build the new site, connect your payment processor, then swap your Instagram bio link once the new site is ready. Keep the old platform running in parallel until bookings have moved, then cancel it on your own timing.
+A clean move looks like this: start a free account without touching your current setup, export your client list, import it, build the new site, connect your payment processor, then swap your Instagram bio link once the new site is ready. Keep the old platform running in parallel until bookings have moved, then cancel it on your own timing.
 
-BKRDY runs the heaviest lifts (clients, services, upcoming appointments) for free, usually the same day. The full playbook lives on the [migration page](/migration/). The honest point is this: the cost of staying on the wrong platform compounds every month, while the cost of switching is a single quiet afternoon.
+On BKRDY, Kito copies your services and prices from your old page, your client list comes in from a file, and the team adds your upcoming appointments for free, usually the same day. The full playbook lives on the [migration page](/migration/). The honest point is this: the cost of staying on the wrong platform compounds every month, while the cost of switching is a single quiet afternoon.
 
 ## Questions
 
@@ -141,7 +141,7 @@ Rarely. Free tiers usually recover the cost through new-client fees, processing 
 
 ### Can I move my client list between platforms?
 
-Most platforms export a client CSV. BKRDY runs the import for free during migration, usually the same day, so the switch does not cost you your list.
+Most platforms export a client CSV. BKRDY imports it from a CSV or Excel file for free, so the switch does not cost you your list.
 
 ### Which is best for a multi-stylist salon?
 

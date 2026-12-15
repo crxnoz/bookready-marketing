@@ -74,7 +74,7 @@ Not every client commits at checkout, and that is fine. Some genuinely do not kn
 
 The message is simple and useful. "Hi Maya, your lashes are due for a fill this week, here is the link to grab your spot." It lands right when the client is starting to notice the service wearing off, which is exactly when they are most receptive. The key is timing it to the service, not a generic monthly blast. A lash client and a balayage client are on different clocks, and a reminder that is perfectly timed for one is noise for the other.
 
-BKRDY does not send this one for you. Its [reminders](/platform/tools/notifications/) go out for appointments that are already booked, so a client who leaves without a next appointment gets nothing from it. Note who left open and when they are due, then send the message from your own phone, or from a separate tool if your list is long. Your [client record](/platform/tools/customers/) has the last visit and the phone number, so the open-ended goodbye can still become an easy rebook a few weeks later.
+BKRDY does not send this one for you. Its [reminders](/platform/tools/notifications/) go out for appointments that are already booked, so a client who leaves without a next appointment gets nothing from it. It does keep a usual return time for each service and tells you on Home how many clients are due. Ask Kito who they are, then send the message from your own phone, or from a separate tool if your list is long. Your [client record](/platform/tools/customers/) has the last visit and the phone number, so the open-ended goodbye can still become an easy rebook a few weeks later.
 
 ## Make rebooking one tap on their phone.
 

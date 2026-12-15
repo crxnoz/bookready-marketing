@@ -116,7 +116,7 @@ Solo-friendly options run from free to about $30 a month. BKRDY Solo is $18/mo b
 
 ### Will I lose my clients if I switch booking apps?
 
-No, if you own the list. Most apps export a client CSV, and BKRDY runs the import for free during [migration](/migration/), usually the same day. The clients you already have come with you. What you leave behind is a marketplace profile, not your relationships.
+No, if you own the list. Most apps export a client CSV, and BKRDY [imports it for free](/migration/). The clients you already have come with you. What you leave behind is a marketplace profile, not your relationships.
 
 ### Do I need my own website or just a booking link?
 

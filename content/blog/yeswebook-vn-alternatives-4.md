@@ -42,7 +42,7 @@ BKRDY is built specifically for beauty professionals with templates that match s
 
 ### Pros
 
-Designed templates give studios a cohesive online presence so the booking page mirrors the salon experience and photography. The platform applies absolutely **no transaction markup**, which means you only pay Stripe fees on card transactions. Guided setup and free migration from popular booking services let you move quickly without manual CSV work.
+Designed templates give studios a cohesive online presence so the booking page mirrors the salon experience and photography. The platform applies absolutely **no transaction markup**, which means you only pay Stripe fees on card transactions. Guided setup and free migration let you move quickly: its assistant copies your menu from your old page, and your client list comes in from a file.
 
 ### Cons
 

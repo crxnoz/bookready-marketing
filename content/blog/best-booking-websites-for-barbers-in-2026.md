@@ -149,7 +149,7 @@ Partly, on the Studio plan. Each booth renter gets their own login, hours and se
 
 ### How long does migration actually take?
 
-From Booksy, GlossGenius, Acuity and the other common platforms, BKRDY handles the migration for you, free, usually the same day. Services, clients and upcoming appointments all come over. On anything else, like Squire, ask first what can come across.
+From Booksy, GlossGenius, Acuity and the other common platforms, the move to BKRDY is free: Kito copies your menu from your old page or from screenshots, your client list comes in from a file, and the team adds your upcoming appointments, usually the same day. Services, clients and upcoming appointments all come over. On anything else, like Squire, ask first what can come across.
 
 ### Can clients still book by phone if they do not use the website?
 

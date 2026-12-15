@@ -16,7 +16,7 @@ migrated: true
 
 Most owners do not leave Vagaro because they are convinced switching will break their business. Years of clients, calendars, and forms live inside one login, and the fear is that pulling the plug means a week of chaos and a pile of missed appointments. Let us settle that up front: keep Vagaro live while you move and clients can still book the whole time, and the work itself fits in a weekend.
 
-The trick is to never flip a single switch. You run Vagaro and BKRDY side by side, move people over gently, and only cancel the old account once the new one is quietly doing all the work. This guide lays out a seven-step playbook: export your data, import it, build your site, connect payments, soft launch to a few regulars, hard switch your public links, and cancel Vagaro on your own timing. BKRDY handles the heaviest lifts, your services, clients, and upcoming appointments, for free, usually the same day you send the file. If you want the fuller comparison first, our [Vagaro alternative](/compare/vagaro-alternative/) page has the side-by-side. Otherwise, start here.
+The trick is to never flip a single switch. You run Vagaro and BKRDY side by side, move people over gently, and only cancel the old account once the new one is quietly doing all the work. This guide lays out a seven-step playbook: export your data, import it, build your site, connect payments, soft launch to a few regulars, hard switch your public links, and cancel Vagaro on your own timing. BKRDY handles the heaviest lifts for free: Kito copies your services, your client list comes in from a file, and the team adds your upcoming appointments, usually the same day. If you want the fuller comparison first, our [Vagaro alternative](/compare/vagaro-alternative/) page has the side-by-side. Otherwise, start here.
 
 ## What to do the week before you migrate.
 
@@ -86,7 +86,7 @@ Expect a retention offer. Vagaro will very likely pitch you a discount to stay, 
 
 ### How long does the full migration actually take?
 
-Plan on 24 to 48 hours to be functionally migrated. We usually import your client list the same day, you build your site that evening, and you soft launch to a handful of regulars the next morning. The unglamorous parts, like updating every link, trail off over a week or two.
+Plan on 24 to 48 hours to be functionally migrated. Your menu and client list come over the first day, you build your site that evening, and you soft launch to a handful of regulars the next morning. The unglamorous parts, like updating every link, trail off over a week or two.
 
 ### Will I lose bookings during the switch?
 

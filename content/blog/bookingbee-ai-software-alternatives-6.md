@@ -60,7 +60,7 @@ The most concrete advantage is that BKRDY combines a studio-grade website and bo
 
 ### Real World Use Case
 
-A solo lash artist switches from a marketplace booking link to BKRDY, sends an export so the BKRDY team can move client data in the free migration, sets a deposit rule that scales with the price, and publishes a gallery-driven site. The artist then uses client history to write follow-ups by hand, while automatic reminders go out before each visit.
+A solo lash artist switches from a marketplace booking link to BKRDY, brings the client list over from a file for free, sets a deposit rule that scales with the price, and publishes a gallery-driven site. The artist then uses client history to write follow-ups by hand, while automatic reminders go out before each visit.
 
 ### Pricing
 
@@ -331,7 +331,7 @@ Choosing the best platform for integrated studio websites and booking systems de
 
 Handling appointments with generic booking links can weaken your studio’s brand and frustrate clients. BKRDY offers a unique solution designed specifically for solo lash artists, nail technicians, and hairstylists who want a website that merges booking with a showcase of their services. Among these [bookingbee.ai](http://bookingbee.ai) alternatives, BKRDY pairs that website with deposit handling through Stripe, automatic reminders, and a client history kept in one place.
 
-If you want a booking page that looks like part of your studio rather than a generic widget, visit [BKRDY](/templates/). Send your export for the free migration and publish a customized site with built-in reminders and, on paid plans, a waitlist that offers freed times to clients waiting.
+If you want a booking page that looks like part of your studio rather than a generic widget, visit [BKRDY](/templates/). Bring your client list over from a file and publish a customized site with built-in reminders and, on paid plans, a waitlist that offers freed times to clients waiting.
 
 ## FAQ
 
