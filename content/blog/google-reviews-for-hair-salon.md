@@ -8,6 +8,10 @@ description: How to get Google reviews for a hair or beauty salon by hand, insid
 date: 2026-12-17
 pillar: coming-back
 keywords: google reviews for hair salon, google reviews for beauty salon
+photo: google-reviews-for-hair-salon
+photoAlt: A client with short curly hair smiles in the salon chair, a clip still in her hair.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/curly-haired-woman-with-crocodile-hair-clip-7755215/
 photoTerms: hair colorist showing client finished color in salon mirror | lash artist chatting with client after appointment | brow specialist at front desk with smiling client
 status: draft
 ---

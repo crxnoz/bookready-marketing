@@ -8,6 +8,10 @@ description: How to tell clients you are leaving a salon or moving chairs: read 
 date: 2026-12-18
 pillar: going-solo
 keywords: how to tell clients you are leaving a salon, how to tell clients you are moving salons
+photo: tell-clients-you-are-moving
+photoAlt: A hair stylist sits facing an older client and talks with her in front of the salon mirrors.
+photoCredit: Kampus Production
+photoCreditUrl: https://www.pexels.com/photo/a-woman-talking-to-another-person-with-white-hair-8834054/
 photoTerms: hair stylist talking with client in the salon mirror | barber shaking hands with client at the shop door | massage therapist greeting client at studio entrance
 status: draft
 ---

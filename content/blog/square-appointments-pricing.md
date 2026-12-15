@@ -8,6 +8,10 @@ description: How Square Appointments pricing is shaped, what really decides your
 date: 2026-12-21
 pillar: switching
 keywords: square appointments pricing plans, square appointments fees, square appointments app, square appointments cost per month, square appointments pricing
+photo: square-appointments-pricing
+photoAlt: A woman looks at a product beside shelves of retail bottles and jars in a salon.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/woman-in-black-and-white-floral-long-sleeve-shirt-and-blue-denim-jeans-holding-wine-glass-7755660/
 photoTerms: salon owner ringing up client retail products at counter | barber taking card payment from client in shop | hair stylist checking client in at salon front desk
 status: draft
 ---
@@ -61,7 +65,7 @@ It suits you less if you are a service-only pro: no till, no retail, clients who
 
 If you are pricing Square against a booking site of your own, compare like with like, monthly against monthly.
 
-The BKRDY plans: the Free plan is $0, with no card needed. Solo is $18 a month billed annually, or $21 month to month. The Studio plan, for up to six staff, is $29 a month billed annually, or $34 month to month. Studio+ covers up to twelve staff. It is $47 a month billed annually, or $55 month to month. Salon is quoted. Paid plans have a seven day trial with a card, and texts are unlimited on all of them.
+The BKRDY plans: the Free plan is $0, with no card needed. Solo is $18 a month billed annually, or $21 month to month. The Studio plan, for up to six staff, is $29 a month billed annually, or $34 month to month. Studio+ covers up to twelve staff. It is $47 a month billed annually, or $55 month to month. Salon is quoted. The first month of Solo is free when you pay month to month, and the Studio plans and annual billing start with seven days free, all with a card. Texts are unlimited on every paid plan.
 
 What that buys is different from Square. Client payments run through your own Stripe account, with no BKRDY markup on Stripe's own rate, so you still pay processing, just to Stripe. There is no card reader and no register: payment links, saved cards, and marking cash as paid. If a reader on the counter is how your clients pay, Square is the better fit, and that is a real reason to stay.
 

@@ -8,6 +8,10 @@ description: When to raise your prices, how much, who goes first, what regulars 
 date: 2026-12-22
 pillar: money
 keywords: price increase notice salon, salon price increase letter, how to charge for my services, how to price your services as a freelancer
+photo: how-to-raise-your-prices
+photoAlt: An esthetician applies a facial treatment to a client lying on a table in a bright room.
+photoCredit: Ivan S
+photoCreditUrl: https://www.pexels.com/photo/a-woman-having-a-facial-treatment-5659049/
 photoTerms: esthetician performing facial on client in spa room | lash artist applying extensions to client in studio | barber finishing fade on client in barbershop
 status: draft
 ---
