@@ -8,6 +8,10 @@ description: Builder gel vs Gel-X, and where BIAB fits: what each one does, whic
 date: 2027-01-12
 pillar: money
 keywords: builder gel vs gel x, biab vs builder gel, builder gel nails
+photo: builder-gel-vs-gel-x
+photoAlt: A nail tech fits a nail tip onto a client's finger at a manicure table.
+photoCredit: Gabriel Puyén
+photoCreditUrl: https://www.pexels.com/photo/woman-getting-acrylic-nails-6135680/
 photoTerms: nail technician applying builder gel to client nails | nail tech shaping gel extensions in salon | close up of natural gel manicure on client hands
 status: draft
 ---
