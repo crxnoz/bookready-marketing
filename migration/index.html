@@ -8,26 +8,41 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#FCEADC" />
-    <title>Free migration to BKRDY, done for you | BKRDY</title>
-    <meta name="description" content="Switching to BKRDY from Booksy, Vagaro, GlossGenius, Square, Fresha, StyleSeat or Acuity? We move your services, clients and upcoming appointments, free." />
+    <title>Free migration to BKRDY, step by step | BKRDY</title>
+    <meta name="description" content="Leaving Booksy, GlossGenius, Vagaro or Square? Paste your old link and Kito copies your services, prices and photos. How to export your clients, too." />
     <link rel="canonical" href="https://bkrdy.com/migration/" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://bkrdy.com/migration/" />
     <meta property="og:site_name" content="BKRDY" />
-    <meta property="og:title" content="Free migration to BKRDY, done for you | BKRDY" />
-    <meta property="og:description" content="Switching to BKRDY from Booksy, Vagaro, GlossGenius, Square, Fresha, StyleSeat or Acuity? We move your services, clients and upcoming appointments, free." />
+    <meta property="og:title" content="Free migration to BKRDY, step by step | BKRDY" />
+    <meta property="og:description" content="Leaving Booksy, GlossGenius, Vagaro or Square? Paste your old link and Kito copies your services, prices and photos. How to export your clients, too." />
     <meta property="og:image" content="https://bkrdy.com/images/og/v5/migration.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Free migration to BKRDY, done for you | BKRDY" />
-    <meta name="twitter:description" content="Switching to BKRDY from Booksy, Vagaro, GlossGenius, Square, Fresha, StyleSeat or Acuity? We move your services, clients and upcoming appointments, free." />
+    <meta name="twitter:title" content="Free migration to BKRDY, step by step | BKRDY" />
+    <meta name="twitter:description" content="Leaving Booksy, GlossGenius, Vagaro or Square? Paste your old link and Kito copies your services, prices and photos. How to export your clients, too." />
     <meta name="twitter:image" content="https://bkrdy.com/images/og/v5/migration.jpg" />
 
     <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/site.css?v=20261215" />
+    <style>
+      /* This page only: what moves and who moves it, and the export steps. */
+      .mg-list { margin: 0; border-top: 1px solid var(--line); }
+      .mg-list > div { display: grid; grid-template-columns: minmax(0, 1.1fr) 190px minmax(0, 1.7fr); gap: 8px 32px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line); }
+      .mg-list dt { font-size: 20px; font-weight: 600; }
+      .mg-list dd { margin: 0; font-size: 18px; line-height: 1.5; color: var(--text-2); }
+      .mg-list a, .mg-under a, .v-faq .d-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+      .mg-who span { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #EFEBE4; color: var(--ink); font-size: 16px; font-weight: 600; }
+      .mg-who .is-kito { background: #F7E3D6; color: #7A3B22; }
+      .mg-steps { margin: 0 0 22px; padding-left: 1.3em; max-width: 620px; font-size: 18px; line-height: 1.6; color: var(--text-2); }
+      .mg-steps li + li { margin-top: 6px; }
+      .mg-under { margin-top: 18px; max-width: 40ch; }
+      [id="export"], [id="what-moves"] { scroll-margin-top: 110px; }
+      @media (max-width: 860px) { .mg-list > div { grid-template-columns: minmax(0, 1fr) auto; } .mg-list dd:last-child { grid-column: 1 / -1; } .mg-who span { font-size: 15px; } }
+    </style>
 
     <script type="application/ld+json">
       {
@@ -59,7 +74,7 @@
             "name": "How much does it cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nothing. The move is free, and we do the work for you: your services, your clients and your upcoming appointments."
+              "text": "Nothing. Moving over is free on every plan, Free included, and Kito reading your old page doesn’t use up any of your monthly messages."
             }
           },
           {
@@ -67,7 +82,39 @@
             "name": "How long does it take?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Usually the same day, once we have your export. If your move will take longer, we will tell you up front."
+              "text": "Kito reads your old page in about half a minute. Checking what he found and adding your client list takes a few more. Upcoming appointments are added by our team, usually the same day you send them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my app isn’t on your list?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use screenshots. Kito can read your services and prices from pictures of any app, menu or price list. For clients, any spreadsheet with a name and an email or phone on each row works."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my clients get a message?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Nobody on your list gets an email or a text when you add them, and nobody is signed up for texts. You tell them when you are ready."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the AI see my client list?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Kito reads your public booking page or the screenshots you give him. Your client file is read by BKRDY itself, never sent to the AI, and not kept."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I undo it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing goes on your site until you say so. You can undo a client list for 30 days, and you can edit or remove any service whenever you like."
             }
           },
           {
@@ -83,15 +130,7 @@
             "name": "Will my clients have to sign up for something?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Clients book as a guest on your new site, with no account and no password. They will notice a nicer booking page, and that is about it."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What do I set up myself?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your hours, your policies and your Stripe connection, since those are your calls. The editor walks you through each one, and we are an email away if you get stuck."
+              "text": "No. Clients book as a guest on your new site, with no account and no password."
             }
           }
         ]
@@ -162,89 +201,129 @@
       <section class="v-phead">
         <div class="v-wrap v-phead__copy">
           <p class="v-mono v-eyebrow">Switching platforms</p>
-          <h1 class="v-h1 v-h1--page">We move you over, free<span class="d-dot">.</span></h1>
-          <p class="v-lede">Coming from Booksy, Vagaro, GlossGenius, Square, Fresha, StyleSeat or Acuity? We move your services, clients and upcoming appointments for you, at no cost, usually the same day. Keep your old platform running until you are ready.</p>
+          <h1 class="v-h1 v-h1--page">Bring your old page with you<span class="d-dot">.</span></h1>
+          <p class="v-lede">Paste the booking link you have now. Kito copies your services, prices and photos while you watch, then you add your client list from a file. It’s free, and nothing goes on your site until you say so.</p>
           <div class="v-hero__ctas">
             <a class="v-btn" href="https://app.bkrdy.me/register?ref=migration-hero">Start for free <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-            <a class="v-btn v-btn--ghost" href="mailto:hello@bkrdy.com?subject=Migration">Email hello@bkrdy.com</a>
+            <a class="v-btn v-btn--ghost" href="#export">Export your clients</a>
           </div>
         </div>
       </section>
 
-      <section class="v-sec">
+      <!-- ─── How it goes: real screens, invented studio ─── -->
+      <section class="v-sec p-how">
         <div class="v-wrap">
-          <div class="v-head">
-            <div class="v-head__title">
-              <h2 class="v-h2">You send the file. We do the rest<span class="d-dot">.</span></h2>
-            </div>
-            <span></span>
-          </div>
-          <div class="v-steps">
-            <article class="v-card v-step">
-              <p class="v-step__n">01</p>
-              <h3 class="v-h3">Sign up and pick your template.</h3>
-              <p class="v-body">Create your BKRDY account and choose the template your site starts in. Free needs no card, so you can look around before anything moves.</p>
-            </article>
-            <article class="v-card v-step">
-              <p class="v-step__n">02</p>
-              <h3 class="v-h3">Send us your export.</h3>
-              <p class="v-body">Email hello@bkrdy.com with the export from your current platform, usually your client list and your service menu. Not sure how to get it? Tell us where you are and we will help.</p>
-            </article>
-            <article class="v-card v-step">
-              <p class="v-step__n">03</p>
-              <h3 class="v-h3">We move your book.</h3>
-              <p class="v-body">We bring over your services and prices, your clients and your upcoming appointments, so your regulars and your calendar are already there.</p>
-            </article>
-            <article class="v-card v-step">
-              <p class="v-step__n">04</p>
-              <h3 class="v-h3">Check it, then switch.</h3>
-              <p class="v-body">Look it over in your editor, set your hours, policies and Stripe, and share your new link. Cancel your old platform only once you are happy.</p>
-            </article>
-          </div>
+          <h2 class="v-h2">How switching works<span class="d-dot">.</span></h2>
+          <ol class="p-steps p-steps--pics" style="--n: 3">
+            <li><div class="p-steps__pic"><img src="/images/mockups/v1/move-link.webp" srcset="/images/mockups/v1/move-link-s.webp 256w, /images/mockups/v1/move-link.webp 512w" sizes="(max-width: 860px) 60vw, 22vw" alt="Kito asking for an old booking link, on a phone" width="512" height="1009" loading="lazy" decoding="async" /></div><span class="p-steps__n" aria-hidden="true">1</span><h3>Show Kito your old page.</h3><p>Sign up, say where you book now and tap Move me over. Paste your link, or add screenshots of your services and prices.</p></li>
+            <li><div class="p-steps__pic"><img src="/images/mockups/v1/move-found.webp" srcset="/images/mockups/v1/move-found-s.webp 256w, /images/mockups/v1/move-found.webp 512w" sizes="(max-width: 860px) 60vw, 22vw" alt="The services and prices Kito found, ready to check" width="512" height="1009" loading="lazy" decoding="async" /></div><span class="p-steps__n" aria-hidden="true">2</span><h3>Check what he found.</h3><p>Your menu, photos, hours and more, with a tick next to each one. Fix a price, leave something out, then put it on your site.</p></li>
+            <li><div class="p-steps__pic"><img src="/images/mockups/v1/move-clients.webp" srcset="/images/mockups/v1/move-clients-s.webp 256w, /images/mockups/v1/move-clients.webp 512w" sizes="(max-width: 860px) 60vw, 22vw" alt="A client list read from a file, before it is added" width="512" height="1009" loading="lazy" decoding="async" /></div><span class="p-steps__n" aria-hidden="true">3</span><h3>Add your clients.</h3><p>Choose the file from your old app. You see how many are new and who they are before anyone is added. No one gets a message.</p></li>
+          </ol>
         </div>
       </section>
 
-      <section class="v-sec">
+      <!-- ─── What moves, and who moves it ─── -->
+      <section class="v-sec" id="what-moves">
         <div class="v-wrap">
           <div class="v-head">
             <div class="v-head__title">
-              <h2 class="v-h2">The parts that take hours by hand<span class="d-dot">.</span></h2>
+              <h2 class="v-h2">What comes with you<span class="d-dot">.</span></h2>
             </div>
-            <p class="v-body">Typing a whole client list into a new app is the worst part of switching. That part is ours.</p>
+            <p class="v-body">Kito does most of it. Two things need a hand, and two can’t leave your old app.</p>
           </div>
+          <dl class="mg-list">
+            <div><dt>Services, prices and times</dt><dd class="mg-who"><span class="is-kito">Kito</span></dd><dd>Under your own categories. Choices like length or size stay inside the service they belong to.</dd></div>
+            <div><dt>Photos</dt><dd class="mg-who"><span class="is-kito">Kito</span></dd><dd>Every photo he finds goes to your library. You pick which ones your site shows. Free shows six.</dd></div>
+            <div><dt>Hours, address and links</dt><dd class="mg-who"><span class="is-kito">Kito</span></dd><dd>Plus your about text, your booking rules and your social links, when they are on your page.</dd></div>
+            <div><dt>Your team</dt><dd class="mg-who"><span class="is-kito">Kito</span></dd><dd>The names he finds. From GlossGenius, their photos, bios and the services each one does too.</dd></div>
+            <div><dt>Your client list</dt><dd class="mg-who"><span>You, with a file</span></dd><dd>Names, phones, emails, birthdays, notes and last visit, when they are in your export.</dd></div>
+            <div><dt>Upcoming appointments</dt><dd class="mg-who"><span>Our team</span></dd><dd>Email them to <a href="mailto:hello@bkrdy.com?subject=Moving%20my%20appointments">hello@bkrdy.com</a>, as an export or screenshots of your calendar.</dd></div>
+            <div><dt>Saved cards and old reviews</dt><dd class="mg-who"><span>These stay behind</span></dd><dd>They don’t transfer between apps. Clients can save a card with you again on a paid plan.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ─── Links or screenshots ─── -->
+      <section class="v-sec">
+        <div class="v-wrap">
           <div class="v-duo">
             <article class="v-card v-point">
-              <h3 class="v-h3">Your services and prices.</h3>
-              <p class="v-body">Your menu, rebuilt with the names, lengths and prices you use today. From there you can add photos, buffer times, add-ons and sale prices in your editor.</p>
+              <h3 class="v-h3">When a link is enough.</h3>
+              <p class="v-body">Kito reads GlossGenius and Booksy pages and Square sites straight from the link. On another app, paste your link and he’ll try. If your prices aren’t on the page he gets, he tells you.</p>
             </article>
             <article class="v-card v-point">
-              <h3 class="v-h3">Your client list.</h3>
-              <p class="v-body">Your clients come over with the names, phone numbers and emails in your export, so the people who already book with you are in your client book when you open.</p>
-            </article>
-            <article class="v-card v-point">
-              <h3 class="v-h3">Your upcoming appointments.</h3>
-              <p class="v-body">Bookings already on your books move to your BKRDY calendar with the client, service, date and time, so nothing you have promised gets lost in the switch.</p>
-            </article>
-            <article class="v-card v-point">
-              <h3 class="v-h3">Saved cards stay behind.</h3>
-              <p class="v-body">Card details saved on your old platform do not move over. On a paid plan, clients can save a card with you again, with their consent, and you can use it for balances.</p>
+              <h3 class="v-h3">When to use screenshots.</h3>
+              <p class="v-body">They work from any app, and from a price list on your wall. Add up to six of your services and prices. A long screenshot of the whole page is fine.</p>
             </article>
           </div>
         </div>
       </section>
 
+      <!-- ─── Export your clients (keep the steps the same as the app's: ClientImport.tsx EXPORTS) ─── -->
+      <section class="v-sec" id="export">
+        <div class="v-wrap v-faq">
+          <div class="v-head__title">
+            <h2 class="v-h2">Get your client list out<span class="d-dot">.</span></h2>
+            <p class="v-body mg-under">Pick your app. You want a CSV or Excel file, and BKRDY works out the columns. Apps move their buttons around, so if yours looks different, write to <a href="mailto:hello@bkrdy.com?subject=Exporting%20my%20clients">hello@bkrdy.com</a> and we’ll find it with you.</p>
+          </div>
+          <div class="v-faq__list">
+            <details>
+              <summary>Square<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>On a computer, open your Square Dashboard and go to Customers, then Directory.</li><li>Press Import / Export, then Export customers.</li></ol>
+            </details>
+            <details>
+              <summary>Booksy<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>On a computer, open Booksy Biz and go to Clients.</li><li>Look for Export under More options. If it isn’t there, ask Booksy’s support for your client list.</li></ol>
+            </details>
+            <details>
+              <summary>GlossGenius<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>Ask GlossGenius support for your client list as a CSV file.</li></ol>
+            </details>
+            <details>
+              <summary>Vagaro<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>On a computer, go to Reports, then Customers, then Customer List.</li><li>Press Export and choose Excel or CSV. Only the owner’s login can.</li></ol>
+              <p><a class="d-link" href="/guides/migrate-from-vagaro/">The full guide to leaving Vagaro</a></p>
+            </details>
+            <details>
+              <summary>Fresha<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>Open Clients and your clients list.</li><li>Press Options at the top right and choose CSV or Excel.</li></ol>
+            </details>
+            <details>
+              <summary>StyleSeat<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>Open the Clients tab, tap the three dots and choose Export Client List.</li><li>StyleSeat emails you the file.</li></ol>
+            </details>
+            <details>
+              <summary>Acuity<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>Open Clients and press Import/export.</li><li>Choose Export client list.</li></ol>
+              <p><a class="d-link" href="/guides/export-clients-from-acuity/">The full Acuity export guide</a></p>
+            </details>
+            <details>
+              <summary>Another app, or a spreadsheet<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <ol class="mg-steps"><li>Look for Export on your old app’s clients page.</li><li>Your own spreadsheet works too: a name on each row, with an email or a phone.</li></ol>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─── More reading ─── -->
       <section class="v-sec">
         <div class="v-wrap">
           <div class="v-head">
             <div class="v-head__title">
-              <h2 class="v-h2">Seven platforms, one move<span class="d-dot">.</span></h2>
+              <h2 class="v-h2">Before you switch<span class="d-dot">.</span></h2>
             </div>
-            <span></span>
+            <p class="v-body">Guides for the move itself, and how BKRDY compares.</p>
           </div>
-          <div class="v-prose">
-            <p>We move studios from Booksy, Vagaro, GlossGenius, Square, Fresha, StyleSeat and Acuity. Each one exports a little differently. If you are not sure what yours lets you download, write to us before you sign up and we will tell you exactly what we need.</p>
-            <p>On something else, like another app or a spreadsheet? Write to hello@bkrdy.com and tell us what you have. We will tell you honestly what we can bring over before you change anything.</p>
-          </div>
+          <nav class="v-links" aria-label="Guides for switching">
+            <a href="/blog/transfer-appointments-new-booking-system/">Moving upcoming appointments without losing one <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="/guides/migrate-from-vagaro/">Leaving Vagaro, step by step <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="/guides/export-clients-from-acuity/">Exporting your clients from Acuity <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="/compare/glossgenius-alternative/">BKRDY next to GlossGenius <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="/compare/booksy-alternative/">BKRDY next to Booksy <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="/compare/square-appointments-alternative/">BKRDY next to Square Appointments <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="/compare/fresha-alternative/">BKRDY next to Fresha <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="/compare/styleseat-alternative/">BKRDY next to StyleSeat <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </nav>
         </div>
       </section>
 
@@ -257,11 +336,27 @@
           <div class="v-faq__list">
             <details>
               <summary>How much does it cost?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p>Nothing. The move is free, and we do the work for you: your services, your clients and your upcoming appointments.</p>
+              <p>Nothing. Moving over is free on every plan, Free included, and Kito reading your old page doesn’t use up any of your monthly messages.</p>
             </details>
             <details>
               <summary>How long does it take?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p>Usually the same day, once we have your export. If your move will take longer, we will tell you up front.</p>
+              <p>Kito reads your old page in about half a minute. Checking what he found and adding your client list takes a few more. Upcoming appointments are added by our team, usually the same day you send them.</p>
+            </details>
+            <details>
+              <summary>What if my app isn’t on your list?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <p>Use screenshots. Kito can read your services and prices from pictures of any app, menu or price list. For clients, any spreadsheet with a name and an email or phone on each row works.</p>
+            </details>
+            <details>
+              <summary>Will my clients get a message?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <p>No. Nobody on your list gets an email or a text when you add them, and nobody is signed up for texts. You tell them when you are ready.</p>
+            </details>
+            <details>
+              <summary>Does the AI see my client list?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <p>No. Kito reads your public booking page or the screenshots you give him. Your client file is read by BKRDY itself, never sent to the AI, and not kept.</p>
+            </details>
+            <details>
+              <summary>Can I undo it?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <p>Nothing goes on your site until you say so. You can undo a client list for 30 days, and you can edit or remove any service whenever you like.</p>
             </details>
             <details>
               <summary>Do I cancel my old platform first?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
@@ -269,11 +364,7 @@
             </details>
             <details>
               <summary>Will my clients have to sign up for something?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p>No. Clients book as a guest on your new site, with no account and no password. They will notice a nicer booking page, and that is about it.</p>
-            </details>
-            <details>
-              <summary>What do I set up myself?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p>Your hours, your policies and your Stripe connection, since those are your calls. The editor walks you through each one, and we are an email away if you get stuck.</p>
+              <p>No. Clients book as a guest on your new site, with no account and no password.</p>
             </details>
           </div>
         </div>
@@ -284,9 +375,9 @@
         <div class="v-wrap">
           <div class="v-night">
             <div class="v-night__copy">
-              <p class="v-mono v-eyebrow">Free, done for you</p>
-              <h2 class="v-h2">Bring your book.<br />We'll carry it<span class="d-dot">.</span></h2>
-              <p class="v-body">Sign up, send your export to hello@bkrdy.com, and we move your services, clients and upcoming appointments, usually the same day.</p>
+              <p class="v-mono v-eyebrow">Free to move, free to start</p>
+              <h2 class="v-h2">Your menu is already written.<br />Bring it over<span class="d-dot">.</span></h2>
+              <p class="v-body">Have your booking link ready and sign up. Rather have a hand with it? Write to hello@bkrdy.com and we’ll move you over ourselves.</p>
               <div class="v-night__ctas">
                 <a class="v-btn" href="https://app.bkrdy.me/register?ref=migration-final">Start for free</a>
                 <a class="v-btn v-btn--ghost" href="/pricing/">See pricing</a>

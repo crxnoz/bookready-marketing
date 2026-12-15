@@ -56,13 +56,13 @@ A raw export is rarely import-ready. Ten minutes of cleanup now saves headaches 
 
 Start by deleting duplicate rows, which usually show up as the same email appearing two or three times because a client booked under slightly different details over the years. Next, verify the email column actually contains emails, not placeholder text like "no email on file" that some older accounts store as a literal string. Then standardize the phone format if you can, so numbers are consistent rather than a mix of dashes, dots, and country codes. Finally, add a new column to flag your VIP or highest-revenue clients, using the total revenue field from the export as your guide. That tag makes it easy to set up loyalty or priority booking on your next platform.
 
-If this sounds tedious, it is, and you do not have to do it alone. When you migrate to BKRDY, we work from your export as part of the free import and tell you about anything that looks off, so you do not have to perfect the spreadsheet first.
+If this sounds tedious, it is, and you do not have to do it alone. When you migrate to BKRDY, the import spots repeats and shows you what it found before anyone is added, so you do not have to perfect the spreadsheet first.
 
 ## Import it, or keep it as a backup.
 
 Once your file is clean, there are two paths, and they are not mutually exclusive.
 
-**Path A: import into a new platform.** If you are moving to BKRDY, you do not need to format anything special. Send us the CSV during migration and we run the import for free, usually the same day, bringing over names, emails and phones. The full process is laid out on the [migration page](/migration/), and you can see plan options on the [pricing page](/pricing/) if you are still deciding.
+**Path A: import into a new platform.** If you are moving to BKRDY, you do not need to format anything special. Go to Customers, press Import and choose the CSV. You see how many clients are new before anyone is added, and it is free. The full process is laid out on the [migration page](/migration/), and you can see plan options on the [pricing page](/pricing/) if you are still deciding.
 
 **Path B: keep it as a backup.** If you are staying on Acuity for now, still hold onto the file properly. Save it to two places, a cloud drive plus a local copy, so a single lost laptop does not erase it. Tag the file name with the export date so you always know how fresh it is. Then set a calendar reminder to re-export every 90 days. A backup you took once and forgot is barely a backup at all.
 
@@ -76,7 +76,7 @@ The simplest safeguard for all of this is a screenshot. Anything you want to rem
 
 ## Ready to migrate? Here is what happens next.
 
-If the export was the first step toward switching, the rest is lighter than you might expect. Start a BKRDY trial, send us your cleaned CSV, and we handle the import. Most migrations finish the same day, with services, clients and upcoming appointments brought across so you are not rebuilding from scratch.
+If the export was the first step toward switching, the rest is lighter than you might expect. Start on BKRDY for free, paste your Acuity link or add screenshots of your menu, and Kito copies your services and prices. Then add your CSV, and you are not rebuilding from scratch.
 
 You can build your site and review the imported data on the Free plan, which has no card and no expiry, before committing to anything. When you want more, the first month of Solo is free with a card. Solo pros in particular tend to be live the same day. If you want the full picture first, read the [migration guide](/migration/), check plans on the [pricing page](/pricing/), or see how the two platforms stack up on our [Acuity alternative comparison](/compare/acuity-alternative/). Built for one-person businesses? The [solo pros page](/for-solo-pros/) shows what a designed site looks like for a team of one.
 
@@ -100,7 +100,7 @@ No. Exporting does not affect your subscription in any way. Your account keeps r
 
 ### Can BKRDY import the Acuity CSV directly?
 
-Yes. Send it to us during the free migration and we run the import for you. Most setups are live the same day, with services, clients and upcoming appointments brought over. You do not need to format anything special first.
+Yes. Go to Customers, press Import and choose the file. BKRDY works out the columns, shows you who is new and adds them when you say so. You do not need to format anything special first. Upcoming appointments go to hello@bkrdy.com and the team adds them for free.
 
 ### What if my CSV is missing emails or phones?
 

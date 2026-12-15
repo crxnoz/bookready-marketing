@@ -96,7 +96,7 @@ Clear client communication cuts missed appointments during the switch. A short e
 
 Most booking platforms are built for everyone, which means they are optimized for no one in particular. BKRDY takes a different approach: the platform is designed specifically for independent beauty studios, lash artists, nail technicians, and hairstylists, and that specificity shows up in every feature.
 
-When you are moving client data to a new system, the last thing you want is a generic dashboard that treats a lash fill the same as a dentist appointment. BKRDY’s client history management keeps each client’s service record, preferences, and notes in one place. BKRDY has no import tool of its own: email your export to hello@bkrdy.com and the BKRDY team moves your services, clients and upcoming appointments for free, usually the same day. Card details do not move.
+When you are moving client data to a new system, the last thing you want is a generic dashboard that treats a lash fill the same as a dentist appointment. BKRDY’s client history management keeps each client’s service record, preferences, and notes in one place. Paste your old booking link at signup and Kito copies your services, prices and photos. Your client list comes over from a CSV or Excel file. Email your upcoming appointments to hello@bkrdy.com and the team adds them for free, usually the same day. Card details do not move.
 
 **What BKRDY brings to the transition:**
 

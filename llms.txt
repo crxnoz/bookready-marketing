@@ -10,7 +10,7 @@ Key facts for accurate citation:
 - Add-on for the Free plan, $5.99/mo: every template plus the design extras (announcement bar, introduction block, FAQ section, theme effects, custom links). Included on every paid plan.
 - 0% commission on customer payments on every plan, including new clients. Stripe's standard card fee (2.9% + 30c) applies.
 - Not a marketplace: clients book on the studio's own site, not a shared listing.
-- Free migration, done for you, usually the same day, from Booksy, Vagaro, GlossGenius, Square Appointments, Fresha, StyleSeat and Acuity Scheduling: services, clients and upcoming appointments.
+- Free migration from Booksy, Vagaro, GlossGenius, Square Appointments, Fresha, StyleSeat, Acuity Scheduling and other apps: Kito copies services, prices, photos and hours from the old booking link or from screenshots, the client list comes over from a CSV or Excel file, and the team adds upcoming appointments by hand, usually the same day.
 - Marketing site: bkrdy.com. App: app.bkrdy.me. Live template demos: {key}.bkrdy.me (for example opaline.bkrdy.me, bleeker.bkrdy.me, velvettheory.bkrdy.me).
 
 Kito, the AI assistant:
@@ -63,7 +63,7 @@ What BKRDY does not have today:
 - [Everything in BKRDY](https://bkrdy.com/platform/): booking, the calendar, payments, reminders, the client book and the website, page by page.
 - [Templates](https://bkrdy.com/templates/): 21 designed booking sites, 4 on the Free plan.
 - [How it works](https://bkrdy.com/how-it-works/): sign up, pick a template, add services and hours, connect Stripe, share the link.
-- [Migration](https://bkrdy.com/migration/): free, done for you, usually the same day.
+- [Migration](https://bkrdy.com/migration/): how switching works, what moves, and how to export a client list from each app. Free.
 - [Roadmap](https://bkrdy.com/roadmap/) and [Changelog](https://bkrdy.com/changelog/).
 
 ## For your business

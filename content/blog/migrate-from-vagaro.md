@@ -34,17 +34,17 @@ Click Export and choose CSV when Vagaro asks for a format. The file that downloa
 
 One honest caveat. Vagaro does not export appointment history as cleanly as it exports the client list. The names and contact details come out tidy, but a full visit-by-visit record is messier and sometimes needs a separate report. That is fine. For a smooth migration, the client list is the file that carries the weight. Save it somewhere safe and move on.
 
-## Start your BKRDY trial and send us the file.
+## Sign up and show Kito your menu.
 
 Head to bkrdy.com and sign up. The Free plan needs no card, so there is zero risk in setting things up before you commit, and the first month of Solo is free with a card. Once you have an account, you are ready for the free lift.
 
-Email your Vagaro export and those screenshots to hello@bkrdy.com. For most accounts, the team runs the import the same day. We do not just dump a spreadsheet in either. Using the screenshots you took last week, we rebuild your service menu so the structure matches what your clients already know, right down to service names and durations. Your hours, policies and Stripe connection stay with you, since those are your calls.
+Say you book on Vagaro now and tap Move me over. Add the screenshots you took last week and Kito, the assistant inside BKRDY, copies your services, prices and durations. You check the list before any of it goes on your site. Next, choose your Vagaro export and you see how many clients are new before they are added. Nobody gets a message. Then email your upcoming appointments to hello@bkrdy.com and the team adds them, usually the same day. Your hours, policies and Stripe connection stay with you, since those are your calls.
 
-This is the part owners dread and it is the part we take off your plate entirely. You are not re-typing three hundred clients at midnight. You send one file, we do the tedious reconstruction, and you get a working account back. If anything looks off, we fix it before you go live. See exactly how the handoff works on our [migration](/migration/) page.
+This is the part owners dread and it is the part we take off your plate entirely. You are not re-typing three hundred clients at midnight. If anything looks off, write to us and we will fix it with you before you go live. See exactly how the handoff works on our [migration](/migration/) page.
 
 ## Pick a template and customize your copy.
 
-This is the fun step, and it is the one Vagaro never really gave you. On Vagaro your booking page looked like every other Vagaro page. On BKRDY you pick a designed template that looks like your brand, not a scheduling tool. There are fifteen to choose from, four of them on the Free plan.
+This is the fun step, and it is the one Vagaro never really gave you. On Vagaro your booking page looked like every other Vagaro page. On BKRDY you pick a designed template that looks like your brand, not a scheduling tool. There are twenty-one to choose from, four of them on the Free plan.
 
 Pick by mood, not just by industry. A hair salon could land on Sunday Best for something soft and feminine, on Velvet Theory for moody and luxe, or on Opaline for quiet luxury. The right question is what your shop feels like when someone walks in, then match the template to that feeling. Browse them all on the [templates](/templates/) page and try a couple before you settle.
 
