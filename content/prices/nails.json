@@ -1,0 +1,99 @@
+{
+ "trade": "Nails",
+ "start": "gel_manicure",
+ "menus": 37,
+ "states": 23,
+ "month": "December 2026",
+ "services": [
+  {
+   "key": "classic_manicure",
+   "label": "Classic manicure",
+   "n": 18,
+   "low": 19,
+   "mid": 25,
+   "high": 33,
+   "minutes": 35,
+   "timed": 4
+  },
+  {
+   "key": "gel_manicure",
+   "label": "Gel manicure",
+   "n": 30,
+   "low": 35,
+   "mid": 41,
+   "high": 51,
+   "minutes": 55,
+   "timed": 12
+  },
+  {
+   "key": "builder_gel",
+   "label": "Builder gel (BIAB)",
+   "n": 28,
+   "low": 50,
+   "mid": 60,
+   "high": 76,
+   "minutes": 90,
+   "timed": 14
+  },
+  {
+   "key": "dip_powder",
+   "label": "Dip powder",
+   "n": 18,
+   "low": 45,
+   "mid": 50,
+   "high": 63,
+   "minutes": 60,
+   "timed": 1
+  },
+  {
+   "key": "acrylic_full_set",
+   "label": "Acrylic full set",
+   "n": 25,
+   "low": 40,
+   "mid": 55,
+   "high": 77,
+   "minutes": 90,
+   "timed": 4
+  },
+  {
+   "key": "acrylic_fill",
+   "label": "Acrylic fill",
+   "n": 19,
+   "low": 30,
+   "mid": 45,
+   "high": 62,
+   "minutes": 60,
+   "timed": 3
+  },
+  {
+   "key": "gel_x_full_set",
+   "label": "Gel-X full set",
+   "n": 27,
+   "low": 58,
+   "mid": 65,
+   "high": 80,
+   "minutes": 90,
+   "timed": 15
+  },
+  {
+   "key": "classic_pedicure",
+   "label": "Classic pedicure",
+   "n": 18,
+   "low": 30,
+   "mid": 37,
+   "high": 50,
+   "minutes": 45,
+   "timed": 4
+  },
+  {
+   "key": "removal",
+   "label": "Removal on its own",
+   "n": 22,
+   "low": 10,
+   "mid": 15,
+   "high": 20,
+   "minutes": 30,
+   "timed": 11
+  }
+ ]
+}

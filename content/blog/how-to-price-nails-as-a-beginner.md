@@ -34,7 +34,7 @@ Here is a worked example with round numbers. Put your own in.
 2. **Turn your fixed costs into an hour.** Rent or a room share, insurance, booking software, laundry, the lamp you will replace. Say $800 a month. If you do 100 client hours a month, that is $8 an hour.
 3. **Pick what you need to earn an hour.** Not what you hope for, what you need. Say $30 an hour.
 4. **Time yourself honestly.** From greeting the client to wiping down the table. Say a gel manicure takes you 90 minutes right now.
-5. **Do the sum.** $30 plus $8 is $38 an hour. For 1.5 hours that is $57, plus $4 of product, so $61. Call it $60.
+5. **Do the sum.** $30 plus $8 is $38 an hour. For 1.5 hours that is $57, plus $4 of product, so $61. Call it $60. The [price calculator](/guides/price-calculator/) does this part for you.
 6. **Raise it as you get faster and your book fills.** More on that below.
 
 Now look at the cheapest salon nearby at $35. At your current speed, $35 minus $4 of product is $31 for 90 minutes, about $20.67 an hour, and after your $8 of fixed costs you are earning under $13 an hour. That is the number you would have been working for without knowing it.

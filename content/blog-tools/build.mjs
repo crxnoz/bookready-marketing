@@ -200,7 +200,7 @@ function articlePage(p, related, sh) {
     <div class="bq-wrap">
       <p class="bq-crumb"><a href="/${S.path}/">${S.crumb}</a> <span aria-hidden="true">/</span> <em>${esc(pil.label)}</em></p>
       <h1 class="bq-h">${esc(p.title)}</h1>
-      <p class="bq-meta"><time datetime="${esc(p.date)}">${fmtDate(p.date)}</time> <span aria-hidden="true">·</span> <span>${p.minutes} min read</span></p>
+      <p class="bq-meta">${p.updated ? `<time datetime="${esc(p.updated)}">Updated ${fmtDate(p.updated)}</time>` : `<time datetime="${esc(p.date)}">${fmtDate(p.date)}</time>`} <span aria-hidden="true">·</span> <span>${p.minutes} min read</span></p>
       <div class="bq-lede">${p.lede}</div>
       ${photoFigure(p)}
       <div class="bq-body">
@@ -277,6 +277,7 @@ function hubPage(section, posts, sh) {
 }
 
 // ── the page shell ───────────────────────────────────────────────────────────
+const CALC = '?v=1'; // the same for calc.css and calc.js, which only the price pages load
 const V = '?v=20261215'; // bump when site.css or site.js changes: the host caches them for an hour
 
 function page({ title, description, path, og, ogType, ld, body, sh, section, head }) {
@@ -310,7 +311,7 @@ ${head}
 
   <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/site.css${V}" />
+  <link rel="stylesheet" href="/site.css${V}" />${/class="(?:pc|bq-table bq-prices)"/.test(body) ? `\n  <link rel="stylesheet" href="/calc.css${CALC}" />` : ''}
 
 ${ld.map(x => `  <script type="application/ld+json">\n${JSON.stringify(x, null, 2).split('\n').map(l => '  ' + l).join('\n')}\n  </script>`).join('\n')}
 </head>
@@ -326,7 +327,7 @@ ${sh.footer}
 
   <script src="/nav.js"></script>
   <script src="/site.js${V}" defer></script>
-  <script src="/blog.js"></script>
+  <script src="/blog.js"></script>${body.includes('data-price-calc') ? `\n  <script src="/calc.js${CALC}" defer></script>` : ''}
 </body>
 </html>
 `;

@@ -1,0 +1,109 @@
+{
+ "trade": "Waxing",
+ "start": "brazilian",
+ "menus": 35,
+ "states": 24,
+ "month": "December 2026",
+ "services": [
+  {
+   "key": "brow",
+   "label": "Eyebrow wax",
+   "n": 33,
+   "low": 18,
+   "mid": 24,
+   "high": 30,
+   "minutes": 15,
+   "timed": 9
+  },
+  {
+   "key": "lip",
+   "label": "Lip wax",
+   "n": 34,
+   "low": 10,
+   "mid": 15,
+   "high": 20,
+   "minutes": 15,
+   "timed": 9
+  },
+  {
+   "key": "chin",
+   "label": "Chin wax",
+   "n": 32,
+   "low": 10,
+   "mid": 15,
+   "high": 21,
+   "minutes": 15,
+   "timed": 8
+  },
+  {
+   "key": "underarm",
+   "label": "Underarm wax",
+   "n": 34,
+   "low": 18,
+   "mid": 25,
+   "high": 31,
+   "minutes": 15,
+   "timed": 9
+  },
+  {
+   "key": "bikini_line",
+   "label": "Bikini line wax",
+   "n": 27,
+   "low": 32,
+   "mid": 40,
+   "high": 55,
+   "minutes": 30,
+   "timed": 6
+  },
+  {
+   "key": "brazilian",
+   "label": "Brazilian wax",
+   "n": 31,
+   "low": 55,
+   "mid": 70,
+   "high": 80,
+   "minutes": 40,
+   "timed": 8
+  },
+  {
+   "key": "half_leg",
+   "label": "Half leg wax",
+   "n": 25,
+   "low": 35,
+   "mid": 46,
+   "high": 63,
+   "minutes": 30,
+   "timed": 6
+  },
+  {
+   "key": "full_leg",
+   "label": "Full leg wax",
+   "n": 32,
+   "low": 60,
+   "mid": 80,
+   "high": 99,
+   "minutes": 60,
+   "timed": 8
+  },
+  {
+   "key": "back",
+   "label": "Back wax",
+   "n": 26,
+   "low": 43,
+   "mid": 60,
+   "high": 73,
+   "minutes": 40,
+   "timed": 6
+  },
+  {
+   "key": "chest",
+   "label": "Chest wax",
+   "n": 18,
+   "low": 30,
+   "mid": 48,
+   "high": 52,
+   "minutes": 30,
+   "timed": 5
+  }
+ ]
+}

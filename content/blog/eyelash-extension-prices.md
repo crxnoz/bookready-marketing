@@ -2,98 +2,122 @@
 key: eyelash-extension-prices
 section: blog
 slug: eyelash-extension-prices
-title: Eyelash extension prices, explained. What sets and fills really cost.
-metaTitle: Eyelash Extension Prices: 2026 Guide | BKRDY
-description: What eyelash extensions cost in 2026: full sets, fills, and by type (classic, hybrid, volume). Plus how lash artists set prices that hold. From BKRDY.
+title: Eyelash extension prices: what 38 real menus charge
+metaTitle: Eyelash Extension Prices 2026: 38 Real Menus | BKRDY
+description: What lash extensions cost, from 38 published US menus: classic $100 to $200, volume $147 to $275, fills about half. With a price calculator.
 date: 2026-06-17
+updated: 2026-12-15
 pillar: money
-keywords: eyelash extension prices
+keywords: eyelash extension prices, how much are lash extensions, lash extension price list, how much is a lash fill, lash extensions cost
 photo: eyelash-extension-prices
 photoAlt: Eyelash extension treatment
+shareCard: eyelash-extension-prices-card-2.jpg
 status: published
 migrated: true
 ---
 
-This guide is for two people. If you are a client trying to figure out what lash extensions should cost before you book, you will get clear ranges and a sense of why one studio charges $120 and another charges $250. If you are a lash artist deciding what to charge, you will get a practical way to set prices that cover your real costs and still feel fair.
+Ask ten people what lash extensions cost and you'll hear everything from $80 to $400. So we stopped asking and read the menus. In December 2026 we went through 38 US lash studios and artists that publish their prices, in 24 states, and wrote down every set, fill and removal.
 
-Here are the headline numbers. A full set of eyelash extensions usually runs $100 to $300 or more. A fill, which keeps an existing set looking full, usually runs $50 to $120. The spread is wide because the price depends on the type of set, the time it takes, the skill of the artist, and where you live. A classic set in a small town might be $110. A mega volume set in a major city might be $300 plus.
+If you're booking lashes, the table tells you what's normal. If you do lashes, keep going: the calculator works out whether normal pays you.
 
-We will start with the ranges and a by-type breakdown, then explain why fills cost less than a new set. After that, we switch fully to the artist side: how to price for time, product, skill, and overhead, and why a designed booking page that carries each price matters as much as the number itself. If you run a lash business, the second half is built for you. Start with the [lash artist page](/for-lash-artists/) for the short version.
+:::answer
+Across 38 published US menus, most lash artists charge $100 to $200 for a classic full set, and the middle price is $133. Hybrid is $128 to $228, volume is $147 to $275, and mega volume is $162 to $332. A fill costs about half of the set it keeps going. We read every price in December 2026.
+:::
 
-## What eyelash extensions cost in 2026.
+## What lash extensions cost, by set
 
-Prices have crept up with rent and product costs, but the shape of the market has not changed much. Here is what to expect, at a glance, before any local adjustment.
+:::menu-prices lashes
 
-A full set is the first appointment, where the artist applies extensions to a clean set of natural lashes. Full sets run from about $100 at the entry end to $300 or more for the densest, most labor-intensive looks. A fill, booked every couple of weeks afterward, replaces the extensions that have shed. Fills run roughly $50 to $120. As a rule of thumb, a fill costs about half of the full set it maintains, sometimes a little less.
+The middle price is the one to trust. Half the menus charge more and half charge less, so one luxury studio doesn't skew it.
 
-Two things move you up or down inside those ranges. The first is the type of set, which we break down in the next section. The second is your market. Dense, high-rent cities like New York, Los Angeles, and Miami sit at the top of every range. Smaller towns and suburbs sit nearer the bottom. Experience matters too: a lash artist with five years and a waitlist charges more than someone three months out of training, and usually delivers a set that lasts longer between fills.
+"From" prices are counted at the starting number, and where a studio charges by artist level we used the middle of its range. None of these include a tip.
 
-| Service | Typical full set | Typical fill |
+## Each step up is about $25
+
+Menus look complicated, but the steps between sets are small and steady. Going from classic to hybrid adds $25 on the middle menu. Hybrid to volume adds $20. Volume to mega volume adds $25.
+
+Those steps are about time. **Classic** is one extension on one natural lash. **Hybrid** mixes classics with small fans. **Volume** is fans of several fine lashes on each natural lash. **Mega volume** uses bigger fans still. Every step is slower work.
+
+So check your own steps. If volume takes you 45 minutes longer than classic and you charge $30 more for it, volume is the worst-paid thing on your menu.
+
+## Lashes cost more in a city
+
+We read nail and waxing menus the same week, and town size barely mattered for either. Lashes are different.
+
+| Full set | Smaller towns | Bigger cities |
 |---|---|---|
-| **Classic** | $100 - $170 | $50 - $75 |
-| **Hybrid** | $140 - $220 | $65 - $95 |
-| **Volume** | $170 - $280 | $75 - $110 |
-| **Mega volume** | $200 - $300+ | $90 - $120 |
+| **Classic** | $125 | $160 |
+| **Hybrid** | $150 | $185 |
+| **Volume** | $170 | $207.50 |
 
-## Classic, hybrid, volume, and mega volume.
+These are middle prices, from 23 menus in towns under about 150,000 people and 15 in bigger cities. It's a small count, and none of them are from New York or Los Angeles itself, so treat it as a lean and not a rule. Fills were nearly the same in both: a classic fill was $72.50 in smaller towns and $75 in cities.
 
-The price climbs with the type because the work climbs with it. Here is what each one actually involves and why it sits where it does.
+## A fill is about half a set
 
-**Classic** is one extension on one natural lash. It is the most natural look, like a great coat of mascara, and the fastest to apply, so it is the entry price. **Hybrid** mixes classic lashes with handmade volume fans, usually around a 70/30 or 50/50 blend, for more texture and fullness. It takes longer and asks for more skill, so it sits a step up. **Volume** is fans of several fine, lightweight lashes placed on each natural lash, which gives a soft, dense, fluffy look. The artist builds each fan by hand, which is slow and delicate. **Mega volume** pushes that further with larger fans of many ultra-fine lashes for a bold, dramatic finish. It is the most time and skill intensive, so it tops the price list.
+On the menus that list both, a classic fill costs 50% of a classic set. Hybrid is the same, and volume is 48%. If you've never worked out your fill price, half of the set is where most of the trade has landed.
 
-| Type | Look | Lashes per natural lash | Time |
-|---|---|---|---|
-| **Classic** | Natural, defined | 1 | ~1.5 - 2 hrs |
-| **Hybrid** | Textured, fuller | 1 + small fans | ~2 hrs |
-| **Volume** | Soft, fluffy | 3 - 6 fan | ~2 - 2.5 hrs |
-| **Mega volume** | Bold, dramatic | 6 - 15+ fan | ~2.5 - 3 hrs |
+Most menus have one fill price for anything between two and three weeks. Six charge more for the third week, usually $10 to $20 more, and that's worth copying: a set at three weeks has lost more lashes and takes longer to fill. Put the weeks on the menu, and say when a fill stops being a fill, so you don't rebuild a nearly empty set for $75.
 
-## Why fills cost less than a new set.
+Here's a menu to copy:
 
-Natural lashes shed on their own cycle. Every day you lose a few, and the extensions on them go too. After two to three weeks, a set that started full looks sparse in spots even though plenty of extensions remain.
+:::copy Lash menu
+FULL SETS
+Classic  $__  2 hours
+Hybrid  $__  2 hours
+Volume  $__  2 hours 15 min
+Mega volume  $__  2 hours 45 min
 
-A fill tops the set back up. The artist removes any grown-out or twisted extensions and adds new ones to the natural lashes that have come in. Because most of the set is still there, a fill takes less time than a full set, often 45 minutes to 90 minutes instead of two hours plus. Less chair time means a lower price, which is why a fill runs about half of the full set.
+FILLS
+Up to 2 weeks, half your lashes still on  $__
+Up to 3 weeks, at least 40% still on  $__
+After 3 weeks, or under 40%, it's a new full set.
 
-Timing matters. Most people book a fill every 2 to 3 weeks. Wait much longer and too few extensions remain for a fill to make sense. Many studios set a cutoff on how many extensions must remain, below which they charge for a new full set instead. That is not a money grab. A near-empty set takes nearly as long to rebuild as a fresh one. Booking on a steady cycle keeps your lashes looking full and keeps your spend predictable. If you want lashes for a one-time event, ask about a strip or a single set with no fill plan.
+ALSO
+Lash lift  $__
+Lash lift and tint  $__
+Removal  $__
 
-## How lash artists actually set prices.
+Come with clean lashes and no mascara.
+A deposit holds your spot and comes off your total.
+Please give me 24 hours if you need to cancel.
+:::
 
-If you are pricing your own services, start from your costs, not from the studio down the street. Copying a competitor copies their rent, their experience, and their mistakes. Build the number from four parts.
+The weeks and the 40% are examples. Pick the line you'll really hold to.
 
-**Time.** A full volume set can hold you for two and a half hours. Decide what your hour is worth and multiply. **Product.** Lashes, adhesive, tape, gel pads, primer, and cleanser add up to a few dollars per set, more for mega volume. **Skill.** Certifications, years in the chair, and retention quality are worth real money, and clients pay for sets that last. **Overhead.** Rent or booth fees, insurance, software, and the no-show you ate last week all belong in the number.
+## What should you charge?
 
-Add those up, then position for your market. If you are the most experienced artist in town with a waitlist, price at the top of your local range and let demand sort it out. If you are building a book, price fairly and compete on quality and reliability, not on being the cheapest. Cheapest attracts clients who leave the moment someone undercuts you. Review your prices at least once a year, and any time product costs jump or your calendar fills faster than you can keep up. A waitlist is the clearest signal you are priced too low.
+:::price-calculator lashes
 
-## Pricing is half the job. Booking is the other half.
+Here's the sum, with the example numbers. You want to earn $50 an hour. Rent, insurance and the rest are $800 a month over 100 hours with clients, so $8 an hour. That's $58. A classic set takes 115 minutes, which is about $111 of time and costs. Add $4 of product and you're at $115.
 
-A good price list does nothing if clients cannot see it clearly or book against it without texting you back and forth. The studios that protect their time best put the whole menu on a booking page where each service carries its own price and duration, and the deposit is charged at booking.
+The middle menu charges $133 for that set. With the same costs, it pays about $59 an hour. That's the number to compare with your own.
 
-That matters more for lashes than almost any other service, because your appointments are long. A two-hour mega volume set that no-shows is a half-day of lost income you cannot fill on short notice. A deposit charged at booking, through [Stripe-backed payments](/platform/tools/payments/), filters out the clients who were never going to show and protects the block of time for the ones who are. The client sees the deposit before they confirm, so there is no awkward conversation later.
+Put in the time from when she walks in to when the bed is ready for the next person. Lash artists often count the lashing and forget the half hour around it.
 
-It also sets the tone. A designed booking page that looks like your brand, not a generic form, tells a new client you are a real studio worth their money. That perception supports the price you worked out in the last section. If you are setting up or rethinking how you take bookings, the [lash artist page](/for-lash-artists/) walks through what a BKRDY lash site includes, and you can browse looks on the [template library](/templates/).
+## Protect the two hours
+
+A no-show on a lash set isn't a gap. It's your whole morning. Take a deposit when they book, not by text afterward, and say what it's for.
+
+In BKRDY the deposit is [one rule for your whole menu](/platform/tools/payments/), a flat amount or a percent of the price, and clients see it before they book. The [lash artist page](/for-lash-artists/) shows how the menu, the times and the deposit look together. For the next visit, [how refill scheduling works](/blog/how-refill-scheduling-works-in-a-lash-business/) covers getting the fill on the calendar before she leaves.
 
 ## Questions
 
-### How much do eyelash extensions cost?
+### How much are lash extensions?
 
-A full set commonly runs $100 to $300 or more, and fills run $50 to $120. The price depends on the set type, from classic up to mega volume, and on your local market. Big cities sit at the top of those ranges, smaller towns near the bottom.
+For a classic full set, most of the 38 menus we read charge $100 to $200, and the middle price is $133. Volume is $147 to $275, with $185 in the middle.
 
-### Why are volume lashes more expensive?
+### How much is a lash fill?
 
-Volume lashes take more time and more skill. The artist hand-makes fans of several fine lashes and places each fan on one natural lash. That is slower, more delicate work than classic, so the price sits higher.
+Most menus charge $54 to $90 for a classic fill, $63 to $100 for hybrid and $77 to $120 for volume. That's about half the price of the matching full set.
 
-### How often do I need fills?
+### How much does it cost to take lash extensions off?
 
-Most people book a fill every 2 to 3 weeks as natural lashes shed and grow. Wait much longer and too few extensions remain, so you may need a new full set instead of a cheaper fill.
+Most of the 19 menus that list removal charge $24 to $50. The middle price is $35.
 
-### How should a lash artist price a full set?
+### Are lash extensions cheaper in a small town?
 
-Cover your time, product, skill, and overhead first, then position for your market. Do not just match the studio down the street. A price built from your real costs holds up better than one copied from a competitor.
+Full sets were on these menus: $125 in the middle for classic in smaller towns, against $160 in bigger cities. Fills were nearly the same.
 
-### Should lash artists require a deposit?
+### How did you get these prices?
 
-Yes. Full sets are long appointments, often two hours or more, so a no-show is expensive. A deposit protects that block of time and is easy to show right at booking, before the client confirms.
-
-### What is the easiest way to take lash bookings and deposits?
-
-A designed booking page that shows each service's price and charges the deposit through Stripe. BKRDY shows clients the deposit before they confirm, so there is no surprise later.
+We opened 38 lash businesses' own websites or booking pages in December 2026 and wrote down the single-visit prices they print, then checked the numbers against the pages again. "Most charge" leaves out the lowest and highest one in ten.

@@ -132,7 +132,7 @@ for (const n of files) {
   else if (r.words > 1400) W.push(`${r.words} words (1,300 is the target ceiling)`);
   if (/—/.test(body) || /—/.test(m.title + m.description)) E.push('an em dash is in the copy');
   if (!/^:::answer/m.test(body)) E.push('no :::answer block');
-  const fences = (body.match(/^:::/gm) || []).length;
+  const fences = (body.match(/^:::(?!menu-prices |price-calculator )/gm) || []).length;
   if (fences % 2) E.push('a ::: block is not closed');
   if (!/^## /m.test(body)) E.push('no ## sections');
   if (r.headings.length < 3) W.push(`only ${r.headings.length} sections`);

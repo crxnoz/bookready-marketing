@@ -1,0 +1,35 @@
+/* The price calculator and the menu price table (content/blog-tools/prices.mjs).
+   Only the pages that have one load this, after site.css. */
+.bq-prices td, .bq-prices th { white-space: nowrap; } .bq-prices td:first-child { white-space: normal; } .bq-prices td:nth-child(n+3), .bq-prices th:nth-child(n+3) { text-align: right; }
+@media (max-width: 520px) { .bq-table.bq-prices { min-width: 0; } .bq-prices td, .bq-prices th { padding-right: 10px; } .bq-prices td:last-child, .bq-prices th:last-child { display: none; } .bq-prices td:nth-child(3), .bq-prices th:nth-child(3) { padding-right: 0; } }
+.bq-body > p.bq-prices__how { margin: 14px 0 0; font-size: 16px; line-height: 1.55; color: var(--text-3); }
+
+.pc { container-type: inline-size; margin: 32px calc(50% - min(480px, 50vw - clamp(20px, 4vw, 32px))) 0; border-radius: 28px; background: var(--paper); color: var(--ink); font-size: 16px; line-height: 1.45; overflow: hidden; }
+.pc-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 12px; align-content: start; padding: 28px; }
+.pc-f { display: block; min-width: 0; } .pc-f > span:first-child { display: block; margin: 0 0 7px; font-weight: 600; } .pc-f--wide { grid-column: 1 / -1; }
+.pc-in { display: flex; align-items: center; gap: 6px; height: 52px; padding: 0 18px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); } .pc-in:focus-within { box-shadow: inset 0 0 0 2px var(--ink); }
+.pc-in i { flex: none; font-style: normal; color: var(--text-3); }
+.pc-in input, .pc-in select { flex: 1; min-width: 0; width: 100%; height: 100%; padding: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 17px; font-weight: 600; color: var(--ink); }
+.pc-in input { appearance: textfield; -moz-appearance: textfield; font-variant-numeric: tabular-nums; } .pc-in input::-webkit-inner-spin-button, .pc-in input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.pc-in--sel { position: relative; padding: 0; } .pc-in select { appearance: none; padding: 0 44px 0 18px; border-radius: 999px; cursor: pointer; } .pc-in--sel::after { content: ""; position: absolute; right: 20px; top: 19px; width: 9px; height: 9px; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
+.pc-more { grid-column: 1 / -1; } .pc-more summary { display: flex; flex-wrap: wrap; align-items: center; gap: 0 6px; min-height: 44px; color: var(--ink2); cursor: pointer; list-style: none; } .pc-more summary::-webkit-details-marker { display: none; }
+.pc-more summary::after { content: "Change"; margin-left: auto; font-weight: 600; color: var(--ink); text-decoration: underline; text-decoration-color: var(--terra); text-decoration-thickness: 2px; text-underline-offset: 5px; } .pc-more[open] summary::after { content: "Done"; }
+.pc-more > div { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: end; padding: 8px 0 2px; }
+.pc p { margin: 0; } .pc .pc-note { grid-column: 1 / -1; color: var(--text-3); }
+
+.pc-out { display: flex; flex-direction: column; margin: 0 10px 10px; padding: 24px; border-radius: 20px; background: #E1E9DA; }
+.pc .pc-l { font-weight: 600; } .pc .pc-price { font: 400 72px/1 var(--serif); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; margin: 4px 0 18px; }
+.pc-sum { margin: 0; } .pc-sum div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid rgba(31, 42, 60, 0.12); } .pc-sum dt { color: var(--ink2); } .pc-sum dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+/* What most menus charge, in the middle; the dot is their price. */
+.pc-range { position: relative; height: 10px; margin: 18px 0 40px; border-radius: 99px; background: rgba(255, 255, 255, 0.75); } .pc-range i { position: absolute; inset: 0 33.3%; border-radius: 99px; background: #9DB48D; }
+.pc-range b { position: absolute; top: -5px; left: var(--at, 50%); width: 20px; height: 20px; margin-left: -10px; border: 4px solid #fff; border-radius: 50%; background: var(--ink); box-shadow: 0 2px 8px rgba(31, 42, 60, 0.3); transition: left 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.pc-range s { position: absolute; top: 18px; width: 5em; text-align: center; text-decoration: none; font-weight: 600; font-variant-numeric: tabular-nums; } .pc-range s:nth-of-type(1) { left: calc(33.3% - 2.5em); } .pc-range s:nth-of-type(2) { right: calc(33.3% - 2.5em); }
+.pc .pc-say { margin-bottom: 18px; color: var(--ink); }
+.pc a.pc-cta { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: auto; padding: 0 12px; text-align: center; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; transition: background-color 0.18s; } .pc a.pc-cta:hover { background: #2E3D55; color: #fff; }
+
+@container (min-width: 720px) {
+  .pc-form { padding: 32px; } .pc-out { margin: 10px 10px 10px 0; padding: 26px; }
+}
+@media (min-width: 800px) { .pc { display: grid; grid-template-columns: minmax(0, 1fr) 330px; } }
+@media (max-width: 460px) { .pc-form { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 22px 18px 18px; } .pc-more > div { grid-template-columns: minmax(0, 1fr); } .pc-form > .pc-f:not(.pc-f--wide), .pc-more .pc-f { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 168px); align-items: center; gap: 10px; } .pc-f:not(.pc-f--wide) > span:first-child { margin: 0; } }
+@media (prefers-reduced-motion: reduce) { .pc-range b { transition: none; } }

@@ -2,93 +2,120 @@
 key: waxing-prices
 section: blog
 slug: waxing-prices
-title: Waxing prices, by service. Real ranges, and how to set your own.
-metaTitle: Waxing Prices: 2026 Guide + Price List | BKRDY
-description: What waxing costs in 2026 by service, from brows to Brazilian, plus how estheticians build a wax price list that protects their time. From BKRDY.
+title: Waxing prices: what 35 real menus charge
+metaTitle: Waxing Prices 2026: What 35 Menus Charge | BKRDY
+description: What waxing costs, from 35 published US menus: brows $18 to $30, a Brazilian $55 to $80. Plus a calculator for setting your own prices.
 date: 2026-06-17
+updated: 2026-12-15
 pillar: money
-keywords: waxing prices
+keywords: waxing prices, how much does a waxing cost, brazilian wax price, brazilian wax cost, waxing prices list
 photo: waxing-prices
 photoAlt: Waxing spa treatment
+shareCard: waxing-prices-card-2.jpg
 status: published
 migrated: true
 ---
 
-This guide works for two readers. If you are booking a wax and want to know what is fair before you walk in, you will find clear price ranges by area, from a quick brow tidy to a full Brazilian. If you are an esthetician building or rethinking your menu, you will find a practical way to price each service so it covers your time and holds up against the studio across town.
+Most waxing price guides give you a "typical range" and never say where it came from. This one used to do that too. So in December 2026 we read the menus instead: 35 US studios that print their prices online, in 24 states, from Maine to Montana.
 
-Here are the headline numbers. Brows usually run $12 to $25. A lip or chin wax runs $10 to $20. Underarms run $20 to $35. A Brazilian runs $45 to $90. Full legs run $50 to $90. Those are typical 2026 ranges in the United States, and your local market can push them higher or lower. A studio in Manhattan charges more than one in a small Midwest town, and a 10-year esthetician charges more than someone fresh out of school.
+Some of what we found surprised us. A Brazilian costs more than we used to say here, and a small town costs about the same as a city.
 
-We will start with a full price list by service, then explain what actually drives the number up or down. After that we switch to the owner side: how to build a wax menu that holds, how to handle deposits and late policies on short appointments, and how to put the whole thing on a booking page clients can use without texting you. If you run a skin studio, the second half is for you. The [esthetician page](/for-estheticians/) has the short version.
+:::answer
+Across 35 published US menus, most studios charge $55 to $80 for a Brazilian wax, and the middle price is $70. An eyebrow wax is $18 to $30, an underarm wax $18 to $31, and a full leg wax $60 to $99. We read every price in December 2026.
+:::
 
-## What waxing costs by service in 2026.
+## What waxing costs, service by service
 
-Waxing is priced by area, and the area mostly tells you how long the service takes and how much care it needs. Here is a typical menu, before any local adjustment.
+:::menu-prices waxing
 
-Small detail areas like brows, lip, and chin are quick and sit at the bottom of the menu. Mid-size areas like underarms and the bikini line take a bit longer. The large and sensitive services, full legs, Brazilian, and back, take the most time and skill, so they anchor the top. Most studios bundle related areas too, like a brow-and-lip combo or a half-leg plus bikini, at a small discount versus booking each on its own.
+The middle price is the useful one. Half the menus charge more and half charge less, so one fancy spa can't pull it up the way it pulls up an average.
 
-A few notes on reading a menu. First-time Brazilian clients sometimes pay a little more, because the first appointment takes longer than a regular maintenance visit. Prices also tend to assume hair has grown to a workable length, usually about a quarter inch, so a touch-up visit booked too soon may not be worth the trip. And tipping is normal in waxing, the same as hair or nails, so factor 15 to 20 percent on top of the listed price if you are budgeting for the full visit.
+A few things to know when you compare your own menu, or the one you're about to book from:
 
-| Service | Typical price | Time |
+- **These are single visits.** No memberships, packages, first-visit deals or student prices.
+- **Nine of the 35 print a "from" price.** We counted the starting number, so the real bill there can be higher.
+- **Tips aren't in any of these.**
+
+## A small town costs about the same as a city
+
+We expected big cities to charge more. On these menus, they don't.
+
+| Service | Smaller towns (22 menus) | Bigger cities (13 menus) |
 |---|---|---|
-| **Eyebrows** | $12 - $25 | ~10 - 15 min |
-| **Lip or chin** | $10 - $20 | ~10 min |
-| **Underarms** | $20 - $35 | ~15 min |
-| **Bikini line** | $30 - $50 | ~20 min |
-| **Brazilian** | $45 - $90 | ~30 min |
-| **Half leg** | $35 - $55 | ~25 min |
-| **Full leg** | $50 - $90 | ~40 min |
-| **Back or chest** | $40 - $70 | ~30 min |
+| **Brazilian** | $70 | $65 |
+| **Full leg** | $80 | $80 |
+| **Underarm** | $25 | $27 |
+| **Eyebrow** | $24.50 | $22 |
 
-## Why the same wax costs more in some places.
+These are middle prices. "Smaller" means under about 150,000 people, and some of those towns are suburbs. Only one menu is from New York City, so this says nothing about Manhattan. But if you've been keeping your prices low because you're not in a big city, these menus don't back that up.
 
-Two studios can charge $45 and $80 for the same Brazilian. The gap is not random. A few clear factors explain almost all of it.
+## What should you charge?
 
-**Area and time.** Bigger and more detailed areas take longer, and chair time is the main cost. A 10-minute brow wax and a 40-minute full leg cannot sit at the same price. **Hard wax versus soft wax.** Hard wax, used on sensitive areas like the bikini and underarms, costs more per service and takes more skill to apply well, so services that use it run higher. Soft wax is faster and cheaper for large, less sensitive areas like legs. **Market.** Rent, wages, and what clients will pay all rise in big cities, and prices rise with them. **Experience.** A seasoned esthetician works faster, hurts less, and gets cleaner results, so they can charge more and clients happily pay it. When you compare two prices, you are usually comparing some mix of those four things, not a markup for its own sake.
+A menu tells you what clients are used to seeing. It can't tell you whether that price pays you. For that you need your own time and your own costs.
 
-Product quality is part of it too. Some studios use premium, low-temperature hard waxes and high-grade pre and post care that cost more but leave skin calmer and reduce ingrown hairs. That shows up in the price, and it is usually money well spent on sensitive areas. The takeaway for a client: the cheapest Brazilian in town is rarely the one you want for a delicate service, and the most expensive is not automatically the best. Look at reviews, hygiene, and how the room feels as much as the number on the menu.
+:::price-calculator waxing
 
-## How to build a wax price list that holds.
+Here's the sum it does, with the example numbers. You want to earn $50 an hour. Your rent, insurance and other monthly costs are $800, and you spend 100 hours a month with clients, so that's $8 an hour. Together, $58 an hour. A Brazilian takes 40 minutes, which is about $39 of your time and costs. Add $4 of product and you get $43, so call it $45.
 
-If you are setting your own prices, start from time and product cost per service, then layer in your skill and overhead, the same way you would for any treatment. Once you have a clean single price for each area, the menu almost builds itself.
+Now look at the middle menu: $70 for the same wax. At 40 minutes, with the same costs, that leaves you about $91 an hour. If you're at $45 today, you don't need a new skill to raise your price. You need to stop guessing.
 
-**Single services first.** Set a clear, confident price for each area so a client can read the menu and know exactly what they will pay. No "call for pricing" on standard waxes. **Bundle the obvious pairs.** Brow and lip, bikini and underarm, half leg and bikini. Offer the pair at a small discount versus booking separately. It lifts the average ticket and saves you turnover time between two short appointments. **Package the regulars.** Brazilian and brow clients come back on a cycle, so a prepaid package, say six Brazilians at the price of five, rewards loyalty and smooths your income. It also locks the client in, so they are not shopping around between visits.
+**Count the whole visit.** A brow wax might be ten minutes of waxing, but the room still has to be cleaned and the next client still has to get on the table. If that makes it 25 minutes, put in 25. Short services are where this hurts most, because the gap between clients is as long as the work.
 
-Review the list once a year and any time wax or supply costs jump. If you are booked solid weeks out, that is the market telling you the price is too low. Raise it on new bookings and let your existing regulars know in advance.
+## How to set up the menu
 
-## Deposits and late policies for waxing.
+**One price for each area.** Clients should know the total before they book. "Call for pricing" on a standard wax makes people close the page.
 
-Waxing appointments are short, which makes no-shows sneaky. A 15-minute brow slot feels small to lose, but lose three or four a week and that is real money, and you rarely get enough notice to fill them.
+**Print how long it takes.** Only nine of the 35 menus do. It tells a client what they're booking, and it tells your calendar how much room to hold.
 
-You do not need a heavy deposit to fix this. A light deposit or a card on file is enough to keep clients accountable without scaring off the ones who simply want a quick wax. Set it as a flat amount or a small percentage at booking, charged through [Stripe-backed payments](/platform/tools/payments/), and apply it to the service when they show. Pair it with a clear late and cancellation policy: how much notice you need, what a late cancel costs, and when a no-show forfeits the deposit. Put that policy in writing where clients see it before they confirm, not on a sign they read on the way out. When the rule is visible up front, almost no one argues it later, and the few chronic no-shows sort themselves out.
+**Pair the areas people book together.** Brow and lip, underarm and bikini. Two waxes in one visit means you clean the room once. Share some of that saving with the client and you both come out ahead.
 
-## Put your menu on a booking page.
+**If you charge by experience, say so on the menu.** One spa we read prints a price for an esthetician and a higher one for a senior esthetician. Nobody has to ask.
 
-The cleanest way to run a wax business is to put the whole menu on your own booking page, with each service showing its price and its duration, and your policy in plain view. The client picks what they want, sees the deposit, and books, with no back-and-forth texting and no phone tag during your appointments.
+Here's a menu to copy. Fill in your prices and cross out what you don't offer.
 
-That does two things at once. It saves you the admin time that quietly eats a solo esthetician's day, and it makes you look like the established studio you are. A designed page that matches your brand reads very differently from a generic scheduling form, and it supports the prices you set earlier. Pair it with automated [reminders](/platform/tools/notifications/) so clients show up on time, and book the next wax before they leave so they stay on their cycle. If you want to see what a BKRDY skin studio looks like, start with the [esthetician page](/for-estheticians/), then browse looks in the [template library](/templates/). Opaline and the other quiet-luxury templates suit a wax and skin studio well.
+:::copy Wax menu
+WAXING
+
+Eyebrow  $__  15 min
+Lip  $__  15 min
+Chin  $__  15 min
+Underarm  $__  15 min
+Bikini line  $__  30 min
+Brazilian  $__  40 min
+Half leg  $__  30 min
+Full leg  $__  60 min
+Back  $__  40 min
+Chest  $__  30 min
+
+Brow and lip  $__
+Underarm and bikini line  $__
+
+Hair should be about a quarter inch long.
+Please give me 24 hours if you need to cancel.
+:::
+
+## Deposits on a short appointment
+
+A missed brow wax doesn't look like much until it happens three times in a week. The trouble with a deposit on a wax menu is the spread: a flat $20 is fair on an $80 full leg and silly on a $15 lip.
+
+So ask for a percent instead of a flat amount. A quarter of the price is $20 on the full leg and under $4 on the lip, and nobody argues with either. In BKRDY the deposit is [one rule for your whole menu](/platform/tools/payments/), a flat amount or a percent, and clients see it before they book.
+
+If you'd like to see the prices, times and deposit sitting on a real booking page, the [esthetician page](/for-estheticians/) has one.
 
 ## Questions
 
-### How much does waxing cost?
+### How much does a Brazilian wax cost?
 
-It ranges by area. Brows run around $12 to $25, a Brazilian around $45 to $90, and full legs around $50 to $90, depending on your market and the experience of the esthetician. Bigger cities sit at the top of those ranges.
+Most of the 31 menus that list one charge $55 to $80. The middle price is $70, before a tip.
 
-### Why is a Brazilian wax more expensive?
+### How much is an eyebrow wax?
 
-A Brazilian is a sensitive, detailed area that takes more time, more skill, and more care than a brow or lip wax. That extra time and precision is why it sits at the higher end of the menu.
+Most menus charge $18 to $30, and the middle price is $24. That's from 33 US menus read in December 2026.
 
-### Should estheticians offer waxing packages?
+### Does waxing cost more in a big city?
 
-Yes, especially for regulars. A prepaid package of recurring services, like six Brazilians, smooths your income, rewards loyalty, and locks in clients who would otherwise shop around between appointments.
+Not on these menus. The middle Brazilian was $65 in bigger cities and $70 in smaller towns. We only read one menu from New York City, so it may be different there.
 
-### Do I need deposits for waxing if appointments are short?
+### How did you get these prices?
 
-A light deposit or a card on file still helps. Short slots are easy to no-show and quick to lose, and you rarely get enough notice to fill them. A small deposit keeps clients accountable without scaring them off.
-
-### How often should clients book waxing?
-
-Every 3 to 5 weeks for most areas, once hair grows back to a length that waxes cleanly. That steady cycle makes booking the next visit in advance, with an automated reminder before it, well worth the habit.
-
-### What is the easiest way to take waxing bookings?
-
-A booking page where each service shows its own price and duration, with your policy in plain view and deposits charged through Stripe. BKRDY sets it up fast, so clients can see the menu, pick a service, and book without texting you back and forth.
+We opened 35 studios' own websites or booking pages in December 2026, wrote down every single-visit price they print, then checked each number against the page again. "Most charge" leaves out the lowest and highest one in ten.

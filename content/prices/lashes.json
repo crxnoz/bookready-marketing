@@ -1,0 +1,109 @@
+{
+ "trade": "Lashes",
+ "start": "classic_full_set",
+ "menus": 38,
+ "states": 24,
+ "month": "December 2026",
+ "services": [
+  {
+   "key": "classic_full_set",
+   "label": "Classic full set",
+   "n": 38,
+   "low": 100,
+   "mid": 133,
+   "high": 200,
+   "minutes": 115,
+   "timed": 10
+  },
+  {
+   "key": "hybrid_full_set",
+   "label": "Hybrid full set",
+   "n": 36,
+   "low": 128,
+   "mid": 153,
+   "high": 228,
+   "minutes": 120,
+   "timed": 9
+  },
+  {
+   "key": "volume_full_set",
+   "label": "Volume full set",
+   "n": 35,
+   "low": 147,
+   "mid": 185,
+   "high": 275,
+   "minutes": 135,
+   "timed": 8
+  },
+  {
+   "key": "mega_volume_full_set",
+   "label": "Mega volume full set",
+   "n": 14,
+   "low": 162,
+   "mid": 229,
+   "high": 332,
+   "minutes": 165,
+   "timed": 1
+  },
+  {
+   "key": "classic_fill_2wk",
+   "label": "Classic fill",
+   "n": 25,
+   "low": 54,
+   "mid": 75,
+   "high": 90,
+   "minutes": 60,
+   "timed": 3
+  },
+  {
+   "key": "hybrid_fill_2wk",
+   "label": "Hybrid fill",
+   "n": 24,
+   "low": 63,
+   "mid": 85,
+   "high": 100,
+   "minutes": 60,
+   "timed": 2
+  },
+  {
+   "key": "volume_fill_2wk",
+   "label": "Volume fill",
+   "n": 24,
+   "low": 77,
+   "mid": 93,
+   "high": 120,
+   "minutes": 75,
+   "timed": 2
+  },
+  {
+   "key": "lash_lift",
+   "label": "Lash lift",
+   "n": 11,
+   "low": 60,
+   "mid": 80,
+   "high": 105,
+   "minutes": 60,
+   "timed": 3
+  },
+  {
+   "key": "lash_lift_and_tint",
+   "label": "Lash lift and tint",
+   "n": 8,
+   "low": 79,
+   "mid": 100,
+   "high": 118,
+   "minutes": 60,
+   "timed": 2
+  },
+  {
+   "key": "removal",
+   "label": "Lash removal",
+   "n": 19,
+   "low": 24,
+   "mid": 35,
+   "high": 50,
+   "minutes": 30,
+   "timed": 4
+  }
+ ]
+}

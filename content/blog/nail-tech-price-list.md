@@ -2,123 +2,128 @@
 key: nail-tech-price-list
 section: guides
 slug: nail-tech-price-list
-title: The nail tech price list, done right. Free template inside.
-metaTitle: Nail Tech Price List + Free Template | BKRDY
-description: A free nail tech price list template, real 2026 price ranges by service, and how to set deposits and upcharges that protect your time. From BKRDY.
+title: Nail tech price list: real prices and a free template
+metaTitle: Nail Tech Price List 2026 + Free Template | BKRDY
+description: A nail price list you can copy, with what 37 published US menus really charge: gel $35 to $51, Gel-X $58 to $80. Plus a price calculator.
 date: 2026-06-16
+updated: 2026-12-15
 pillar: money
-keywords: nail tech price list, prices for nail salons
+keywords: nail tech price list, prices for nail salons, nail salon menu, gel manicure cost, acrylic nails price, how much are gel x nails
 photo: nail-tech-price-list
 photoAlt: Manicure nail polish bottles
+shareCard: nail-tech-price-list-card-2.jpg
 status: published
 migrated: true
 ---
 
-Your price list does more than list numbers. It sets expectations, protects your time, and tells a new client in three seconds whether you are a hobbyist or a professional. Most nail techs write one once, in a phone note or a Story highlight, and never touch it again.
+A price list does two jobs. It tells a new client what she'll pay, and it makes sure the price pays you. Most nail techs copy the salon down the street and hope that covers both.
 
-This guide gives you a real one: a copy-and-paste structure, honest 2026 ranges by service, and the upcharge and deposit logic that keeps the menu profitable instead of leaving money on the table.
+Here's a better start. In December 2026 we read 37 nail menus, all published online by US salons and nail techs in 23 states, and wrote down what they charge. Below you'll find those prices, a calculator for your own, and a list to copy.
 
-It is written for working nail techs and new nail salon owners. And because a clear price list is exactly what your booking page needs, the last step shows how to turn it into a live booking flow.
+:::answer
+Across 37 published US menus, most nail techs and salons charge $35 to $51 for a gel manicure, $50 to $76 for builder gel, $40 to $77 for an acrylic full set and $58 to $80 for a Gel-X full set. The middle prices are $41, $60, $55 and $65. We read them in December 2026.
+:::
 
-## The copy-and-paste price list.
+## What nail menus charge right now
 
-Start here. Copy this structure, then set the right-hand column to your numbers using the pricing logic in the next section. Keep it to the services you actually offer, so the menu reads clean.
+:::menu-prices nails
 
-| Service | Typical 2026 range | Set yours |
-|---|---|---|
-| **Classic manicure** | $25 - $45 | $____ |
-| **Gel manicure** | $40 - $65 | $____ |
-| **Builder gel / BIAB** | $55 - $85 | $____ |
-| **Dip powder** | $45 - $70 | $____ |
-| **Full set acrylic** | $55 - $95 | $____ |
-| **Acrylic fill** | $40 - $70 | $____ |
-| **Classic pedicure** | $40 - $65 | $____ |
-| **Gel pedicure** | $55 - $80 | $____ |
-| **Soak-off / removal** | $10 - $20 | $____ |
-| **Nail art (per nail)** | $3 - $15 | $____ |
+The middle price is the one to look at. Half the menus charge more and half charge less.
 
-Ranges reflect typical US pricing in 2026 and shift a lot by region. A studio in a major metro sits at the top of each range, a home studio in a smaller market nearer the bottom.
+**Most of these are starting prices.** 27 of the 37 menus print "from" or "and up" on at least one service. We counted the starting number, so length, shape and art come on top.
 
-Group the menu so it reads at a glance: core services first (manicures, then enhancements like acrylic and dip, then pedicures), with add-ons in their own short section underneath. A client should find what they want and see the price in a few seconds, not scroll through a wall of options.
+**Gel is worth $15 more than polish.** On menus that list both manicures, that's the middle gap. If your gel is only $5 or $10 more, you're giving away the extra time.
 
-## How to price each service in 2026.
+**A fill is only $10 less than a new acrylic set.** That's the middle gap on the 19 menus with both. A fill with repairs can take as long as a fresh set, and these menus price it that way.
 
-The biggest pricing mistake is matching the salon down the street instead of pricing your own work. Use a simple formula: time plus product plus skill, then position for your market.
+**A small town isn't cheaper.** The middle gel manicure was $41 in towns under about 150,000 people and $40 in bigger cities. Builder gel was $60 in both. One menu was from Brooklyn, so don't read this as a guide to New York prices.
 
-**Start with time.** Know how long each service actually takes you, chair to chair, including cleanup. A service that takes 90 minutes should not cost the same as one that takes 30, no matter what the salon next door charges.
+## What should you charge?
 
-**Add product and overhead.** Quality gel, tips, and disposables cost real money per service. So does your booth rent or studio space. Build those in rather than absorbing them.
+The table tells you what clients are used to. Only your own numbers can tell you what pays.
 
-**Then position for your market.** If you are highly requested and booked out two weeks, you are underpriced. Premium, in-demand techs sit at the top of each range. Newer techs building a book sit lower, and raise as demand grows.
+:::price-calculator nails
 
-A worked example: a full acrylic set takes you 90 minutes, uses about $8 in product, and you rent a booth. Ninety minutes of skilled time at a professional rate, plus product, plus a share of rent, lands around $70 to $85 in most markets. If you have been charging $55 because that is what the salon down the block charges, you have been subsidizing every client out of your own pocket.
+Here's the sum, with the example numbers. You want to earn $50 an hour. Rent, insurance and the rest come to $800 a month, over 100 hours with clients, so $8 an hour. That makes $58. A gel manicure takes 55 minutes, so about $53 of time and costs, plus $4 of product. That's $57, so call it $55.
 
-## Five pricing mistakes that cost you money.
+The middle menu charges $41 for that same gel manicure. If your sum comes out above what people near you charge, you have three honest choices: get faster, bring your costs down, or show work that's worth more. Charging $41 and hoping isn't one of them.
 
-A few patterns quietly cap what nail techs earn. Each one is easy to fix once you see it.
+Newer and slower? The sum can come out higher than anyone will pay yet. [How to price nails as a beginner](/blog/how-to-price-nails-as-a-beginner/) covers what to do until your speed catches up.
 
-**1. Matching the salon next door.** Their costs, speed, and skill are not yours. Price your own work, not a competitor's guess.
+## The price list to copy
 
-**2. Giving away art and removals.** The extras are where the margin lives. If it takes time or product, it is a line item, not a courtesy.
+Cross out what you don't do. A short list reads better than a long one.
 
-**3. Never raising prices.** Your costs rise every year. A small annual increase, announced with notice, keeps you from quietly working for less each season.
+:::copy Nail price list
+MANICURES
+Classic manicure  $__
+Gel manicure  $__
+Builder gel (BIAB)  $__
+Dip powder  $__
 
-**4. Hiding the price until checkout.** Surprise totals erode trust. When every price and upcharge is visible at booking, the money conversation is done before the client sits down.
+FULL SETS
+Acrylic full set  $__
+Acrylic fill  $__
+Gel-X full set  $__
 
-**5. No deposit on long services.** A no-show on a 90-minute full set is a 90-minute hole in your day you cannot refill. A deposit is cheap insurance against your most expensive empty slot.
+PEDICURES
+Classic pedicure  $__
+Gel pedicure  $__
 
-## The add-ons where the margin hides.
+ADD-ONS
+Medium length  +$__
+Long length  +$__
+French or chrome  +$__
+Simple art, per nail  +$__
+Detailed art, per nail  +$__
+One repair  $__
+Removal, with a new set  $__
+Removal on its own  $__
 
-Most nail techs give away their most profitable work for free. Anything that takes extra time or product is a priced line item, not a courtesy. Put these on the menu so the price is set before the chair.
+A deposit holds your spot and comes off your total.
+Please give me 24 hours if you need to cancel.
+:::
 
-**Nail art** per nail or by complexity (simple, detailed, freehand). **Length** upcharge for medium, long, and extra long. **Removal** of someone else's work, which is slower and riskier than your own. **Repairs** between appointments. **French, chrome, and 3D designs** as named add-ons.
+## Give every extra its own line
 
-When these live on the menu, the awkward "how much extra is that?" conversation disappears, and a $60 set quietly becomes an $85 one without anyone feeling surprised.
+Extras are where a busy week stops paying. Length, chrome, someone else's acrylic to take off: each one is time, and time you don't list is time you give away.
 
-Put a number on it. A client books a full set ($70), adds medium length ($10), wants chrome on two accent nails ($12), and needs old gel removed ($15). That is a $107 appointment, not a $70 one, and every line was agreed to before she sat down. Across a week of full sets, those add-ons are the difference between scraping by and a healthy week.
+**Removal is already normal to charge for.** 22 of the 37 menus have it as its own line. The middle price is $15.
 
-## Put a deposit on the menu.
+**Art per nail is rare.** Only two menus print a price for one nail. You can do that, or sort art into simple, medium and detailed. Either works. What doesn't work is "ask me", because then the price talk happens with her hand already in yours.
 
-Full sets and long appointments are the most expensive slots to lose. A deposit on those services is the single best protection against no-shows, and it belongs on the price list so it is never a surprise.
+Say a Gel-X set is $65. Medium length is $10, chrome on two nails is $8, and taking off her old set is $15. That's a $98 visit, and she agreed to every line before she sat down.
 
-A common structure: a flat $20 to $30 deposit, or 25 percent of the service, taken at booking and applied to the final total. Returning clients who never miss can be exempt. New clients and full sets always pay it.
+## Put a deposit on long sets
 
-The key is that the deposit is collected when the appointment is booked, not requested by text afterward, which rarely works. A booking page that charges it automatically through Stripe makes this effortless. See how that works on [payments](/platform/tools/payments/).
+A 90-minute set that doesn't show up leaves a hole you can't fill at noon. A deposit is the simplest fix, and it only works when it's taken at booking. Asking for it by text afterward means chasing people.
 
-Keep the rule simple and consistent. Returning clients who have never missed can be exempt, while new clients and any full set always pay. Written into your policy and shown at booking, a deposit also gives you clean documentation if a no-show charge is ever disputed. In BKRDY the online deposit is one rule for every priced service, so exempting a regular means booking her in yourself from your calendar.
+In BKRDY the deposit is [one rule for your whole menu](/platform/tools/payments/): a flat amount or a percent. A percent suits a nail menu, because it stays small on a $25 manicure and gets serious on a $90 set. Clients see it before they book.
 
-## Turn your price list into a booking page.
+## Put the list where people book
 
-A price list in a phone note cannot take a booking or hold a deposit. The version that actually protects your time is one where each service carries its price and the deposit is taken at booking, on a page clients can book from directly.
+A price list in a phone note can't take a booking. On your own page, each service has its price and time next to it, and she picks one without texting you first.
 
-That is what BKRDY does. You add each service with its price, set one deposit rule for the menu, and it becomes a designed booking page on your own site, not a generic widget. Clients pick a service, see the price, pay the deposit, and book. Your [client list](/platform/tools/customers/) builds itself as they do.
-
-Browse the templates that fit a nail studio on the [templates page](/templates/), or see the full picture on the [nail techs](/for-nail-techs/) page.
-
-From there the menu does the quiet work for you: it sets expectations before the appointment, collects deposits without an awkward text, and gives every new client the same professional first impression. The price list stops being a note on your phone and becomes the front door to your business.
+You can see what that looks like on the [nail tech page](/for-nail-techs/), or start from one of the [templates](/templates/).
 
 ## Questions
 
-### How much should a nail tech charge in 2026?
+### How much should a nail tech charge for a gel manicure?
 
-It depends on your market and service. A gel manicure commonly runs $40 to $65, and a full acrylic set $55 to $95. Price for your time, product, and skill, not just the shop next door.
+Most of the 30 menus that list one charge $35 to $51, and the middle price is $41. Check that against your own time and costs before you copy it.
 
-### Should I charge separately for nail art?
+### How much is a full set of acrylic nails?
 
-Yes. Price art per nail or by complexity as a line item. Free art quietly eats your most profitable time, and clients expect to pay for detailed work.
+Most menus start between $40 and $77. The middle price is $55, and length and art are usually extra.
 
-### Do I need a deposit for nail appointments?
+### How much are Gel-X nails?
 
-For full sets and long services, yes. A deposit cuts no-shows sharply and is easy to show on your price list and collect at booking.
+Most of the 27 menus with a Gel-X or soft gel tip set charge $58 to $80. The middle price is $65.
 
-### How do I raise my prices without losing clients?
+### Should I charge for taking off another salon's work?
 
-Give a few weeks of notice, raise in small steps, and lead with the value: sanitation, skill, and your time. Most regulars stay.
+Yes. 22 of the 37 menus we read list removal on its own, at $15 in the middle. Work you didn't do takes longer, so many techs charge more for that.
 
-### Where should my price list live?
+### How did you get these prices?
 
-On your booking page, so the price and deposit are attached to each service a client books, not buried in a PDF or a Story highlight.
-
-### Can BKRDY show prices and take deposits?
-
-Yes. Each service carries its own price, and one deposit rule for the menu, a flat amount or a percent, is charged through Stripe at the moment of booking.
+We opened 37 salons' and nail techs' own websites or booking pages in December 2026 and wrote down the single-visit prices they print, then checked the numbers against the pages again. "Most charge" leaves out the lowest and highest one in ten.

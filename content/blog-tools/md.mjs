@@ -1,3 +1,5 @@
+import { menuPricesTable, priceCalculator } from './prices.mjs';
+
 // Minimal Markdown for BKRDY blog articles (content/blog/*.md). Enough for an
 // article and nothing more, so a draft can never inject markup into the site.
 // Everything is escaped first; only these marks become HTML.
@@ -14,6 +16,8 @@
 //   :::answer       the short answer block at the top of an article
 //   :::copy Label   a block the reader can copy (policy text, reminder scripts)
 //   :::             closes either block
+//   :::menu-prices waxing       what studios' own menus charge, as a table
+//   :::price-calculator waxing  the calculator, starting on that trade
 //
 // A `## Questions` section is special: every `###` under it is a question and
 // the paragraphs under it are the answer. build.mjs renders that section as the
@@ -94,6 +98,12 @@ export function markdown(src) {
   for (const raw of lines) {
     const line = raw.replace(/\s+$/, '');
     let m;
+
+    if ((m = line.match(/^:::(menu-prices|price-calculator)\s+([a-z]+)$/))) {
+      flush();
+      push((m[1] === 'menu-prices' ? menuPricesTable : priceCalculator)(m[2]));
+      continue;
+    }
 
     // :::answer / :::copy Label / ::: — verbatim blocks, no inline marks inside
     // a copy block (the reader is meant to paste exactly what they see).
