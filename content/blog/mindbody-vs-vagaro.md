@@ -3,7 +3,7 @@ key: mindbody-vs-vagaro
 section: blog
 slug: mindbody-vs-vagaro
 title: Mindbody vs Vagaro for a salon, and where GlossGenius fits
-metaTitle: Mindbody vs Vagaro for a salon, and where GlossGenius fits | BKRDY
+metaTitle: Mindbody vs Vagaro for a salon, plus GlossGenius | BKRDY
 description: Mindbody or Vagaro for a full-service salon, a solo stylist or several locations: what each is built for, how each charges, and where GlossGenius fits.
 date: 2026-12-14
 pillar: switching

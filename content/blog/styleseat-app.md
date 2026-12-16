@@ -3,7 +3,7 @@ key: styleseat-app
 section: blog
 slug: styleseat-app
 title: The StyleSeat app: what it does for a stylist, and the catch
-metaTitle: The StyleSeat app: what it does for a stylist, and the catch | BKRDY
+metaTitle: The StyleSeat app: what it does, and the catch | BKRDY
 description: What the StyleSeat app does for a stylist, how its marketplace fees work in rough terms, who it genuinely suits, and what to check before you rely on it.
 date: 2026-12-10
 pillar: switching

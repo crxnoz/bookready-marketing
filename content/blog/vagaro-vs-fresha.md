@@ -3,7 +3,7 @@ key: vagaro-vs-fresha
 section: blog
 slug: vagaro-vs-fresha
 title: Vagaro vs Fresha: fees, the marketplace and who each suits
-metaTitle: Vagaro vs Fresha: fees, the marketplace and who each suits | BKRDY
+metaTitle: Vagaro vs Fresha: fees, marketplace, who each suits | BKRDY
 description: Vagaro or Fresha: how each one makes its money, what the marketplace gives and takes, how deep each goes, and when neither is the right answer.
 date: 2026-12-09
 pillar: switching
