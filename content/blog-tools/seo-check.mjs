@@ -110,7 +110,9 @@ if (!BLOG_ONLY && existsSync(join(ROOT, 'sitemap.xml'))) {
 }
 
 // Orphans: a page nothing links to is a page Google reaches slowly, if at all.
-const orphans = docs.filter(d => d.url !== '/' && !linked.has(d.url) && !linked.has(d.url.replace(/\/$/, '')));
+// A noindex page (a thank-you page, a page still being filled) is kept out of
+// search on purpose, so nothing linking to it is not a problem.
+const orphans = docs.filter(d => d.url !== '/' && !d.noindex && !linked.has(d.url) && !linked.has(d.url.replace(/\/$/, '')));
 if (orphans.length) warn('/', `${orphans.length} pages have no link pointing at them: ${orphans.slice(0, 8).map(o => o.url).join(', ')}${orphans.length > 8 ? ' and more' : ''}`);
 
 // ── report ───────────────────────────────────────────────────────────────────
