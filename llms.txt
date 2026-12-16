@@ -60,6 +60,7 @@ What BKRDY does not have today:
 ## Product
 - [Pricing](https://bkrdy.com/pricing/): Free plan $0, Solo $18/mo billed yearly ($21 monthly), Studio $29/mo billed yearly ($34 monthly), Studio+ $47/mo billed yearly ($55 monthly), Salon priced per project. 0% commission.
 - [Free plan](https://bkrdy.com/free/): a real booking site with deposits and email reminders, free for good.
+- [Free door sign maker](https://bkrdy.com/free/door-sign/): paste any booking link and print a 5 by 7 inch sign with your own QR code. No sign-up.
 - [Everything in BKRDY](https://bkrdy.com/platform/): booking, the calendar, payments, reminders, the client book and the website, page by page.
 - [Templates](https://bkrdy.com/templates/): 21 designed booking sites, 4 on the Free plan.
 - [How it works](https://bkrdy.com/how-it-works/): sign up, pick a template, add services and hours, connect Stripe, share the link.
