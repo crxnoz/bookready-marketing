@@ -13,7 +13,7 @@ photo: tell-clients-you-are-moving
 photoAlt: A hair stylist sits facing an older client and talks with her in front of the salon mirrors.
 photoCredit: Kampus Production
 photoCreditUrl: https://www.pexels.com/photo/a-woman-talking-to-another-person-with-white-hair-8834054/
-status: draft
+status: published
 ---
 
 Tell clients you are moving in a short, warm message that says where you are going, when, and how to book, sent personally and close to the date. Before you write a word, though, read your own agreement with the salon you are leaving. What you may say, and to whom, may already be decided there.

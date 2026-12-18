@@ -13,7 +13,7 @@ photo: google-reviews-for-hair-salon
 photoAlt: A client with short curly hair smiles in the salon chair, a clip still in her hair.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/curly-haired-woman-with-crocodile-hair-clip-7755215/
-status: draft
+status: published
 ---
 
 Google reviews are the ones a stranger sees first. Someone searches for a colorist near them, your salon comes up on the map, and the stars and the three most recent reviews sit right beside your name. That is the decision, often made before anyone opens your website.

@@ -95,6 +95,8 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [How to tell clients you are leaving a salon](https://bkrdy.com/blog/tell-clients-you-are-moving/): How to tell clients you are leaving a salon or moving chairs: read your agreement, tell the owner first, then what to say, when, and what not to do.
+- [Google reviews for your hair salon, done by the rules](https://bkrdy.com/blog/google-reviews-for-hair-salon/): How to get Google reviews for a hair or beauty salon by hand, inside Google's rules: your own review link, one ask for every client, a reply to each.
 - [Appointment time slots: 15, 30 or 60 minute start times?](https://bkrdy.com/blog/booking-time-slot-intervals/): Start times every 15, 30 or 60 minutes shape your day more than your hours do. What each interval does to the gaps, and how to pick one for your menu.
 - [What should I charge? A price calculator for beauty pros](https://bkrdy.com/guides/price-calculator/): A free calculator for nail techs, lash artists and estheticians. Put in your time and costs, get your price, and see what real menus charge.
 - [Salon service menu descriptions clients can choose from](https://bkrdy.com/blog/service-menu-descriptions/): How to name and describe each service on your salon menu so clients pick the right one first time, with a template plus a lash and a barber example.
@@ -133,6 +135,4 @@ What BKRDY does not have today:
 - [How deposits work for appointments, step by step](https://bkrdy.com/blog/how-deposits-work-for-appointments/): What actually happens to the money when a client pays a deposit: where it lands, how it comes off the balance, and who keeps it after a cancellation.
 - [How far ahead should you let clients book?](https://bkrdy.com/blog/how-far-ahead-to-open-your-books/): A booking made eight weeks out is a guess. Here is how far ahead to open your books by service type, plus how to release dates in batches.
 - [GlossGenius vs Square Appointments, honestly compared](https://bkrdy.com/blog/glossgenius-vs-square/): Which one suits a beauty pro: GlossGenius or Square Appointments. Who each is built for, what the processing lock-in means, and what moves with you.
-- [How to win back lapsed clients. The cheapest client you will ever get.](https://bkrdy.com/guides/win-back-lapsed-clients/): Define lapsed, segment your list, and send a win-back sequence that actually returns clients. An honest take on when a discount helps and when it trains bad habits.
-- [Copy-paste templates to ask clients for reviews. Text, email, in person.](https://bkrdy.com/guides/ask-for-reviews-templates/): Copy-paste templates to ask clients for reviews: text, email, in-person script, and post-appointment message, with timing, follow-up cadence, and merge fields.
 <!-- blog:end -->
