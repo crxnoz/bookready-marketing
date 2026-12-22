@@ -13,7 +13,7 @@ photo: square-appointments-pricing
 photoAlt: A woman looks at a product beside shelves of retail bottles and jars in a salon.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/woman-in-black-and-white-floral-long-sleeve-shirt-and-blue-denim-jeans-holding-wine-glass-7755660/
-status: draft
+status: published
 ---
 
 Square Appointments has a plan that costs nothing a month, and that is true. It is also the least useful number on the pricing page. What a beauty business really pays Square is decided by the card processing on every payment, how many people are on the calendar, and whether you want a reader on the counter.
