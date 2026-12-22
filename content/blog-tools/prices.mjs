@@ -6,6 +6,8 @@
 // disagree:
 //   :::menu-prices waxing        the table
 //   :::price-calculator waxing   the calculator, starting on that trade
+//   :::price-chart waxing        the same numbers as the table, drawn
+//   :::fill-chart                what a fill costs next to a new set
 // The studios are never named, on the page or in the repo: /content/ is inside
 // the web root.
 import { readFileSync, readdirSync } from 'node:fs';
@@ -31,6 +33,37 @@ export function menuPricesTable(key) {
   return `<div class="bq-table__wrap"><table class="bq-table bq-prices"><thead><tr><th>Service</th><th>Most charge</th><th>Middle price</th><th>Menus</th></tr></thead><tbody>` +
     m.services.map(s => `<tr><td scope="row"><strong>${esc(s.label)}</strong></td><td>${span(s)}</td><td>$${s.mid}</td><td>${s.n}</td></tr>`).join('') +
     `</tbody></table></div><p class="bq-prices__how">We read ${counted(m)}, from ${m.states} states. &ldquo;Most charge&rdquo; leaves out the lowest and highest one in ten. Regular single visits only: no memberships, first-visit offers or sales.</p>`;
+}
+
+// Every row is one service on one dollar scale: the bar is what most menus
+// charge, the dot is the middle price. The table under it has the same numbers,
+// so nothing is only in the picture.
+export function priceChart(key) {
+  const m = menuPrices(key);
+  const top = Math.max(...m.services.map(s => s.high));
+  const step = [5, 10, 20, 25, 50, 100].find(n => top / n <= 5) ?? 200;
+  const max = Math.ceil(top / step) * step;
+  const at = n => `${(n / max * 100).toFixed(2)}%`;
+  const ticks = Array.from({ length: max / step + 1 }, (_, i) => i * step);
+  return `<figure class="pr" aria-label="${esc(m.trade)}: what most menus charge and the middle price, by service. The table below has the same numbers.">
+  <figcaption class="pr-key"><span><i class="pr-k-bar"></i>What most menus charge</span><span><i class="pr-k-dot"></i>Middle price</span></figcaption>
+  <div class="pr-rows">` + m.services.map(s =>
+    `<div class="pr-row" tabindex="0" style="--l:${at(s.low)};--h:${at(s.high)};--m:${at(s.mid)}"><span class="pr-name">${esc(s.label)}</span><span class="pr-track"><i></i><b></b><em>${span(s)}, middle $${s.mid}. ${s.n} menus</em></span><span class="pr-mid">$${s.mid}</span></div>`).join('') +
+  `</div>
+  <div class="pr-axis" aria-hidden="true"><span>${ticks.map(t => `<s style="left:${at(t)}">$${t}</s>`).join('')}</span></div>
+</figure>`;
+}
+
+// What a fill costs as a share of a new set, on menus that list both. Counted by
+// menu-pairs.mjs from the same private lists.
+export function fillChart() {
+  const d = JSON.parse(readFileSync(join(DIR, '..', 'price-report', 'fills.json'), 'utf8'));
+  return `<figure class="pr pr--share" aria-label="What a fill costs as a share of a new set, on the same menu">
+  <figcaption class="pr-title">A fill, as a share of a new set</figcaption>
+  <div class="pr-rows">` + d.map(x =>
+    `<div class="pr-row" tabindex="0" style="--l:0%;--h:${x.share}%"><span class="pr-name">${esc(x.label)}</span><span class="pr-track"><i></i><em>${x.share}% of a new set. ${x.menus} menus list both</em></span><span class="pr-mid">${x.share}%</span></div>`).join('') +
+  `</div>
+</figure>`;
 }
 
 // ── the calculator ───────────────────────────────────────────────────────────

@@ -40,7 +40,7 @@ Those steps are about time. **Classic** is one extension on one natural lash. **
 
 So check your own steps. If volume takes you 45 minutes longer than classic and you charge $30 more for it, volume is the worst-paid thing on your menu.
 
-## Lashes cost more in a city
+## Lash sets were higher in cities, on a small count
 
 We read nail and waxing menus the same week, and town size barely mattered for either. Lashes are different.
 

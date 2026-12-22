@@ -277,7 +277,7 @@ function hubPage(section, posts, sh) {
 }
 
 // ── the page shell ───────────────────────────────────────────────────────────
-const CALC = '?v=1'; // the same for calc.css and calc.js, which only the price pages load
+const CALC = '?v=2'; // the same for calc.css and calc.js, which only the price pages load
 const V = '?v=20261215'; // bump when site.css or site.js changes: the host caches them for an hour
 
 function page({ title, description, path, og, ogType, ld, body, sh, section, head }) {

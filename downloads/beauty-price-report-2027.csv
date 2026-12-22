@@ -1,0 +1,32 @@
+trade,service,middle_price_usd,most_charge_low_usd,most_charge_high_usd,menus,read
+Nails,Classic manicure,25,19,33,18,December 2026
+Nails,Gel manicure,41,35,51,30,December 2026
+Nails,Builder gel (BIAB),60,50,76,28,December 2026
+Nails,Dip powder,50,45,63,18,December 2026
+Nails,Acrylic full set,55,40,77,25,December 2026
+Nails,Acrylic fill,45,30,62,19,December 2026
+Nails,Gel-X full set,65,58,80,27,December 2026
+Nails,Classic pedicure,37,30,50,18,December 2026
+Nails,Removal on its own,15,10,20,22,December 2026
+Lashes,Classic full set,133,100,200,38,December 2026
+Lashes,Hybrid full set,153,128,228,36,December 2026
+Lashes,Volume full set,185,147,275,35,December 2026
+Lashes,Mega volume full set,229,162,332,14,December 2026
+Lashes,Classic fill,75,54,90,25,December 2026
+Lashes,Hybrid fill,85,63,100,24,December 2026
+Lashes,Volume fill,93,77,120,24,December 2026
+Lashes,Lash lift,80,60,105,11,December 2026
+Lashes,Lash lift and tint,100,79,118,8,December 2026
+Lashes,Lash removal,35,24,50,19,December 2026
+Waxing,Eyebrow wax,24,18,30,33,December 2026
+Waxing,Lip wax,15,10,20,34,December 2026
+Waxing,Chin wax,15,10,21,32,December 2026
+Waxing,Underarm wax,25,18,31,34,December 2026
+Waxing,Bikini line wax,40,32,55,27,December 2026
+Waxing,Brazilian wax,70,55,80,31,December 2026
+Waxing,Half leg wax,46,35,63,25,December 2026
+Waxing,Full leg wax,80,60,99,32,December 2026
+Waxing,Back wax,60,43,73,26,December 2026
+Waxing,Chest wax,48,30,52,18,December 2026
+
+"Source: BKRDY Beauty Price Report 2027, https://bkrdy.com/guides/beauty-price-report/. 110 published US menus."

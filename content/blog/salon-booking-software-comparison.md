@@ -75,7 +75,7 @@ Skip the feature checklist. For a salon, five things decide whether software hel
 | Vagaro | $30+ | Markup | Dated | Yes | **Full** | Retail-heavy spas |
 | GlossGenius | $28+ | 2.4%-3.4% + 15¢ | Generic | No | **Full** | Solo POS |
 | Square | $0-$49+ | ~2.6%+ | Utilitarian | No | **Full** | Square loyalists |
-| Booksy | $29.99+ | Per-staff + Boost | Marketplace | Yes | No | Marketplace discovery |
+| Booksy | $34.99+ | Per-staff + Boost | Marketplace | Yes | No | Marketplace discovery |
 
 ## What each one costs once fees are counted.
 

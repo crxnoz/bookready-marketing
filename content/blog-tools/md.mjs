@@ -1,4 +1,4 @@
-import { menuPricesTable, priceCalculator } from './prices.mjs';
+import { fillChart, menuPricesTable, priceCalculator, priceChart } from './prices.mjs';
 
 // Minimal Markdown for BKRDY blog articles (content/blog/*.md). Enough for an
 // article and nothing more, so a draft can never inject markup into the site.
@@ -18,6 +18,8 @@ import { menuPricesTable, priceCalculator } from './prices.mjs';
 //   :::             closes either block
 //   :::menu-prices waxing       what studios' own menus charge, as a table
 //   :::price-calculator waxing  the calculator, starting on that trade
+//   :::price-chart waxing       the same prices, drawn
+//   :::fill-chart               a fill next to a new set, drawn
 //
 // A `## Questions` section is special: every `###` under it is a question and
 // the paragraphs under it are the answer. build.mjs renders that section as the
@@ -99,9 +101,10 @@ export function markdown(src) {
     const line = raw.replace(/\s+$/, '');
     let m;
 
-    if ((m = line.match(/^:::(menu-prices|price-calculator)\s+([a-z]+)$/))) {
+    if (line.trim() === ':::fill-chart') { flush(); push(fillChart()); continue; }
+    if ((m = line.match(/^:::(menu-prices|price-calculator|price-chart)\s+([a-z]+)$/))) {
       flush();
-      push((m[1] === 'menu-prices' ? menuPricesTable : priceCalculator)(m[2]));
+      push(({ 'menu-prices': menuPricesTable, 'price-calculator': priceCalculator, 'price-chart': priceChart })[m[1]](m[2]));
       continue;
     }
 

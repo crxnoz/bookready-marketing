@@ -47,7 +47,7 @@ No everything-is-great listicle. Here is who each one actually fits. **GlossGeni
 | **BKRDY** | **$21** | **0%** | **Yes** | No | Owning your brand |
 | GlossGenius | $28 | None listed | No | No | In-person POS |
 | Fresha | $19.95 | New-client fee | No | Yes | Getting found cold |
-| Booksy | $29.99 + seats | Optional Boost fee | No | Yes | Dense local search |
+| Booksy | $34.99 + seats | Optional Boost fee | No | Yes | Dense local search |
 | Square | $0-$49 | None listed | No | No | Already on Square |
 
 If you are weighing a fee-heavy incumbent against a flat, low-markup plan, the [GlossGenius alternative comparison](/compare/glossgenius-alternative/) lays out the prices and card rates side by side. Pick by where your clients come from, not by which app has the longest feature list.

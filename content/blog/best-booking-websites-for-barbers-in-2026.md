@@ -62,7 +62,7 @@ TheCut is a barber app with client discovery, similar to Booksy. The trade-off i
 
 ## Booksy. A marketplace listing, with paid promotion on top.
 
-**Price.** $29.99/mo, plus $20/mo per extra team member, plus card processing from 2.49% + 10¢. Optional Booksy Boost takes 30% of a new client's first visit, up to $100. **Best for.** Barbers who use marketplace exposure heavily and benefit from in-app loyalty programs.
+**Price.** $34.99/mo, plus $20/mo per extra team member, plus card processing from 2.49% + 10¢. Optional Booksy Boost takes 30% of a new client's first visit, up to $100. **Best for.** Barbers who use marketplace exposure heavily and benefit from in-app loyalty programs.
 
 Booksy pairs a booking app with a marketplace listing, and every feature is in the one plan: loyalty cards, marketing tools, and native mobile apps for both barbers and clients.
 
@@ -103,7 +103,7 @@ Setmore is the budget pick. Their free tier handles basic online booking for up 
 | **BKRDY** | $0-$55 | **0% markup**, Stripe's fee applies | **Yes (21 named)** | No | None | Brand-first shops |
 | Squire | $30-$250 | Not on its pricing page | No (Squire-branded) | No | **Full** | Full shops |
 | TheCut | $0-$25 | 2.75% | No (TheCut-branded) | Yes | Card reader | Marketplace-first barbers |
-| Booksy | $29.99 + $20 per extra barber | From 2.49% + 10¢, plus 30% on Boost clients | No (Booksy-branded) | Yes | Card reader | Marketplace + loyalty |
+| Booksy | $34.99 + $20 per extra barber | From 2.49% + 10¢, plus 30% on Boost clients | No (Booksy-branded) | Yes | Card reader | Marketplace + loyalty |
 | GlossGenius | $24+ | 2.4% + 15¢ in person, 3.4% + 15¢ online | Generic | No | **Full** | Retail-heavy shops |
 | Setmore | $0-$12 per user | Your processor's rate | No | No | Tap to Pay | Starting from $0 |
 

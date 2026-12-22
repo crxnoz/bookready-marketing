@@ -95,6 +95,8 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [Beauty Price Report 2027: what 110 US menus charge](https://bkrdy.com/guides/beauty-price-report/): What nails, lashes and waxing cost across 110 published US menus in 40 states, how the prices compare, and a file of the numbers to use.
+- [Booksy is going up to $34.99. What to do about it](https://bkrdy.com/blog/booksy-price-increase/): Booksy goes from $29.99 to $34.99 a month in the US on January 11, 2027. Who pays it, when your bill changes, and what to check first.
 - [Square Appointments pricing: what it really costs a month](https://bkrdy.com/blog/square-appointments-pricing/): How Square Appointments pricing is shaped, what really decides your monthly cost, who Square genuinely suits, and what to add up before you pick a plan.
 - [How to tell clients you are leaving a salon](https://bkrdy.com/blog/tell-clients-you-are-moving/): How to tell clients you are leaving a salon or moving chairs: read your agreement, tell the owner first, then what to say, when, and what not to do.
 - [Google reviews for your hair salon, done by the rules](https://bkrdy.com/blog/google-reviews-for-hair-salon/): How to get Google reviews for a hair or beauty salon by hand, inside Google's rules: your own review link, one ask for every client, a reply to each.
@@ -133,6 +135,4 @@ What BKRDY does not have today:
 - [Buffer time between appointments: the quiet fix](https://bkrdy.com/blog/buffer-time-between-appointments/): A day that runs thirty minutes late by 3pm is a calendar problem, not a slow client. How to find your real service time and build the buffer back in.
 - [Is Booksy legit, safe, and worth it? An honest answer](https://bkrdy.com/blog/is-booksy-worth-it/): Booksy is legit and safe. Worth it is a stage question, and counting your last thirty bookings answers it in about ten minutes. Here is how.
 - [Booth rent vs commission: run your own break-even](https://bkrdy.com/blog/booth-rent-vs-commission/): Booth rent or commission: the exact break-even calculation to run on your own average ticket and client count, plus what the math leaves out.
-- [How deposits work for appointments, step by step](https://bkrdy.com/blog/how-deposits-work-for-appointments/): What actually happens to the money when a client pays a deposit: where it lands, how it comes off the balance, and who keeps it after a cancellation.
-- [How far ahead should you let clients book?](https://bkrdy.com/blog/how-far-ahead-to-open-your-books/): A booking made eight weeks out is a guess. Here is how far ahead to open your books by service type, plus how to release dates in batches.
 <!-- blog:end -->

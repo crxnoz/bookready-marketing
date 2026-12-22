@@ -3,9 +3,10 @@ key: booksy-pricing
 section: blog
 slug: booksy-pricing
 title: Booksy pricing, fees, and the honest math. What you actually pay.
-metaTitle: Booksy Pricing 2026: Fees, Add-ons, Verdict | BKRDY
-description: Booksy pricing explained for 2026: the monthly fee, per-staff add-ons, processing costs, and whether it is free or worth it, plus when to switch.
+metaTitle: Booksy Pricing 2027: $34.99, Add-ons, Verdict | BKRDY
+description: Booksy pricing after the January 2027 increase: $34.99 a month, $20 for each extra team member, card fees and Boost, and who it still suits.
 date: 2026-06-15
+updated: 2026-12-22
 pillar: switching
 keywords: booksy pricing, is booksy free, booksy alternatives
 photo: booksy-pricing
@@ -14,7 +15,9 @@ status: published
 migrated: true
 ---
 
-If you searched Booksy pricing, you want a number, so here it is. Booksy is not free for professionals. The base plan runs about $29.99 a month, you pay roughly $20 more for each additional staff member, and card processing sits on top of that. The client app is free to download, which is where the free confusion comes from, but running your business on Booksy is a paid subscription.
+If you searched Booksy pricing, you want a number, so here it is. Booksy is not free for professionals. The base plan is $34.99 a month in the US, you pay $20 more for each additional staff member, and card processing sits on top of that. The client app is free to download, which is where the free confusion comes from, but running your business on Booksy is a paid subscription.
+
+That is a new price. It was $29.99 until December 15, 2026, and existing customers move to $34.99 from their first bill on or after January 11, 2027. [What changes and when](/blog/booksy-price-increase/) has the dates.
 
 The more useful question is not how much Booksy costs. It is whether Booksy is worth it for where your business is right now. Booksy earns its fee when the marketplace is genuinely sending you new clients. It stops earning its fee the day most of your bookings come from people who already know your name.
 
@@ -24,7 +27,7 @@ Here is the full cost breakdown, the marketplace tradeoff, and an honest read on
 
 Booksy pricing comes in layers, and the headline subscription is only the first one. Here is the full stack so the monthly total is not a surprise.
 
-**Base subscription.** Around $29.99 per month for a single professional. That covers your profile, calendar, payments, and reminders.
+**Base subscription.** $34.99 per month plus tax for a single professional. That covers your profile, calendar, payments, and reminders.
 
 **Per-staff add-on.** Roughly $20 per month for each additional team member. A three-chair shop is paying the base plus two add-ons before anything else.
 
@@ -32,7 +35,7 @@ Booksy pricing comes in layers, and the headline subscription is only the first 
 
 **Booksy Boost.** The optional paid promotion that pushes your profile up in marketplace search. It is increasingly the only way to rank above competitors, and it takes a cut of the new-client bookings it sends you.
 
-So a solo barber lands near $30 a month plus processing. A two-chair shop is closer to $50, a three-chair shop closer to $70, all before processing and any Boost spend. Prices shift, so check the current Booksy page, but the shape holds: it scales with your team. For contrast, see how a flat plan compares on our [pricing page](/pricing/).
+So a solo barber lands near $35 a month plus processing. A two-chair shop is closer to $55, a three-chair shop closer to $75, all before processing and any Boost spend. Prices shift, so check the current Booksy page, but the shape holds: it scales with your team. For contrast, see how a flat plan compares on our [pricing page](/pricing/).
 
 ## Is Booksy free? The honest answer.
 
@@ -48,7 +51,7 @@ Booksy is a marketplace first. Clients open the app, search for a service near t
 
 The catch is what you are renting. Your bookings happen on booksy.com, under their brand, next to every other local pro competing for the same client. You are paying for traffic to a profile you do not own, on a platform that can change its rules, its fees, and its search ranking whenever it wants. The clients feel like Booksy clients, not yours.
 
-The alternative is to own the funnel: your own site, your own client list. New clients still find you through Instagram, Google, and word of mouth, but they land on something you control. More on how that works on our [booking website](/platform/website/templates/) page.
+The alternative is to own the funnel: your own site, your own client list. New clients still find you through Instagram, Google, and word of mouth, but they land on something you control. More on how that works on our [booking website](/templates/) page.
 
 ## Is Booksy worth it for your stage?
 
@@ -72,13 +75,13 @@ Here is the same shop, two ways. Booksy scales its bill with your team and keeps
 
 |  | Booksy (3 chairs) | Your own site |
 |---|---|---|
-| Monthly base | ~$29.99 + 2 staff add-ons | **$29 billed annually, $34 monthly** |
+| Monthly base | $34.99 + 2 staff add-ons | **$29 billed annually, $34 monthly** |
 | Per extra staff | ~$20 each | **Included** |
 | Transaction markup | Processing, plus a Boost cut | **0% on Stripe** |
 | Promotion to get seen | Booksy Boost (ongoing) | Your SEO and bio link |
 | Who owns the client | The marketplace | **You** |
 
-Over a year, a three-chair shop on Booksy is paying the base plus two add-ons, around $840 before processing and Boost. A flat $29 plan billed annually is $348 a year, before Stripe's processing. The dollars matter, but the bigger line is the last row: on your own site, the next time you want to export your client list for your own email tool or change platforms, nothing is holding your audience hostage.
+Over a year, a three-chair shop on Booksy is paying the base plus two add-ons, around $900 before processing and Boost. A flat $29 plan billed annually is $348 a year, before Stripe's processing. The dollars matter, but the bigger line is the last row: on your own site, the next time you want to export your client list for your own email tool or change platforms, nothing is holding your audience hostage.
 
 ## What to use once you own your clients.
 
@@ -92,7 +95,7 @@ If you want the head-to-head with the marketplace specifically, read our [Booksy
 
 ### How much does Booksy cost per month?
 
-Roughly $29.99 a month for the base plan, plus about $20 per additional staff member, plus card processing. Cost scales with the size of your team, and optional Booksy Boost adds more.
+$34.99 a month plus tax for the base plan in the US, plus $20 for each additional team member, plus card processing. It was $29.99 until December 15, 2026. Cost scales with the size of your team, and optional Booksy Boost adds more.
 
 ### Is Booksy free?
 
