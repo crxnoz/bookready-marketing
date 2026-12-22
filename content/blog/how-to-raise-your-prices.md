@@ -13,7 +13,7 @@ photo: how-to-raise-your-prices
 photoAlt: An esthetician applies a facial treatment to a client lying on a table in a bright room.
 photoCredit: Ivan S
 photoCreditUrl: https://www.pexels.com/photo/a-woman-having-a-facial-treatment-5659049/
-status: draft
+status: published
 ---
 
 If your book is full weeks ahead and you are still turning people away, your price is the problem, not your calendar. You have run out of hours to sell, so the only way to earn more is to earn more for each one.

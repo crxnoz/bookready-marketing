@@ -65,7 +65,7 @@ It suits you less if you are a service-only pro: no till, no retail, clients who
 
 If you are pricing Square against a booking site of your own, compare like with like, monthly against monthly.
 
-The BKRDY plans: the Free plan is $0, with no card needed. Solo is $18 a month billed annually, or $21 month to month. The Studio plan, for up to six staff, is $29 a month billed annually, or $34 month to month. Studio+ covers up to twelve staff. It is $47 a month billed annually, or $55 month to month. Salon is quoted. The first month of Solo is free when you pay month to month, and the Studio plans and annual billing start with seven days free, all with a card. Texts are unlimited on every paid plan.
+The BKRDY plans: the Free plan is $0, with no card needed. Solo is $18 a month billed annually, or $21 month to month. The Studio plan, for up to six staff, is $29 a month billed annually, or $34 month to month. Studio+ covers up to twelve staff. It is $47 a month billed annually, or $55 month to month. Salon is quoted. Studio and Studio+ start with seven days free with a card. Texts are unlimited on every paid plan.
 
 What that buys is different from Square. Client payments run through your own Stripe account, with no BKRDY markup on Stripe's own rate, so you still pay processing, just to Stripe. There is no card reader and no register: payment links, saved cards, and marking cash as paid. If a reader on the counter is how your clients pay, Square is the better fit, and that is a real reason to stay.
 

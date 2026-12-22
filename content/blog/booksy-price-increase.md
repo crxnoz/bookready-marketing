@@ -8,6 +8,10 @@ description: Booksy goes from $29.99 to $34.99 a month in the US on January 11, 
 date: 2026-12-22
 pillar: switching
 keywords: booksy price increase, booksy price increase 2027, booksy subscription price, booksy cost
+photo: booksy-price-increase
+photoAlt: A barber trimming a client's hair with scissors and a comb in a barbershop
+photoCredit: Gustavo Fring
+photoCreditUrl: https://www.pexels.com/photo/photo-of-a-man-getting-a-haircut-7447152/
 photoTerms: barber checking phone at station | salon owner looking at bill laptop | barber chair empty shop morning
 status: published
 ---

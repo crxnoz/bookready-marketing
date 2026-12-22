@@ -78,7 +78,7 @@ The simplest safeguard for all of this is a screenshot. Anything you want to rem
 
 If the export was the first step toward switching, the rest is lighter than you might expect. Start on BKRDY for free, paste your Acuity link or add screenshots of your menu, and Kito copies your services and prices. Then add your CSV, and you are not rebuilding from scratch.
 
-You can build your site and review the imported data on the Free plan, which has no card and no expiry, before committing to anything. When you want more, the first month of Solo is free with a card. Solo pros in particular tend to be live the same day. If you want the full picture first, read the [migration guide](/migration/), check plans on the [pricing page](/pricing/), or see how the two platforms stack up on our [Acuity alternative comparison](/compare/acuity-alternative/). Built for one-person businesses? The [solo pros page](/for-solo-pros/) shows what a designed site looks like for a team of one.
+You can build your site and review the imported data on the Free plan, which has no card and no expiry, before committing to anything. When you want more, Solo is $21 a month and you can cancel anytime. Solo pros in particular tend to be live the same day. If you want the full picture first, read the [migration guide](/migration/), check plans on the [pricing page](/pricing/), or see how the two platforms stack up on our [Acuity alternative comparison](/compare/acuity-alternative/). Built for one-person businesses? The [solo pros page](/for-solo-pros/) shows what a designed site looks like for a team of one.
 
 ## Questions
 

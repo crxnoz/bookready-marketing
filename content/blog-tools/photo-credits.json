@@ -446,5 +446,13 @@
   "photographerUrl": "https://www.pexels.com/@grovebrands",
   "url": "https://www.pexels.com/photo/a-person-is-using-a-purple-dye-on-a-pot-15764070/",
   "added": "2026-12-22"
+ },
+ "booksy-price-increase": {
+  "source": "pexels",
+  "id": "7447152",
+  "photographer": "Gustavo Fring",
+  "photographerUrl": "https://www.pexels.com/@gustavo-fring",
+  "url": "https://www.pexels.com/photo/photo-of-a-man-getting-a-haircut-7447152/",
+  "added": "2026-12-22"
  }
 }

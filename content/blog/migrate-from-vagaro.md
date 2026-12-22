@@ -36,7 +36,7 @@ One honest caveat. Vagaro does not export appointment history as cleanly as it e
 
 ## Sign up and show Kito your menu.
 
-Head to bkrdy.com and sign up. The Free plan needs no card, so there is zero risk in setting things up before you commit, and the first month of Solo is free with a card. Once you have an account, you are ready for the free lift.
+Head to bkrdy.com and sign up. The Free plan needs no card, so there is zero risk in setting things up before you commit, and Solo is $21 a month when you want more. Once you have an account, you are ready for the free lift.
 
 Say you book on Vagaro now and tap Move me over. Add the screenshots you took last week and Kito, the assistant inside BKRDY, copies your services, prices and durations. You check the list before any of it goes on your site. Next, choose your Vagaro export and you see how many clients are new before they are added. Nobody gets a message. Then email your upcoming appointments to hello@bkrdy.com and the team adds them, usually the same day. Your hours, policies and Stripe connection stay with you, since those are your calls.
 
@@ -110,7 +110,7 @@ No, and you should not. Run both in parallel during your trial. Cancel Vagaro on
 
 ### Will I be billed twice during the switch?
 
-Barely, if at all. The Free plan has no card and no clock, so you can overlap with Vagaro at no extra cost for as long as you need, and the first month of Solo is free with a card. Most owners finish the move in a day or two.
+Barely, if at all. The Free plan has no card and no clock, so you can overlap with Vagaro at no extra cost for as long as you need, and Solo is $21 a month when you want more. Most owners finish the move in a day or two.
 
 ### What about my Vagaro memberships and packages?
 
