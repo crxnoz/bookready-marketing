@@ -169,7 +169,7 @@
   var dev = '.d-dev, .p-why__dev, .d-app__art';
   var fold = innerHeight * 0.94, seen = new Set(), list = [];
   var add = function (sel, kind) { document.querySelectorAll(sel).forEach(function (e) {
-    if (seen.has(e) || e.closest('.d-hero, .v-phead, .d-nav, .d-foot') || e.getBoundingClientRect().top < fold) return;
+    if (seen.has(e) || e.closest('.d-hero, .v-phead, .d-nav, .d-foot') || e.getBoundingClientRect().top < fold || e.getBoundingClientRect().left > innerWidth) return;
     for (var p = e.parentElement; p; p = p.parentElement) if (seen.has(p) && kind !== 'dev' && !p.matches('.p-why')) return;
     seen.add(e); list.push([e, kind]);
   }); };
@@ -181,4 +181,65 @@
   list.forEach(function (x) { x[0].setAttribute('data-in', x[1]); io.observe(x[0]); });
   // Yearly or monthly: the prices turn over.
   document.querySelectorAll('[data-v-cycle]').forEach(function (b) { b.addEventListener('click', function () { document.querySelectorAll('[data-yearly][data-monthly]').forEach(function (e) { e.classList.remove('is-flip'); void e.offsetWidth; e.style.display = 'inline-block'; e.classList.add('is-flip'); }); }); });
+})();
+
+/* Lighter on a phone: long lists open when you ask. The rules are at the end of site.css and day.css. Everything
+   is put back when the window gets wide, and without this script it all stays open. */
+(function () {
+  var phone = matchMedia('(max-width: 560px)'), PLUS = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', undo = [];
+  // Turns a heading into the button for what sits under it.
+  function fold(box, label, open, set) {
+    var html = label.innerHTML, btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'f-btn';
+    btn.innerHTML = '<span>' + html + '</span>' + PLUS;
+    label.innerHTML = ''; label.appendChild(btn); box.setAttribute('data-fold', '');
+    var show = function (on) { btn.setAttribute('aria-expanded', on ? 'true' : 'false'); box.classList.toggle('is-unfolded', on); if (set) set(on); };
+    btn.addEventListener('click', function () { show(btn.getAttribute('aria-expanded') !== 'true'); });
+    show(open);
+    undo.push(function () { label.innerHTML = html; box.removeAttribute('data-fold'); box.classList.remove('is-unfolded'); if (set) set(true); });
+  }
+  function each(sel, fn) { [].forEach.call(document.querySelectorAll(sel), fn); }
+
+  function small() {
+    each('.d-foot nav', function (n) { fold(n, n.querySelector('h2'), false); });
+    each('.p-why__list', function (l) { [].forEach.call(l.children, function (li, i) { var h = li.querySelector('h3'); if (h && li.querySelector('p')) fold(li, h, i === 0); }); });
+    each('[data-fold-label]', function (box) {
+      var line = document.createElement('div'); line.textContent = box.getAttribute('data-fold-label');
+      box.insertBefore(line, box.firstChild); fold(box, line, false);
+      line.replaceWith(line.firstChild); undo.push(function () { var b = box.querySelector('.f-btn'); if (b) b.remove(); });
+    });
+
+    // Pricing: every feature, one plan at a time, one group open.
+    var table = document.querySelector('#compare .v-table');
+    if (table) {
+      var pick = document.createElement('div'), names = [].slice.call(table.tHead.rows[0].cells, 1).map(function (c) { return c.firstChild.textContent.trim(); });
+      pick.className = 'v-planpick'; pick.setAttribute('role', 'group'); pick.setAttribute('aria-label', 'Plan to show');
+      names.forEach(function (name, i) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = name; pick.appendChild(b);
+        b.addEventListener('click', function () { plan(i); });
+      });
+      var plan = function (i) { table.setAttribute('data-plan', i + 1); [].forEach.call(pick.children, function (b, n) { b.setAttribute('aria-pressed', n === i ? 'true' : 'false'); }); };
+      plan(1); table.parentNode.parentNode.insertBefore(pick, table.parentNode);
+      undo.push(function () { pick.remove(); table.removeAttribute('data-plan'); });
+      [].forEach.call(table.querySelectorAll('.v-table__group'), function (g, n) {
+        var rows = [], r = g.nextElementSibling;
+        while (r && !r.classList.contains('v-table__group')) { rows.push(r); r = r.nextElementSibling; }
+        fold(g, g.cells[0], n === 0, function (on) { rows.forEach(function (x) { x.classList.toggle('is-shut', !on); }); });
+      });
+    }
+
+    // The blog: the ten newest first, the rest on a tap or when a topic is picked.
+    var list = document.querySelector('.bq-rows'), chips = document.querySelector('.bq-chips');
+    if (list && list.children.length > 14) {
+      var more = document.createElement('button'), all = function () { list.classList.remove('is-short'); more.remove(); };
+      more.type = 'button'; more.className = 'bq-more'; more.textContent = 'Show all ' + list.children.length + ' articles';
+      list.classList.add('is-short'); list.after(more);
+      more.addEventListener('click', function () { var next = list.children[10]; all(); next.focus({ preventScroll: true }); });
+      if (chips) chips.addEventListener('click', all);
+      undo.push(all);
+    }
+  }
+  function apply() { if (phone.matches) small(); else { undo.reverse().forEach(function (f) { f(); }); undo = []; } }
+  if (phone.matches) apply();
+  phone.addEventListener('change', apply);
 })();

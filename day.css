@@ -155,3 +155,22 @@ a { color: inherit; } button { font: inherit; color: inherit; cursor: pointer; }
 details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .35s cubic-bezier(.2, .7, .2, 1), opacity .3s, content-visibility .35s allow-discrete; } details[open]::details-content { block-size: auto; opacity: 1; } :root { interpolate-size: allow-keywords; }
 .v-btn svg { transition: transform .22s cubic-bezier(.2, .7, .2, 1); } .v-btn:hover svg, .v-link:hover svg { transform: translateX(4px); } .v-link svg { transition: transform .22s; }
 .v-btn, .d-btn { transition: background-color .18s, transform .18s; } .v-btn:active, .d-btn:active { transform: scale(.975); }
+
+/* ══ Lighter on a phone (2026-12-22, docs/website-phone-review in the app repo). Nothing is taken off a page:
+   long lists open when you ask (site.js, .f-btn), and cards that said one thing each sit in a row you swipe.
+   Phones only. Without the script everything is open, as it was. ══ */
+.f-btn { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; } .f-btn svg { flex: none; transition: transform .2s; } .f-btn[aria-expanded="true"] svg { transform: rotate(45deg); }
+@media (max-width: 560px) {
+  .d-foot { padding: 48px 0 32px; } .d-foot__grid { grid-template-columns: minmax(0, 1fr); gap: 0; } .d-foot__brand { margin-bottom: 28px; } .d-foot nav { border-top: 1px solid rgba(255, 255, 255, .14); } .d-foot nav:last-of-type { border-bottom: 1px solid rgba(255, 255, 255, .14); } .d-foot h2 { margin: 0; } .d-foot h2 .f-btn { min-height: 56px; } .d-foot nav[data-fold]:not(.is-unfolded) > a { display: none; } .d-foot nav[data-fold].is-unfolded { padding-bottom: 12px; } .d-foot__base { margin-top: 28px; padding-top: 0; border-top: 0; }
+}
+@media (max-width: 560px) {
+  .d-sec, .d-sites { padding-block: 60px; } .d-clients { padding-bottom: 0; } .d-hero { padding-bottom: 60px; } .d-rows { gap: 56px; } .d-cut { margin-top: 60px; } .d-switch, .d-kito { margin-top: 40px; } .d-rest { margin-top: 36px; font-size: 22px; }
+  /* Rows you swipe: the next card shows its edge. */
+  .d-clients ul, .d-feats { display: flex; gap: 12px; margin: 28px -20px 0; padding: 0 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 20px; scrollbar-width: none; } .d-client, .d-feats > li { flex: 0 0 84%; scroll-snap-align: start; } .d-feats .d-feat { height: 500px; } .d-client { justify-content: space-between; }
+  .d-trades { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 12px; margin-top: 28px; } .d-trades li:first-child { grid-column: auto; } .d-trades img, .d-trades li:first-child img { height: auto; aspect-ratio: 1; border-radius: 20px; } .d-trades a { font-size: 16px; }
+  /* Four prices in one look. What's in each plan is on Pricing. */
+  .d-prices { display: block; margin: 14px 0 18px; border-radius: var(--r); background: var(--paper); overflow: hidden; } .d-plan { display: grid; grid-template-columns: minmax(0, 1fr) 146px; column-gap: 12px; align-items: center; padding: 16px 16px 16px 20px; border-radius: 0; background: none; } .d-plan + .d-plan { border-top: 1px solid var(--line); } .d-plan--pick { background: #F7E3D6; }
+  .d-plan > h3, .d-plan__amt, .d-plan__p { grid-column: 1; } .d-plan__amt { margin: 0; font-size: 34px; } .d-plan__p { min-height: 0; margin: 0; font-size: 0; } .d-plan__p span { font-size: 16px; } .d-plan .d-btn { grid-column: 2; grid-row: 1 / 4; min-height: 48px; font-size: 16px; } .d-plan > ul, .d-plan__note { display: none; }
+  /* The app: one button, the steps when you ask. */
+  .d-app { gap: 32px; } .d-app .f-btn { min-height: 56px; margin-top: 10px; font-weight: 600; } .d-app__how[data-fold]:not(.is-unfolded) > :not(.f-btn) { display: none; } .d-steps { margin: 6px 0 16px; } .d-app__art { padding: 28px 20px; } .d-app__art img { width: 74%; }
+}

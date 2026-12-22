@@ -66,7 +66,7 @@
   var dev = '.d-dev, .p-why__dev, .d-app__art';
   var fold = innerHeight * 0.94, seen = new Set(), list = [];
   var add = function (sel, kind) { document.querySelectorAll(sel).forEach(function (e) {
-    if (seen.has(e) || e.closest('.d-hero, .v-phead, .d-nav, .d-foot') || e.getBoundingClientRect().top < fold) return;
+    if (seen.has(e) || e.closest('.d-hero, .v-phead, .d-nav, .d-foot') || e.getBoundingClientRect().top < fold || e.getBoundingClientRect().left > innerWidth) return;
     for (var p = e.parentElement; p; p = p.parentElement) if (seen.has(p) && kind !== 'dev' && !p.matches('.p-why')) return;
     seen.add(e); list.push([e, kind]);
   }); };
