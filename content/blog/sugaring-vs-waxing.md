@@ -8,11 +8,11 @@ description: How sugaring and waxing differ, what clients are asking for, and ho
 date: 2027-01-14
 pillar: money
 keywords: sugaring vs waxing, is sugaring better than waxing, sugar wax vs hard wax, sugaring prices, sugaring near me
+photoTerms: esthetician preparing sugar paste in treatment room | esthetician waxing client leg in bright spa room | hair removal treatment room with clean bed and supplies
 photo: sugaring-vs-waxing
 photoAlt: An esthetician in black gloves stirs warm wax in a wax pot before a hair removal appointment.
 photoCredit: Grove Brands
 photoCreditUrl: https://www.pexels.com/photo/a-person-is-using-a-purple-dye-on-a-pot-15764070/
-photoTerms: esthetician preparing sugar paste in treatment room | esthetician waxing client leg in bright spa room | hair removal treatment room with clean bed and supplies
 status: draft
 ---
 
