@@ -75,12 +75,12 @@
   <url><loc>https://bkrdy.com/platform/website/mobile/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/website/sections/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/website/announcement/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://bkrdy.com/platform/booking/online/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bkrdy.com/platform/booking/online/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bkrdy.com/platform/booking/calendar/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://bkrdy.com/platform/booking/sync/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://bkrdy.com/platform/booking/sync/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/booking/waitlist/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/tools/payments/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bkrdy.com/platform/tools/customers/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://bkrdy.com/platform/tools/customers/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/tools/notifications/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bkrdy.com/platform/tools/marketing/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://bkrdy.com/platform/tools/analytics/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -99,7 +99,7 @@
   <url><loc>https://bkrdy.com/for-nail-techs/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/for-estheticians/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/for-spas/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bkrdy.com/for-solo-pros/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/for-solo-pros/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/for-salons/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/compare/glossgenius-alternative/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/compare/acuity-alternative/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -108,7 +108,7 @@
   <url><loc>https://bkrdy.com/compare/booksy-alternative/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/compare/vagaro-alternative/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bkrdy.com/compare/styleseat-alternative/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://bkrdy.com/how-it-works/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/how-it-works/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/changelog/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://bkrdy.com/templates/clarity/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bkrdy.com/templates/arcanum/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -125,11 +125,11 @@
   <url><loc>https://bkrdy.com/templates/crownsunrise/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bkrdy.com/templates/cherrycola/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bkrdy.com/platform/booking/after-hours/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://bkrdy.com/platform/booking/booking-forms/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://bkrdy.com/platform/booking/booking-forms/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/tools/coupons/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/website/gallery/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/platform/website/introduction/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://bkrdy.com/platform/website/policies/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://bkrdy.com/platform/website/policies/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bkrdy.com/blog/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://bkrdy.com/blog/booksy-price-increase/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/blog/how-to-raise-your-prices/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -213,15 +213,15 @@
   <url><loc>https://bkrdy.com/guides/instagram-marketing-for-salons/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/client-retention-strategies/</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/how-to-get-more-salon-reviews/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bkrdy.com/guides/migrate-from-vagaro/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/guides/migrate-from-vagaro/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/growing-a-salon/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/add-booking-link-to-instagram-bio/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bkrdy.com/guides/no-show-fee-policy/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/guides/no-show-fee-policy/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/how-much-deposit-to-charge/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bkrdy.com/guides/deposit-best-practices/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bkrdy.com/guides/cancellation-policy-template/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bkrdy.com/guides/reducing-no-shows/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bkrdy.com/guides/export-clients-from-acuity/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/guides/deposit-best-practices/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/guides/cancellation-policy-template/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/guides/reducing-no-shows/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bkrdy.com/guides/export-clients-from-acuity/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/how-to-make-a-booking-website/</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/nail-tech-price-list/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bkrdy.com/guides/appointment-reminder-templates/</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

@@ -46,11 +46,11 @@ Everything else in the template is fixed language that works as written. These f
 
 A policy is only as strong as its visibility. If a client can later say "I never saw that," you lose the dispute and the goodwill. So it has to appear in all three of these places, every time, automatically.
 
-**1. On the booking page, before they confirm.** This is the one that matters most legally. The client should see the policy and tick a box or read it directly above the Confirm button, so agreement is part of the act of booking. In BKRDY you write it under Settings > Policies. It shows in the Policy section of your site, and with the agreement setting on, the last booking step links to it and says that booking means agreeing to it.
+**1. On the booking page, before they confirm.** This is the one that matters most legally. The client should see the policy and tick a box or read it directly above the Confirm button, so agreement is part of the act of booking. In BKRDY you set it under Settings > Booking rules. It shows in the Policy section of your site, and the last booking step links to it and says that booking means agreeing to it.
 
 **2. In the confirmation email and SMS.** The moment the booking lands, the confirmation should restate the policy in one line with a link to the full text. This creates a timestamped record that the client received it. In BKRDY the confirmation goes by email and its intro and sign-off are editable, so you paste the policy line once and it goes out on every booking through [automated notifications](/platform/tools/notifications/).
 
-**3. In the reminder, 48 hours out.** The reminder is your last, best chance to prevent the no-show entirely. A line like "reminder: cancellations within 24 hours forfeit the deposit" gives a wavering client the nudge to reschedule properly instead of ghosting. If the policy is not in all three of these, you cannot cleanly enforce it. The policy wording lives in your [policy settings](/platform/website/policies/), and the confirmation and reminder lines in Settings > Notifications.
+**3. In the reminder, 48 hours out.** The reminder is your last, best chance to prevent the no-show entirely. A line like "reminder: cancellations within 24 hours forfeit the deposit" gives a wavering client the nudge to reschedule properly instead of ghosting. If the policy is not in all three of these, you cannot cleanly enforce it. The policy wording lives in your [policy settings](/platform/website/policies/), and the confirmation and reminder lines in Settings > Emails and texts.
 
 ## Specialty variants: bridal, color, lash, group.
 
@@ -98,9 +98,9 @@ For the waive, use the warm message from the enforcement section. For the hold, 
 
 You have the policy. Here is how it goes live across all three placements without touching code, in about five minutes.
 
-**Step 1 (2 min).** Open Settings > Policies > Cancellation Policy. Paste the template, edit your five variables (deposit, window, grace, no-show charge, business name and contact), and save. It now shows in the Policy section of your site. Turn on "Require customers to agree to your policies" under Settings > Booking, and the last booking step links to it before clients confirm.
+**Step 1 (2 min).** Open Settings > Booking rules. The deposit, the window, the grace and the no-show charge are already there as sentences: tap an underlined word to set yours. Paste whatever is left of the template as a note, or under Anything else. It saves by itself, shows in the Policy section of your site, and the last booking step links to it before clients confirm.
 
-**Step 2 (2 min).** Go to Settings > Notifications, open the confirmation email template, and drop a one-line policy summary plus a link into the intro or sign-off. Repeat for the reminder email, and set the reminder to go out 48 hours before. These run on their own through [automated notifications](/platform/tools/notifications/) from then on.
+**Step 2 (2 min).** Go to Settings > Emails and texts, open the confirmation email template, and drop a one-line policy summary plus a link into the intro or sign-off. Repeat for the reminder email, and set the reminder to go out 48 hours before. These run on their own through [automated notifications](/platform/tools/notifications/) from then on.
 
 **Step 3 (1 min).** Turn on deposit collection under [payments](/platform/tools/payments/) and set the deposit to match the percentage in your policy. The deposit is one rule for the whole studio, so a firmer one from the specialty variants above is something you arrange by hand. That is the whole job. Five minutes, and the policy is now visible at booking, in the confirmation, and in the reminder, which is the only configuration that actually holds up. If you want fewer missed appointments overall, pair this with the tactics in our guide on [reducing no-shows](/guides/reducing-no-shows/).
 

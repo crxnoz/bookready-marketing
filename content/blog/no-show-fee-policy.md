@@ -58,7 +58,7 @@ The reason for the redundancy is simple: each touchpoint is another piece of evi
 
 BKRDY does not charge the fee on its own. You decide, appointment by appointment, which means a genuine mix-up never costs anyone money. The way to keep that decision even-handed is to write the rule down and apply it the same way every time.
 
-Start with the saved card, because you cannot bill a card you never captured. On Solo, Studio and Studio+, clients can save a card at booking with their consent. Turn that on under Settings, Payment rules, and set your no-show fee and late cancellation fee there too, as a set amount. When a client misses an appointment, mark it a no-show, open it, and charge the fee to the saved card. A client who did not save one has only their deposit at stake.
+Start with the saved card, because you cannot bill a card you never captured. On Solo, Studio and Studio+, clients can save a card at booking with their consent. Turn that on under Settings, Booking rules, and set your no-show fee and late cancellation fee there too, as a set amount. When a client misses an appointment, mark it a no-show, open it, and charge the fee to the saved card. A client who did not save one has only their deposit at stake.
 
 The Free plan works a little differently. It supports deposits at booking, which cover a lot of the same ground, but it does not save cards or charge fees, so the deposit is your protection. If no-shows are a recurring problem for you, that alone is a reason to look at a paid plan. Either way, the underlying billing runs on [Stripe](/platform/tools/payments/), so the charge and its record are handled cleanly.
 
@@ -112,7 +112,7 @@ Yes, for genuine emergencies with a brief bit of context. Do not waive it for va
 
 ### Does BKRDY automatically charge the fee?
 
-No. On Solo, Studio and Studio+, you set the fee in Settings, Payment rules, and charge it to the client's saved card from the appointment when you decide to. A no-show fee is never charged on its own. A late cancellation fee is different: when a client with a saved card cancels through their link inside your late window, it is charged automatically and they get an email. The Free plan takes deposits but does not save cards or charge fees.
+No. On Solo, Studio and Studio+, you set the fee in Settings, Booking rules, and charge it to the client's saved card from the appointment when you decide to. A no-show fee is never charged on its own. A late cancellation fee is different: when a client with a saved card cancels through their link inside your late window, it is charged automatically and they get an email. The Free plan takes deposits but does not save cards or charge fees.
 
 ### What if a client says they texted to cancel?
 

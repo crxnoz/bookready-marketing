@@ -34,7 +34,7 @@ This is the single highest-leverage move you can make, and most shops skip it ou
 
 For the amount, aim for 15 to 30 percent of the service price, or a flat $25 to $50 depending on your price point. Enough to sting if they skip, not so much that it feels hostile. The deposit applies to the final bill, so it is never an extra charge, just a portion paid early. Make that clear at booking and most clients will not blink.
 
-You do not have to deposit everyone. Exempt your reliable regulars: clients who have booked repeatedly and never no-showed should not be treated like strangers. Require the deposit on new clients and the few repeat offenders who earned it. In [BKRDY deposits](/platform/tools/payments/) you set one rule for your whole menu under Settings, then Payment rules, and Stripe handles the charge. To spare a regular, book them in yourself from your calendar, where no deposit is asked. Your client list lives in the [customer database](/platform/tools/customers/), and you own that data outright.
+You do not have to deposit everyone. Exempt your reliable regulars: clients who have booked repeatedly and never no-showed should not be treated like strangers. Require the deposit on new clients and the few repeat offenders who earned it. In [BKRDY deposits](/platform/tools/payments/) you set one rule for your whole menu under Settings, then Booking rules, and Stripe handles the charge. To spare a regular, book them in yourself from your calendar, where no deposit is asked. Your client list lives in the [customer database](/platform/tools/customers/), and you own that data outright.
 
 ## Build a three-touch reminder sequence.
 

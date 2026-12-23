@@ -52,7 +52,7 @@ Once you choose, budget 45 to 60 minutes on copy and gallery photos. Write your 
 
 ## Connect Stripe for payments and tipping.
 
-Payments take about five minutes to wire up. Inside BKRDY, go to Settings, then Integrations, and connect Stripe, which walks you through setting up your payment account on the spot. Then set your deposit rule under Settings, then Payment rules. Payouts follow Stripe's normal schedule, and balances and tips can be collected after the visit.
+Payments take about five minutes to wire up. Inside BKRDY, go to Settings, then Connected apps, and connect Stripe, which walks you through setting up your payment account on the spot. Then set your deposit rule under Settings, then Booking rules. Payouts follow Stripe's normal schedule, and balances and tips can be collected after the visit.
 
 Here is the part worth understanding clearly. Stripe charges a standard processing fee, roughly 2.9% plus 30 cents per transaction, the same way it does for any business that uses it. That fee goes to Stripe, not to us. What BKRDY adds on top is a 0% platform markup. We do not take a slice of your bookings the way marketplace platforms do, so the only card cost you carry is Stripe's own rate.
 
@@ -94,7 +94,7 @@ No, not if you keep Vagaro live for two to four weeks during the transition. Exi
 
 ### Does BKRDY import my staff calendars?
 
-Not as separate calendars. We bring over your services, clients and upcoming appointments. On Studio and Studio+, you then add each staff member in Settings, and each one gets their own calendar, hours and login. Payments go to the one studio Stripe account.
+Not as separate calendars. We bring over your services, clients and upcoming appointments. On Studio and Studio+, you then add each staff member on the Team page, and each one gets their own calendar, hours and login. Payments go to the one studio Stripe account.
 
 ### What happens to my Vagaro reviews?
 
