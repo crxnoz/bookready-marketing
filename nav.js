@@ -370,7 +370,10 @@
    bkrdy.com and app.bkrdy.me are different domains, so a cookie cannot
    cross; instead the ref code is stored here and carried into every
    app.bkrdy.me link as ?ref=, where the app's own capture takes over.
-   Last click wins, 90-day shelf life, silent on any failure. */
+   Last click wins, 90-day shelf life, silent on any failure.
+   Our own buttons carry a ?ref= too, only to say which button it was
+   ("home-hero"). When a partner sent this visitor, the partner's code goes
+   in ref and the button's name moves to src, or the partner loses them. */
 (function () {
   var KEY = 'bkrdy_ref';
   var TTL_MS = 90 * 24 * 60 * 60 * 1000;
@@ -400,7 +403,9 @@
     try {
       var u = new URL(a.href, location.href);
       if (u.hostname !== 'app.bkrdy.me') return;
-      if (u.searchParams.get('ref')) return;
+      var button = u.searchParams.get('ref');
+      if (button === code) return;
+      if (button) u.searchParams.set('src', button);
       u.searchParams.set('ref', code);
       a.href = u.toString();
     } catch (e) { /* leave the link alone */ }
