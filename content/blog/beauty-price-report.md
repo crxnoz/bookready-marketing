@@ -8,6 +8,10 @@ description: What nails, lashes and waxing cost across 110 published US menus in
 date: 2026-12-22
 pillar: money
 keywords: beauty price report, average price of nail services, average cost of lash extensions, salon price statistics, beauty industry statistics
+photo: beauty-price-report
+photoAlt: A client smiles across the table while a nail tech works on their hand in a salon.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/woman-having-a-manicure-in-a-nail-salon-7755296/
 status: published
 ---
 

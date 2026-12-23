@@ -95,6 +95,7 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [Appointment drops: releasing your calendar in batches](https://bkrdy.com/blog/appointment-drops/): Appointment drops open a batch of dates on a set day. Who they suit, what they do to your regulars, how to announce one, and the honest trade-off.
 - [Beauty Price Report 2027: what 110 US menus charge](https://bkrdy.com/guides/beauty-price-report/): What nails, lashes and waxing cost across 110 published US menus in 40 states, how the prices compare, and a file of the numbers to use.
 - [Booksy is going up to $34.99. What to do about it](https://bkrdy.com/blog/booksy-price-increase/): Booksy goes from $29.99 to $34.99 a month in the US on January 11, 2027. Who pays it, when your bill changes, and what to check first.
 - [Raising your prices in January, and the notice to send](https://bkrdy.com/blog/how-to-raise-your-prices/): When to raise your prices, how much, who goes first, what regulars get, and the price increase notice to send clients before January.
@@ -134,5 +135,4 @@ What BKRDY does not have today:
 - [GlossGenius vs Vagaro: which one fits your business](https://bkrdy.com/blog/glossgenius-vs-vagaro/): GlossGenius or Vagaro: the choice is mostly about how big your business is. Who each is built for, how the cost grows, and what you can take with you.
 - [What a barbershop website actually needs, in order](https://bkrdy.com/blog/website-for-a-barbershop/): A barbershop site is a booking machine, not a brochure. Here are the eight things it needs, ranked by how many clients you lose without them.
 - [Buffer time between appointments: the quiet fix](https://bkrdy.com/blog/buffer-time-between-appointments/): A day that runs thirty minutes late by 3pm is a calendar problem, not a slow client. How to find your real service time and build the buffer back in.
-- [Is Booksy legit, safe, and worth it? An honest answer](https://bkrdy.com/blog/is-booksy-worth-it/): Booksy is legit and safe. Worth it is a stage question, and counting your last thirty bookings answers it in about ten minutes. Here is how.
 <!-- blog:end -->

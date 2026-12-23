@@ -454,5 +454,21 @@
   "photographerUrl": "https://www.pexels.com/@gustavo-fring",
   "url": "https://www.pexels.com/photo/photo-of-a-man-getting-a-haircut-7447152/",
   "added": "2026-12-22"
+ },
+ "price-calculator": {
+  "source": "pexels",
+  "id": "7755214",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/a-person-wearing-latex-gloves-while-working-7755214/",
+  "added": "2026-12-23"
+ },
+ "beauty-price-report": {
+  "source": "pexels",
+  "id": "7755296",
+  "photographer": "RDNE Stock project",
+  "photographerUrl": "https://www.pexels.com/@rdne",
+  "url": "https://www.pexels.com/photo/woman-having-a-manicure-in-a-nail-salon-7755296/",
+  "added": "2026-12-23"
  }
 }

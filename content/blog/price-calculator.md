@@ -8,6 +8,10 @@ description: A free calculator for nail techs, lash artists and estheticians. Pu
 date: 2026-12-15
 pillar: money
 keywords: beauty service pricing calculator, how to price nail services, how to price lash extensions, salon pricing calculator
+photo: price-calculator
+photoAlt: A nail tech in blue gloves files a client's nail over a pink towel.
+photoCredit: RDNE Stock project
+photoCreditUrl: https://www.pexels.com/photo/a-person-wearing-latex-gloves-while-working-7755214/
 status: published
 ---
 

@@ -13,7 +13,7 @@ photo: appointment-drops
 photoAlt: A nail tech in gloves works on a client's hand at a manicure table.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/woman-in-white-button-up-shirt-sitting-on-chair-7755224/
-status: draft
+status: published
 ---
 
 Releasing your calendar in drops means opening a batch of dates on a set day and time, instead of keeping the whole calendar open all the time. It suits artists whose demand is bigger than their supply, and it changes who gets in: whoever is online when the drop opens, unless you deliberately give your regulars first pick.
