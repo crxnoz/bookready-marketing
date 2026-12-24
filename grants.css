@@ -1,0 +1,22 @@
+/* The scholarships and grants list (/guides/beauty-grants-scholarships/). Bump GRANTS in build.mjs after a change. */
+.gr { margin: 26px calc(50% - min(430px, 50vw - clamp(20px, 4vw, 32px))) 0; color: var(--ink); font-size: 16.5px; line-height: 1.5; }
+.bq-body .gr-l { margin: 0; border-bottom: 1px solid var(--line); }
+.bq-body .gr-i { display: grid; grid-template-columns: 132px minmax(0, 1fr) 148px; gap: 4px 20px; margin: 0; padding: 18px 0; border-top: 1px solid var(--line); }
+.bq-body .gr-i::before { content: none; }
+.bq-body .gr-i[hidden] { display: none; }
+.bq-body .gr-i p { margin: 0; font-size: 16.5px; line-height: 1.5; } .bq-body .gr-i h3 { margin: 0; font-size: 18.5px; line-height: 1.35; }
+.gr-d b { display: block; font: 400 25px/1.15 var(--serif); letter-spacing: -0.015em; } .gr-d span { display: inline-block; white-space: nowrap; margin-top: 6px; padding: 3px 10px; border-radius: 99px; font-size: 14.5px; font-weight: 600; line-height: 1.4; background: #E1E9DA; color: #2F4524; }
+.gr-i--soon .gr-d span { background: #F7E3D6; color: #7A3B22; } .gr-i--closed .gr-d span { background: #ECEAE5; color: var(--ink2); }
+.gr-i.is-near .gr-d span { background: #B4532F; color: #fff; }
+.bq-body .gr-i .gr-f, .bq-body .gr-i .gr-n { color: var(--ink2); } .bq-body .gr-i .gr-f { margin-bottom: 4px; } .bq-body .gr-i .gr-n { margin-top: 4px; }
+.gr-a { text-align: right; } .gr-a b { display: block; font-weight: 700; } .gr-a span { color: var(--ink2); }
+.gr-pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; } .gr-pick[hidden] { display: none; }
+.gr-pick button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 99px; background: var(--paper); color: var(--ink); font: 600 16px var(--font, inherit); font-family: inherit; cursor: pointer; } .gr-pick button:hover { background: #ECEAE5; } .gr-pick button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.gr-pick button:focus-visible { outline: 3px solid var(--terra); outline-offset: 2px; }
+.bq-body .gr-say { margin: 0 0 14px; font-size: 16px; color: var(--ink2); }
+body .bq-answer p:not(.bq-answer__l) + p { margin-top: 10px; }
+@media (max-width: 640px) {
+  .bq-body .gr-i { grid-template-columns: minmax(0, 1fr) auto; gap: 10px 14px; padding: 20px 0; }
+  .gr-m { grid-column: 1 / -1; grid-row: 2; } .gr-d { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; } .gr-d span { margin: 0; }
+  .gr-a { align-self: center; max-width: 150px; line-height: 1.3; }
+}

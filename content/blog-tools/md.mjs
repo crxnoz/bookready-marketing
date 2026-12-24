@@ -1,5 +1,6 @@
 import { fillChart, menuPricesTable, priceCalculator, priceChart } from './prices.mjs';
 import { stateMap, stateTable, stateBars, ruleBars } from './stats.mjs';
+import { grantsAnswer, grantsList } from './grants.mjs';
 
 // Minimal Markdown for BKRDY blog articles (content/blog/*.md). Enough for an
 // article and nothing more, so a draft can never inject markup into the site.
@@ -22,6 +23,7 @@ import { stateMap, stateTable, stateBars, ruleBars } from './stats.mjs';
 //   :::price-chart waxing       the same prices, drawn
 //   :::fill-chart               a fill next to a new set, drawn
 //   :::state-map, :::state-table, :::state-bars per, :::rule-bars late   salon numbers (stats.mjs)
+//   :::grants-answer, :::grants student   scholarships and grants, by who they're for (grants.mjs)
 //
 // A `## Questions` section is special: every `###` under it is a question and
 // the paragraphs under it are the answer. build.mjs renders that section as the
@@ -109,6 +111,7 @@ export function markdown(src) {
       push(({ 'state-map': stateMap, 'state-table': stateTable, 'state-bars': stateBars, 'rule-bars': ruleBars })[m[1]](m[2]));
       continue;
     }
+    if ((m = line.match(/^:::(?:grants-answer|grants ([a-z]+))$/))) { flush(); push(m[1] ? grantsList(m[1]) : grantsAnswer()); continue; }
     if ((m = line.match(/^:::(menu-prices|price-calculator|price-chart)\s+([a-z]+)$/))) {
       flush();
       push(({ 'menu-prices': menuPricesTable, 'price-calculator': priceCalculator, 'price-chart': priceChart })[m[1]](m[2]));

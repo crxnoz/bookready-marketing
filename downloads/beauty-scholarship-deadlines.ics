@@ -1,0 +1,533 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BKRDY//Beauty scholarships//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Beauty scholarships and grants
+BEGIN:VEVENT
+UID:sport-clips-2026-12-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Last day: Sport Clips Scholarship ($5\,000)
+DESCRIPTION:Students in a barber or cosmetology school program. It has ru
+ n every quarter this year. The 2027 dates aren't posted yet.\nApply: htt
+ ps://jobs.sportclips.com/pages/student-resources\nChecked December 24\, 
+ 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Read the official 
+ page before you apply.
+URL:https://jobs.sportclips.com/pages/student-resources
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sport Clips Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:k18-hair-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: K18 Future of Hair Scholarship (Up to $20\,000)
+DESCRIPTION:Cosmetology and barbering students\, enrolled or accepted. Th
+ ree awards of up to $20\,000 and two of up to $10\,000.\nApply: https://
+ beautychangeslives.org/scholarships-opportunities/\nChecked December 24\
+ , 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Read the officia
+ l page before you apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:K18 Future of Hair Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ulta-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: Ulta Beauty: The Possibilities Are Beautiful ($10\,000)
+DESCRIPTION:Cosmetology students\, enrolled or accepted. \nApply: https:/
+ /beautychangeslives.org/scholarships-opportunities/\nChecked December 24
+ \, 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Read the offici
+ al page before you apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ulta Beauty: The Possibilities Are Beautiful closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:k18-scalp-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: K18 Hair and Scalp Trichology Award (Up to $10\,000)
+DESCRIPTION:Students and licensed pros taking a trichology or scalp cours
+ e. Working pros can apply for this one too.\nApply: https://beautychange
+ slives.org/scholarships-opportunities/\nChecked December 24\, 2026 by bk
+ rdy.com/guides/beauty-grants-scholarships/. Read the official page befor
+ e you apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:K18 Hair and Scalp Trichology Award closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:find-your-passion-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: Find Your Passion Esthetics Scholarship (Up to $5\,000)
+DESCRIPTION:Esthetics students\, enrolled or accepted. One award of $5\,0
+ 00\, one of $3\,000 and six of $2\,000.\nApply: https://beautychangesliv
+ es.org/scholarships-opportunities/\nChecked December 24\, 2026 by bkrdy.
+ com/guides/beauty-grants-scholarships/. Read the official page before yo
+ u apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Find Your Passion Esthetics Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pca-skin-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: PCA SKIN Future Visionaries in Esthetics ($5\,000)
+DESCRIPTION:Esthetics students\, enrolled or accepted. Part of the form s
+ ays it's for PCA SKIN partner schools. Ask your school first.\nApply: ht
+ tps://beautychangeslives.org/scholarships-opportunities/\nChecked Decemb
+ er 24\, 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Read the o
+ fficial page before you apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PCA SKIN Future Visionaries in Esthetics closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dermalogica-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: Dermalogica Future Industry Professionals ($5\,000)
+DESCRIPTION:Esthetics students at a Dermalogica partner school. Partner s
+ chools only.\nApply: https://beautychangeslives.org/scholarships-opportu
+ nities/\nChecked December 24\, 2026 by bkrdy.com/guides/beauty-grants-sc
+ holarships/. Read the official page before you apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dermalogica Future Industry Professionals closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:memorial-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: BCL Memorial Tribute Scholarship (Up to $3\,500)
+DESCRIPTION:Massage and cosmetology students. $3\,500 for massage\, and $
+ 1\,500 for massage or cosmetology.\nApply: https://beautychangeslives.or
+ g/scholarships-opportunities/\nChecked December 24\, 2026 by bkrdy.com/g
+ uides/beauty-grants-scholarships/. Read the official page before you app
+ ly.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BCL Memorial Tribute Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fabio-ican-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: Fabio ICAN Cosmetology Scholarship ($2\,500)
+DESCRIPTION:Cosmetology students. \nApply: https://beautychangeslives.org
+ /scholarships-opportunities/\nChecked December 24\, 2026 by bkrdy.com/gu
+ ides/beauty-grants-scholarships/. Read the official page before you appl
+ y.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fabio ICAN Cosmetology Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:opicon-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: OPI's OPIcon Nail Technology Scholarship ($1\,500)
+DESCRIPTION:Nail students in the US or Canada\, enrolled or accepted. \nA
+ pply: https://beautychangeslives.org/scholarships-opportunities/\nChecke
+ d December 24\, 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Re
+ ad the official page before you apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OPI's OPIcon Nail Technology Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:borboleta-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: Borboleta Pro Path Scholarship ($1\,500)
+DESCRIPTION:Licensed estheticians enrolled in or accepted to a lash progr
+ am. \nApply: https://beautychangeslives.org/scholarships-opportunities/\
+ nChecked December 24\, 2026 by bkrdy.com/guides/beauty-grants-scholarshi
+ ps/. Read the official page before you apply.
+URL:https://beautychangeslives.org/scholarships-opportunities/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Borboleta Pro Path Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:galaxy-2027-01-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day: Galaxy Grant ($3\,500)
+DESCRIPTION:Women and minority business owners\, or people about to start
+ . Free to enter. They say referring friends improves your odds.\nApply: 
+ https://galaxyofstars.org/galaxy-grants/\nChecked December 24\, 2026 by 
+ bkrdy.com/guides/beauty-grants-scholarships/. Read the official page bef
+ ore you apply.
+URL:https://galaxyofstars.org/galaxy-grants/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Galaxy Grant closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oregon-2027-02-01@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day: Oregon Barber and Hairdresser Grant (Changes each year)
+DESCRIPTION:Oregon residents with high need\, full time at one of nine sc
+ hools. File the FAFSA or ORSAA\, then tell your school you want it. Ther
+ e's no other form.\nApply: https://oregonstudentaid.gov/grants/oregon-ba
+ rber-and-hairdresser-grant-program/\nChecked December 24\, 2026 by bkrdy
+ .com/guides/beauty-grants-scholarships/. Read the official page before y
+ ou apply.
+URL:https://oregonstudentaid.gov/grants/oregon-barber-and-hairdresser-gra
+ nt-program/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oregon Barber and Hairdresser Grant closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizens-nyc-2027-02-01@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day: Neighborhood Business Grant (Up to $5\,000)
+DESCRIPTION:New York City businesses open two years or more\, with 10 emp
+ loyees or fewer. For something you do for your neighborhood. Barbershops
+  are named on the page.\nApply: https://www.citizensnyc.org/nbg/\nChecke
+ d December 24\, 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Re
+ ad the official page before you apply.
+URL:https://www.citizensnyc.org/nbg/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Neighborhood Business Grant closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:battle-hair-2027-02-10@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Last day: Battle of the Hair 2027 ($5\,000)
+DESCRIPTION:Students in cosmetology or barber school. A contest. Up to si
+ x finalists also win a trip to Las Vegas with their instructor.\nApply: 
+ https://jobs.sportclips.com/pages/student-resources\nChecked December 24
+ \, 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Read the offici
+ al page before you apply.
+URL:https://jobs.sportclips.com/pages/student-resources
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battle of the Hair 2027 closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sugarlash-2027-02-15@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Last day: Sugarlash PRO Rising Lash Artist ($3\,000)
+DESCRIPTION:Students 18 or older at a Sugarlash PRO partner academy. Your
+  academy has to give you the password for the form.\nApply: https://suga
+ rlashpro.com/pages/sugarlash-pro-rising-lash-artist-scholarship-2026-202
+ 7\nChecked December 24\, 2026 by bkrdy.com/guides/beauty-grants-scholars
+ hips/. Read the official page before you apply.
+URL:https://sugarlashpro.com/pages/sugarlash-pro-rising-lash-artist-schol
+ arship-2026-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sugarlash PRO Rising Lash Artist closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hcf-2027-02-19@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Last day: HCF Community Impact Grant (Not posted)
+DESCRIPTION:Barbers\, students\, shops and mobile pros. No fee. They have
+ n't said how much they'll give yet. Based in Minnesota.\nApply: https://
+ grants.haircutsforacause.com/\nChecked December 24\, 2026 by bkrdy.com/g
+ uides/beauty-grants-scholarships/. Read the official page before you app
+ ly.
+URL:https://grants.haircutsforacause.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HCF Community Impact Grant closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bsd-2027-03-01@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Last day: Beauty & Wellness Professionals Scholarship ($2\,500)
+DESCRIPTION:US residents in a beauty program\, or about to start one. You
+  make a video of up to three minutes and put it on YouTube. They pick on
+ e student\, twice a year.\nApply: https://www.beautyschoolsdirectory.com
+ /cosmetology-school-scholarships\nChecked December 24\, 2026 by bkrdy.co
+ m/guides/beauty-grants-scholarships/. Read the official page before you 
+ apply.
+URL:https://www.beautyschoolsdirectory.com/cosmetology-school-scholarship
+ s
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Beauty & Wellness Professionals Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-orlando-2027-03-15@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Last day: Premiere Orlando\, June 5 to 7 (Free ticket)
+DESCRIPTION:Beauty students 16 or older in the US or Canada. \nApply: htt
+ ps://www.probeauty.org/scholarships/\nChecked December 24\, 2026 by bkrd
+ y.com/guides/beauty-grants-scholarships/. Read the official page before 
+ you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premiere Orlando\, June 5 to 7 closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:weir-2027-03-31@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Last day: Joseph L. Weir Memorial Scholarship ($500)
+DESCRIPTION:Paying PBA members\, students and licensed pros. You have to 
+ be a paying member.\nApply: https://www.probeauty.org/scholarships/\nChe
+ cked December 24\, 2026 by bkrdy.com/guides/beauty-grants-scholarships/.
+  Read the official page before you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Joseph L. Weir Memorial Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:green-circle-2027-04-15@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Last day: Green Circle Salons Student Scholarship ($2\,500)
+DESCRIPTION:Cosmetology and barbering students 18 or older in the US or C
+ anada\, with need. Not for anyone who already has a license.\nApply: htt
+ ps://www.probeauty.org/scholarships/\nChecked December 24\, 2026 by bkrd
+ y.com/guides/beauty-grants-scholarships/. Read the official page before 
+ you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Green Circle Salons Student Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shaping-futures-2027-04-30@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Last day: Schwarzkopf Shaping Futures ($2\,000)
+DESCRIPTION:Cosmetology students 18 or older\, US citizens or permanent r
+ esidents\, with need. Needs a letter from a teacher or a boss.\nApply: h
+ ttps://www.probeauty.org/scholarships/\nChecked December 24\, 2026 by bk
+ rdy.com/guides/beauty-grants-scholarships/. Read the official page befor
+ e you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Schwarzkopf Shaping Futures closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milady-rise-2027-05-15@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Last day: Milady RISE Scholarship ($500)
+DESCRIPTION:Five students and five licensed pros\, US citizens\, with the
+  Milady RISE certificate. Milady's own page still shows the round that c
+ losed in November. The PBA page has the May date.\nApply: https://www.pr
+ obeauty.org/scholarships/\nChecked December 24\, 2026 by bkrdy.com/guide
+ s/beauty-grants-scholarships/. Read the official page before you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Milady RISE Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joe-francis-2027-06-01@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Last day: Joe Francis Haircare Scholarship (At least $4\,000)
+DESCRIPTION:Cosmetology and barber students\, or people applying to a sch
+ ool. Not open to you if you graduate before September. Esthetics and nai
+ l students can't apply.\nApply: https://www.joefrancis.com/apply/\nCheck
+ ed December 24\, 2026 by bkrdy.com/guides/beauty-grants-scholarships/. R
+ ead the official page before you apply.
+URL:https://www.joefrancis.com/apply/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Joe Francis Haircare Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-san-antonio-2027-06-07@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Last day: Premiere San Antonio\, August 29 and 30 (Free ticket)
+DESCRIPTION:Beauty students 16 or older in the US or Canada. \nApply: htt
+ ps://www.probeauty.org/scholarships/\nChecked December 24\, 2026 by bkrd
+ y.com/guides/beauty-grants-scholarships/. Read the official page before 
+ you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premiere San Antonio\, August 29 and 30 closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-columbus-2027-06-21@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Last day: Premiere Columbus\, October 11 and 12 (Free ticket)
+DESCRIPTION:Beauty students 16 or older in the US or Canada. \nApply: htt
+ ps://www.probeauty.org/scholarships/\nChecked December 24\, 2026 by bkrd
+ y.com/guides/beauty-grants-scholarships/. Read the official page before 
+ you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premiere Columbus\, October 11 and 12 closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moroccanoil-2027-06-30@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Last day: Moroccanoil Scholarship ($2\,500)
+DESCRIPTION:Cosmetology students 18 or older\, US citizens\, at an indepe
+ ndent school. Independent means the school isn't tied to one product bra
+ nd.\nApply: https://www.probeauty.org/scholarships/\nChecked December 24
+ \, 2026 by bkrdy.com/guides/beauty-grants-scholarships/. Read the offici
+ al page before you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Moroccanoil Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:my-salon-suite-2027-08-15@bkrdy.com
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Last day: MY SALON Suite Student Scholarship ($1\,500)
+DESCRIPTION:Students enrolled in or about to start a US beauty program. N
+ ot for anyone who already has a license.\nApply: https://www.probeauty.o
+ rg/scholarships/\nChecked December 24\, 2026 by bkrdy.com/guides/beauty-
+ grants-scholarships/. Read the official page before you apply.
+URL:https://www.probeauty.org/scholarships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MY SALON Suite Student Scholarship closes in a week
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

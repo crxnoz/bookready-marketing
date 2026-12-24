@@ -285,6 +285,7 @@ function hubPage(section, posts, sh) {
 const CALC = '?v=3'; // the same for calc.css and calc.js, which only the price pages load
 const V = '?v=20261222'; // bump when site.css or site.js changes: the host caches them for an hour
 
+const GRANTS = '?v=1'; // grants.css and grants.js, only on the scholarships page
 function page({ title, description, path, og, ogType, ld, body, sh, section, head }) {
   return `<!doctype html>
 <html lang="en">
@@ -316,7 +317,7 @@ ${head}
 
   <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/site.css${V}" />${/class="(?:pc|pr|pr [^"]*|bq-table bq-prices|bq-table st-table)"/.test(body) ? `\n  <link rel="stylesheet" href="/calc.css${CALC}" />` : ''}
+  <link rel="stylesheet" href="/site.css${V}" />${/class="(?:pc|pr|pr [^"]*|bq-table bq-prices|bq-table st-table)"/.test(body) ? `\n  <link rel="stylesheet" href="/calc.css${CALC}" />` : ''}${body.includes('data-grants') ? `\n  <link rel="stylesheet" href="/grants.css${GRANTS}" />` : ''}
 
 ${ld.map(x => `  <script type="application/ld+json">\n${JSON.stringify(x, null, 2).split('\n').map(l => '  ' + l).join('\n')}\n  </script>`).join('\n')}
 </head>
@@ -332,7 +333,7 @@ ${sh.footer}
 
   <script src="/nav.js"></script>
   <script src="/site.js${V}" defer></script>
-  <script src="/blog.js"></script>${body.includes('data-price-calc') ? `\n  <script src="/calc.js${CALC}" defer></script>` : ''}
+  <script src="/blog.js"></script>${body.includes('data-price-calc') ? `\n  <script src="/calc.js${CALC}" defer></script>` : ''}${body.includes('data-grants') ? `\n  <script src="/grants.js${GRANTS}" defer></script>` : ''}
 </body>
 </html>
 `;

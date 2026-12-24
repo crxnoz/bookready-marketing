@@ -95,6 +95,7 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [Beauty school scholarships and salon grants](https://bkrdy.com/guides/beauty-grants-scholarships/): Cosmetology, barber, nail, esthetics and lash scholarships, plus grants for salon owners and solo pros. Every deadline read on the official page.
 - [Salon cancellation fees: what 105 studios charge](https://bkrdy.com/guides/salon-cancellation-fees/): We read the cancellation rules of 105 US nail, lash and waxing studios. Most want 24 hours, charge half for a late cancel and full price for a no-show.
 - [How many salons are in the US? Hair, nails and barbers](https://bkrdy.com/guides/salon-industry-statistics/): The US has about 1.4 million hair, nail and barber businesses, and 9 in 10 have no employees. The newest Census numbers, with a table for every state.
 - [Appointment drops: releasing your calendar in batches](https://bkrdy.com/blog/appointment-drops/): Appointment drops open a batch of dates on a set day. Who they suit, what they do to your regulars, how to announce one, and the honest trade-off.
@@ -134,5 +135,4 @@ What BKRDY does not have today:
 - [Free salon booking software, and what free costs](https://bkrdy.com/blog/free-salon-booking-software/): Free salon booking software comes in four shapes, and each one charges you somewhere else. How to read the word free before you move your client list.
 - [Double booking: the mistake and the technique](https://bkrdy.com/blog/what-is-double-booking/): Two clients in one slot is either a scheduling accident or a deliberate overlap. How to tell which, when overlapping pays, and what to say.
 - [Starting a lash business with almost no money](https://bkrdy.com/blog/start-a-lash-business-with-no-money/): You cannot start a lash business for free, but you can start small. Here is the order to spend in, what can wait, and how to get your first clients.
-- [GlossGenius vs Vagaro: which one fits your business](https://bkrdy.com/blog/glossgenius-vs-vagaro/): GlossGenius or Vagaro: the choice is mostly about how big your business is. Who each is built for, how the cost grows, and what you can take with you.
 <!-- blog:end -->
