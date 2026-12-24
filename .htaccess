@@ -80,6 +80,14 @@ RewriteRule ^blog/professional-branding-and-client-loyalty-for-beauty-pros/?$ /b
 RewriteRule ^blog/barber-app/?$ /blog/best-booking-websites-for-barbers-in-2026/ [R=301,L]
 RewriteRule ^blog/what-does-appointment-scheduling-software-do/?$ /blog/salon-booking-software-comparison/ [R=301,L]
 
+# ─── Markdown for AI agents ───
+# An agent that asks for text/markdown gets the same page as plain Markdown, made
+# from its index.html by md.php. A browser never asks for it, so people never see it.
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^ md.php [L]
+
 # Force trailing slash on directory URLs (consolidates link equity to one canonical form)
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_URI} !(.*)/$
@@ -123,6 +131,10 @@ RewriteRule ^(.*)$ /$1/ [R=301,L]
   </FilesMatch>
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache, must-revalidate"
+    # Tells AI agents where the overview of the whole site is, and any cache that
+    # the same address can answer in Markdown (see "Markdown for AI agents").
+    Header set Link "<https://bkrdy.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header append Vary Accept
   </FilesMatch>
 </IfModule>
 
