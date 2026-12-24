@@ -180,6 +180,11 @@ function articlePage(p, related, sh) {
       author: { '@type': 'Organization', name: 'BKRDY', url: ORIGIN },
       publisher: { '@type': 'Organization', name: 'BKRDY', url: ORIGIN },
       mainEntityOfPage: { '@type': 'WebPage', '@id': ORIGIN + p.url }, articleSection: pil.label },
+    // A page with numbers of its own is also a dataset, so Google Dataset Search can list it.
+    ...(p.dataset ? [{ '@context': 'https://schema.org', '@type': 'Dataset', name: p.dataset, description: p.description,
+      url: ORIGIN + p.url, isAccessibleForFree: true, temporalCoverage: p.datasetCovers, spatialCoverage: 'United States',
+      creator: { '@type': 'Organization', name: 'BKRDY', url: ORIGIN },
+      distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: ORIGIN + p.datasetFile }] }] : []),
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: ORIGIN + '/' },
       { '@type': 'ListItem', position: 2, name: S.crumb, item: `${ORIGIN}/${S.path}/` },
@@ -277,7 +282,7 @@ function hubPage(section, posts, sh) {
 }
 
 // ── the page shell ───────────────────────────────────────────────────────────
-const CALC = '?v=2'; // the same for calc.css and calc.js, which only the price pages load
+const CALC = '?v=3'; // the same for calc.css and calc.js, which only the price pages load
 const V = '?v=20261222'; // bump when site.css or site.js changes: the host caches them for an hour
 
 function page({ title, description, path, og, ogType, ld, body, sh, section, head }) {
@@ -311,7 +316,7 @@ ${head}
 
   <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/site.css${V}" />${/class="(?:pc|bq-table bq-prices)"/.test(body) ? `\n  <link rel="stylesheet" href="/calc.css${CALC}" />` : ''}
+  <link rel="stylesheet" href="/site.css${V}" />${/class="(?:pc|pr|pr [^"]*|bq-table bq-prices|bq-table st-table)"/.test(body) ? `\n  <link rel="stylesheet" href="/calc.css${CALC}" />` : ''}
 
 ${ld.map(x => `  <script type="application/ld+json">\n${JSON.stringify(x, null, 2).split('\n').map(l => '  ' + l).join('\n')}\n  </script>`).join('\n')}
 </head>

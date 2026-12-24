@@ -1,0 +1,106 @@
+{
+ "month": "December 2026",
+ "opened": 105,
+ "states": 40,
+ "noticeN": 61,
+ "lateN": 42,
+ "nsN": 40,
+ "graceN": 35,
+ "notice": [
+  {
+   "label": "24 hours",
+   "n": 45,
+   "of": 61,
+   "share": 74
+  },
+  {
+   "label": "48 hours",
+   "n": 8,
+   "of": 61,
+   "share": 13
+  },
+  {
+   "label": "12 hours",
+   "n": 4,
+   "of": 61,
+   "share": 7
+  },
+  {
+   "label": "Another time",
+   "n": 4,
+   "of": 61,
+   "share": 7
+  }
+ ],
+ "late": [
+  {
+   "label": "Half the price",
+   "n": 28,
+   "of": 42,
+   "share": 67
+  },
+  {
+   "label": "Full price",
+   "n": 9,
+   "of": 42,
+   "share": 21
+  },
+  {
+   "label": "Less than half",
+   "n": 5,
+   "of": 42,
+   "share": 12
+  }
+ ],
+ "noshow": [
+  {
+   "label": "Full price",
+   "n": 28,
+   "of": 40,
+   "share": 70
+  },
+  {
+   "label": "Half the price",
+   "n": 8,
+   "of": 40,
+   "share": 20
+  },
+  {
+   "label": "Something else",
+   "n": 4,
+   "of": 40,
+   "share": 10
+  }
+ ],
+ "grace": [
+  {
+   "label": "15 minutes",
+   "n": 19,
+   "of": 35,
+   "share": 54
+  },
+  {
+   "label": "10 minutes",
+   "n": 11,
+   "of": 35,
+   "share": 31
+  },
+  {
+   "label": "Under 10 minutes",
+   "n": 5,
+   "of": 35,
+   "share": 14
+  }
+ ],
+ "deposit": {
+  "all": 8,
+  "some": 7,
+  "new": 2,
+  "may": 2
+ },
+ "card": 19,
+ "both": 37,
+ "halfFull": 16,
+ "same": 18,
+ "anyRule": 64
+}

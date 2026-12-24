@@ -1,0 +1,16 @@
+Rule,Answer,Studios,Studios that print this rule,Share (%)
+Notice needed to cancel with no fee,24 hours,45,61,74
+Notice needed to cancel with no fee,48 hours,8,61,13
+Notice needed to cancel with no fee,12 hours,4,61,7
+Notice needed to cancel with no fee,Another time,4,61,7
+"Fee for cancelling late, as a share of the price",Half the price,28,42,67
+"Fee for cancelling late, as a share of the price",Full price,9,42,21
+"Fee for cancelling late, as a share of the price",Less than half,5,42,12
+"Fee for a no-show, as a share of the price",Full price,28,40,70
+"Fee for a no-show, as a share of the price",Half the price,8,40,20
+"Fee for a no-show, as a share of the price",Something else,4,40,10
+How late a client can be before the visit is moved or cancelled,15 minutes,19,35,54
+How late a client can be before the visit is moved or cancelled,10 minutes,11,35,31
+How late a client can be before the visit is moved or cancelled,Under 10 minutes,5,35,14
+
+"Source: BKRDY, the public websites of 105 US nail, lash and waxing studios in 40 states, read December 2026: https://bkrdy.com/guides/salon-cancellation-fees/"
