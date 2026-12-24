@@ -60,6 +60,7 @@ for (const rel of pages.sort()) {
     if (!dir) continue;
     img = `${ORIGIN}/images/og/${dir}/template-${tpl[1]}.jpg`;
   } else {
+    if (!only.has(name) && !existsSync(join(OUT, `${name}.jpg`))) continue; // it has a picture of its own
     img = `${ORIGIN}/images/og/v5/${name}.jpg`;
     if (!only.size || only.has(name)) {
       const eb = (html.match(/<p class="[^"]*v-eyebrow[^"]*">([\s\S]*?)<\/p>/) || [])[1];

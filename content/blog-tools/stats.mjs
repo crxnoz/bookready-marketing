@@ -30,7 +30,7 @@ export function stateMap() {
   const C = 56, G = 4;
   const tiles = Object.entries(TILES).map(([ab, [x, y]]) => {
     const s = by[NAMES[ab]], [, bg, ink] = step(s.per);
-    return `<g transform="translate(${x * (C + G)} ${y * (C + G)})"><title>${esc(s.name)}: ${s.per} for every 10,000 people, ${n(s.all)} in all</title><rect width="${C}" height="${C}" rx="10" fill="${bg}"/><text x="${C / 2}" y="24" text-anchor="middle" fill="${ink}" class="st-ab">${ab}</text><text x="${C / 2}" y="43" text-anchor="middle" fill="${ink}" class="st-v">${Math.round(s.per)}</text></g>`;
+    return `<g transform="translate(${x * (C + G)} ${y * (C + G)})"><title>${esc(s.name)}: ${s.per.toFixed(1)} for every 10,000 people, ${n(s.all)} in all</title><rect width="${C}" height="${C}" rx="10" fill="${bg}"/><text x="${C / 2}" y="24" text-anchor="middle" fill="${ink}" class="st-ab">${ab}</text><text x="${C / 2}" y="43" text-anchor="middle" fill="${ink}" class="st-v">${Math.round(s.per)}</text></g>`;
   }).join('');
   const key = [['Under 25', 0], ['25 to 34', 1], ['35 to 44', 2], ['45 to 54', 3], ['55 or more', 4]];
   return `<figure class="pr st-map"><figcaption class="pr-title">Solo hair, nail and barber businesses for every 10,000 people, 2024</figcaption>

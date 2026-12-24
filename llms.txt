@@ -65,6 +65,7 @@ What BKRDY does not have today:
 - [Templates](https://bkrdy.com/templates/): 21 designed booking sites, 4 on the Free plan.
 - [How it works](https://bkrdy.com/how-it-works/): sign up, pick a template, add services and hours, connect Stripe, share the link.
 - [Migration](https://bkrdy.com/migration/): how switching works, what moves, and how to export a client list from each app. Free.
+- [Press](https://bkrdy.com/press/): how many beauty businesses each state has, what nails, lashes and waxing cost, what a no-show costs, with charts, logos and a contact.
 - [Roadmap](https://bkrdy.com/roadmap/) and [Changelog](https://bkrdy.com/changelog/).
 
 ## For your business

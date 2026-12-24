@@ -1,4 +1,4 @@
-// The state map as a picture other sites can use: images/reports/solo-beauty-map-2024.png,
+// The state map as a picture other sites can use: images/reports/solo-beauty-map-2024-v2.png,
 // 2400x1360 (1200x680 at 2x). Same tiles as :::state-map, with the source printed on it.
 //   SHARP=<path to sharp> node content/blog-tools/map-image.mjs
 // The host caches images for a year: new numbers get a new file name.
@@ -31,5 +31,5 @@ const f = `${process.env.TEMP}/st-map.html`, shot = `${process.env.TEMP}/st-map.
 writeFileSync(f, html);
 execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--force-device-scale-factor=2', `--screenshot=${shot}`,
   '--window-size=1200,680', '--virtual-time-budget=8000', 'file:///' + f.replace(/\\/g, '/')], { stdio: 'ignore' });
-await sharp(shot).png({ palette: true, quality: 92 }).toFile(join(ROOT, 'images', 'reports', 'solo-beauty-map-2024.png'));
+await sharp(shot).png({ palette: true, quality: 92 }).toFile(join(ROOT, 'images', 'reports', 'solo-beauty-map-2024-v2.png'));
 unlinkSync(shot);

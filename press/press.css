@@ -1,0 +1,64 @@
+/* /press/ only. Everything else on the page is site.css. */
+.ps-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 20px clamp(32px, 5vw, 80px); align-items: end; margin-bottom: clamp(28px, 3vw, 44px); }
+.ps-head .v-body { max-width: 52ch; }
+.ps-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0; font-size: 16px; font-weight: 600; }
+.ps-links a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.ps-links a:hover { color: var(--accent); }
+.ps-src { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-3); }
+.ps-src a { color: var(--text); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+
+.ps-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 44px); }
+.ps-count { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 14px; }
+.ps-count__pic { display: block; border-radius: 20px; overflow: hidden; background: var(--paper); }
+.ps-count__pic img { width: 100%; height: auto; }
+.ps-count__say { margin: 6px 0 0; font-size: 18px; line-height: 1.5; color: var(--text); }
+.ps-count__say b { display: block; margin-bottom: 8px; font-family: var(--serif); font-weight: 400; font-size: clamp(44px, 4.4vw, 64px); line-height: 1; letter-spacing: -0.02em; }
+.ps-count__how { margin: 0; font-size: 16px; line-height: 1.5; color: var(--text-2); }
+
+.ps-state { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); border-radius: var(--r); overflow: hidden; background: #F7E3D6; }
+.ps-state__say { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(24px, 3.4vw, 48px); }
+.ps-state__say label { font-size: 16px; font-weight: 600; }
+.ps-state__say select { width: min(100%, 320px); height: 54px; margin-top: 8px; padding: 0 44px 0 18px; border: 1px solid rgba(31, 42, 60, 0.28); border-radius: 14px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231F2A3C' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center; color: var(--text); font: 600 17px var(--font); appearance: none; -webkit-appearance: none; cursor: pointer; }
+.ps-quote { min-height: 5.2em; margin: 28px 0 10px; font-family: var(--serif); font-size: clamp(24px, 2.3vw, 34px); line-height: 1.28; letter-spacing: -0.01em; text-wrap: pretty; }
+.ps-state__say .ps-src { color: #6B4A3A; }
+.ps-state__say .v-btn { margin-top: 24px; border: 0; cursor: pointer; font-family: var(--font); }
+.ps-state__more { display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: clamp(24px, 3vw, 44px); background: var(--paper); }
+.ps-state table { width: 100%; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+.ps-state th, .ps-state td { padding: 13px 0 13px 14px; border-bottom: 1px solid var(--line); text-align: right; font-weight: 600; }
+.ps-state th:first-child { padding-left: 0; text-align: left; font-weight: 500; }
+.ps-state thead th { padding-top: 0; white-space: nowrap; font-size: 15px; color: var(--text-3); }
+.ps-state tbody tr:nth-child(4) th { font-weight: 700; } .ps-state tbody tr:nth-child(4) td { font-weight: 700; }
+
+.ps-who { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.ps-lead { margin: 22px 0 0; max-width: 44ch; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55; color: var(--text); }
+.ps-facts { margin: 30px 0 0; }
+.ps-facts > div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.5; }
+.ps-facts dt { font-weight: 700; } .ps-facts dd { margin: 0; color: var(--text-2); }
+.ps-luis { padding: clamp(24px, 2.8vw, 40px); border-radius: var(--r); background: #E1E9DA; }
+.ps-luis img { width: 100%; height: auto; margin-bottom: 24px; border-radius: 20px; }
+.ps-luis h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.15; letter-spacing: -0.01em; }
+.ps-luis p, .ps-luis li { font-size: 17px; line-height: 1.55; color: var(--text-2); } .ps-luis > p { margin: 12px 0 0; }
+.ps-luis h4 { margin: 24px 0 0; font-size: 17px; }
+.ps-luis ul { margin: 8px 0 0; padding: 0; list-style: none; } .ps-luis li { padding: 10px 0; border-top: 1px solid rgba(31, 42, 60, 0.14); } .ps-luis li:first-child { border-top: 0; }
+.ps-luis .ps-links { margin-top: 14px; color: var(--text); }
+
+.ps-files { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(16px, 2vw, 28px); }
+.ps-file { margin: 0; }
+.ps-file__pic { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 20px; background: var(--paper); }
+.ps-file__pic { box-shadow: inset 0 0 0 1px var(--line); } .ps-file__pic:not(.is-logo) { position: relative; } .ps-file__pic:not(.is-logo)::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--line); }
+.ps-file__pic img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.ps-file__pic.is-logo img { width: 58%; height: auto; } .ps-file__pic.is-mark img { width: 25%; } .ps-file__pic.is-dark { background: var(--ink); }
+.ps-file figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; margin-top: 10px; font-size: 16px; line-height: 32px; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .ps-head, .ps-state, .ps-who { grid-template-columns: minmax(0, 1fr); }
+  .ps-counts { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .ps-count { display: flex; flex-direction: column; gap: 14px; }
+  .ps-files { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .ps-files { gap: 22px 14px; } .ps-file figcaption { font-size: 15px; line-height: 1.35; flex-direction: column; gap: 0; }
+  .ps-file__pic.is-logo img { width: 72%; } .ps-file__pic.is-mark img { width: 34%; }
+  .ps-state__say .v-btn { width: 100%; justify-content: center; } .ps-facts > div { grid-template-columns: 84px minmax(0, 1fr); }
+  .ps-state td:last-child, .ps-state thead th:last-child { white-space: nowrap; }
+}

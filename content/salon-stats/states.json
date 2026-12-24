@@ -6,12 +6,13 @@
   "nails": 5978,
   "barbers": 2636,
   "pop": 5157699,
-  "per": 49,
-  "grew": 13.6,
-  "nailsGrew": 34.8,
-  "barbersGrew": 12.4,
+  "per": 48.9598,
+  "grew": 13.584,
+  "nailsGrew": 34.7914,
+  "barbersGrew": 12.4094,
   "all19": 22232,
-  "receipts": 30922
+  "receipts": 30922,
+  "hairGrew": 7.6754
  },
  {
   "name": "Alaska",
@@ -20,12 +21,13 @@
   "nails": 212,
   "barbers": 152,
   "pop": 740133,
-  "per": 17.3,
-  "grew": -2.4,
-  "nailsGrew": -25.9,
-  "barbersGrew": 35.7,
+  "per": 17.2537,
+  "grew": -2.37,
+  "nailsGrew": -25.8741,
+  "barbersGrew": 35.7143,
   "all19": 1308,
-  "receipts": 50615
+  "receipts": 50615,
+  "hairGrew": 0.3297
  },
  {
   "name": "Arizona",
@@ -34,12 +36,13 @@
   "nails": 8251,
   "barbers": 3331,
   "pop": 7582384,
-  "per": 34.3,
-  "grew": 15.9,
-  "nailsGrew": 10.5,
-  "barbersGrew": 38.2,
+  "per": 34.3441,
+  "grew": 15.9129,
+  "nailsGrew": 10.4552,
+  "barbersGrew": 38.2158,
   "all19": 22466,
-  "receipts": 39430
+  "receipts": 39430,
+  "hairGrew": 14.8816
  },
  {
   "name": "Arkansas",
@@ -48,12 +51,13 @@
   "nails": 2754,
   "barbers": 1264,
   "pop": 3088354,
-  "per": 43.7,
-  "grew": 18.2,
-  "nailsGrew": 31.5,
-  "barbersGrew": 17.4,
+  "per": 43.6802,
+  "grew": 18.2193,
+  "nailsGrew": 31.4558,
+  "barbersGrew": 17.363,
   "all19": 11411,
-  "receipts": 30457
+  "receipts": 30457,
+  "hairGrew": 14.9654
  },
  {
   "name": "California",
@@ -62,12 +66,13 @@
   "nails": 18570,
   "barbers": 18036,
   "pop": 39431263,
-  "per": 32.9,
-  "grew": -4.7,
-  "nailsGrew": -37.5,
-  "barbersGrew": 31.3,
+  "per": 32.9147,
+  "grew": -4.7477,
+  "nailsGrew": -37.5168,
+  "barbersGrew": 31.2855,
   "all19": 136256,
-  "receipts": 35473
+  "receipts": 35473,
+  "hairGrew": 0.4127
  },
  {
   "name": "Colorado",
@@ -76,12 +81,13 @@
   "nails": 3130,
   "barbers": 1695,
   "pop": 5957494,
-  "per": 28,
-  "grew": 11.3,
-  "nailsGrew": -5.4,
-  "barbersGrew": 52.2,
+  "per": 27.9681,
+  "grew": 11.2654,
+  "nailsGrew": -5.3809,
+  "barbersGrew": 52.1544,
   "all19": 14975,
-  "receipts": 41509
+  "receipts": 41509,
+  "hairGrew": 12.1672
  },
  {
   "name": "Connecticut",
@@ -90,12 +96,13 @@
   "nails": 1273,
   "barbers": 1548,
   "pop": 3675069,
-  "per": 26.4,
-  "grew": 21.1,
-  "nailsGrew": 27.9,
-  "barbersGrew": 27.3,
+  "per": 26.3859,
+  "grew": 21.0914,
+  "nailsGrew": 27.9397,
+  "barbersGrew": 27.3026,
   "all19": 8008,
-  "receipts": 36710
+  "receipts": 36710,
+  "hairGrew": 18.6131
  },
  {
   "name": "Delaware",
@@ -104,12 +111,13 @@
   "nails": 477,
   "barbers": 318,
   "pop": 1051917,
-  "per": 24.3,
-  "grew": 25.3,
-  "nailsGrew": 27.5,
-  "barbersGrew": 15.6,
+  "per": 24.27,
+  "grew": 25.3314,
+  "nailsGrew": 27.5401,
+  "barbersGrew": 15.6364,
   "all19": 2037,
-  "receipts": 31379
+  "receipts": 31379,
+  "hairGrew": 26.6571
  },
  {
   "name": "District of Columbia",
@@ -118,12 +126,13 @@
   "nails": 188,
   "barbers": 214,
   "pop": 702250,
-  "per": 29.3,
-  "grew": 3.4,
-  "nailsGrew": -0.5,
+  "per": 29.2631,
+  "grew": 3.4222,
+  "nailsGrew": -0.5291,
   "barbersGrew": 0,
   "all19": 1987,
-  "receipts": 28557
+  "receipts": 28557,
+  "hairGrew": 4.3561
  },
  {
   "name": "Florida",
@@ -132,12 +141,13 @@
   "nails": 50549,
   "barbers": 16492,
   "pop": 23372215,
-  "per": 62.2,
-  "grew": 31.8,
-  "nailsGrew": 39.1,
-  "barbersGrew": 49.1,
+  "per": 62.1927,
+  "grew": 31.8093,
+  "nailsGrew": 39.1155,
+  "barbersGrew": 49.1274,
   "all19": 110279,
-  "receipts": 35893
+  "receipts": 35893,
+  "hairGrew": 24.542
  },
  {
   "name": "Georgia",
@@ -146,12 +156,13 @@
   "nails": 24295,
   "barbers": 8125,
   "pop": 11180878,
-  "per": 73.1,
-  "grew": 23.2,
-  "nailsGrew": 30.5,
-  "barbersGrew": 37.5,
+  "per": 73.0864,
+  "grew": 23.2014,
+  "nailsGrew": 30.457,
+  "barbersGrew": 37.5021,
   "all19": 66328,
-  "receipts": 30233
+  "receipts": 30233,
+  "hairGrew": 17.9467
  },
  {
   "name": "Hawaii",
@@ -160,12 +171,13 @@
   "nails": 1244,
   "barbers": 369,
   "pop": 1446146,
-  "per": 26.6,
-  "grew": 7.1,
-  "nailsGrew": 7.1,
-  "barbersGrew": 46.4,
+  "per": 26.6363,
+  "grew": 7.0595,
+  "nailsGrew": 7.149,
+  "barbersGrew": 46.4286,
   "all19": 3598,
-  "receipts": 43065
+  "receipts": 43065,
+  "hairGrew": 2.4714
  },
  {
   "name": "Idaho",
@@ -174,12 +186,13 @@
   "nails": 1272,
   "barbers": 546,
   "pop": 2001619,
-  "per": 34.3,
-  "grew": 21,
-  "nailsGrew": 34.7,
-  "barbersGrew": 66,
+  "per": 34.3022,
+  "grew": 21.0081,
+  "nailsGrew": 34.7458,
+  "barbersGrew": 65.9574,
   "all19": 5674,
-  "receipts": 33516
+  "receipts": 33516,
+  "hairGrew": 14.7012
  },
  {
   "name": "Illinois",
@@ -188,12 +201,13 @@
   "nails": 12993,
   "barbers": 6641,
   "pop": 12710158,
-  "per": 43.9,
-  "grew": 14.7,
-  "nailsGrew": 25.4,
-  "barbersGrew": 25.3,
+  "per": 43.8539,
+  "grew": 14.7153,
+  "nailsGrew": 25.4151,
+  "barbersGrew": 25.3255,
   "all19": 48589,
-  "receipts": 30395
+  "receipts": 30395,
+  "hairGrew": 9.6417
  },
  {
   "name": "Indiana",
@@ -202,12 +216,13 @@
   "nails": 5725,
   "barbers": 2580,
   "pop": 6924275,
-  "per": 37.7,
-  "grew": 18.9,
-  "nailsGrew": 35,
-  "barbersGrew": 29.3,
+  "per": 37.7007,
+  "grew": 18.924,
+  "nailsGrew": 34.9917,
+  "barbersGrew": 29.3233,
   "all19": 21951,
-  "receipts": 32400
+  "receipts": 32400,
+  "hairGrew": 13.2676
  },
  {
   "name": "Iowa",
@@ -216,12 +231,13 @@
   "nails": 2094,
   "barbers": 621,
   "pop": 3241488,
-  "per": 28.7,
-  "grew": 6.3,
-  "nailsGrew": 18.1,
-  "barbersGrew": 4.5,
+  "per": 28.709,
+  "grew": 6.2935,
+  "nailsGrew": 18.1049,
+  "barbersGrew": 4.5455,
   "all19": 8755,
-  "receipts": 34830
+  "receipts": 34830,
+  "hairGrew": 3.1778
  },
  {
   "name": "Kansas",
@@ -230,12 +246,13 @@
   "nails": 1291,
   "barbers": 829,
   "pop": 2970606,
-  "per": 27.8,
-  "grew": 5.8,
-  "nailsGrew": -6.1,
-  "barbersGrew": 28.9,
+  "per": 27.8024,
+  "grew": 5.8032,
+  "nailsGrew": -6.1091,
+  "barbersGrew": 28.9269,
   "all19": 7806,
-  "receipts": 33846
+  "receipts": 33846,
+  "hairGrew": 6.0643
  },
  {
   "name": "Kentucky",
@@ -244,12 +261,13 @@
   "nails": 3383,
   "barbers": 1614,
   "pop": 4588372,
-  "per": 33.3,
-  "grew": 14.6,
-  "nailsGrew": 26,
-  "barbersGrew": 15.5,
+  "per": 33.2972,
+  "grew": 14.5965,
+  "nailsGrew": 26.0432,
+  "barbersGrew": 15.4506,
   "all19": 13332,
-  "receipts": 35072
+  "receipts": 35072,
+  "hairGrew": 11.1459
  },
  {
   "name": "Louisiana",
@@ -258,12 +276,13 @@
   "nails": 5134,
   "barbers": 3670,
   "pop": 4597740,
-  "per": 63.5,
-  "grew": 11.8,
-  "nailsGrew": 16.7,
-  "barbersGrew": 19.5,
+  "per": 63.4877,
+  "grew": 11.8262,
+  "nailsGrew": 16.6818,
+  "barbersGrew": 19.544,
   "all19": 26103,
-  "receipts": 24657
+  "receipts": 24657,
+  "hairGrew": 9.408
  },
  {
   "name": "Maine",
@@ -272,12 +291,13 @@
   "nails": 528,
   "barbers": 331,
   "pop": 1405012,
-  "per": 26.6,
-  "grew": 7.7,
-  "nailsGrew": 0.4,
-  "barbersGrew": 21.7,
+  "per": 26.6119,
+  "grew": 7.7211,
+  "nailsGrew": 0.3802,
+  "barbersGrew": 21.6912,
   "all19": 3471,
-  "receipts": 37858
+  "receipts": 37858,
+  "hairGrew": 7.7441
  },
  {
   "name": "Maryland",
@@ -286,12 +306,13 @@
   "nails": 6199,
   "barbers": 2725,
   "pop": 6263220,
-  "per": 37.5,
-  "grew": 23.3,
-  "nailsGrew": 12.6,
-  "barbersGrew": 20.8,
+  "per": 37.4695,
+  "grew": 23.3146,
+  "nailsGrew": 12.5863,
+  "barbersGrew": 20.789,
   "all19": 19031,
-  "receipts": 33938
+  "receipts": 33938,
+  "hairGrew": 29.062
  },
  {
   "name": "Massachusetts",
@@ -300,12 +321,13 @@
   "nails": 3703,
   "barbers": 2938,
   "pop": 7136171,
-  "per": 25.1,
-  "grew": 12.3,
-  "nailsGrew": -8.4,
-  "barbersGrew": 19.1,
+  "per": 25.0905,
+  "grew": 12.3063,
+  "nailsGrew": -8.4096,
+  "barbersGrew": 19.092,
   "all19": 15943,
-  "receipts": 39448
+  "receipts": 39448,
+  "hairGrew": 19.4106
  },
  {
   "name": "Michigan",
@@ -314,12 +336,13 @@
   "nails": 9868,
   "barbers": 4997,
   "pop": 10140459,
-  "per": 50.1,
-  "grew": 14.3,
-  "nailsGrew": 24.3,
-  "barbersGrew": 14.3,
+  "per": 50.1161,
+  "grew": 14.2613,
+  "nailsGrew": 24.2508,
+  "barbersGrew": 14.3217,
   "all19": 44477,
-  "receipts": 28155
+  "receipts": 28155,
+  "hairGrew": 11.7865
  },
  {
   "name": "Minnesota",
@@ -328,12 +351,13 @@
   "nails": 919,
   "barbers": 1144,
   "pop": 5793151,
-  "per": 20.7,
-  "grew": 14.2,
-  "nailsGrew": 4.9,
-  "barbersGrew": 18.7,
+  "per": 20.7072,
+  "grew": 14.2367,
+  "nailsGrew": 4.9087,
+  "barbersGrew": 18.6722,
   "all19": 10501,
-  "receipts": 40139
+  "receipts": 40139,
+  "hairGrew": 14.6865
  },
  {
   "name": "Mississippi",
@@ -342,12 +366,13 @@
   "nails": 3336,
   "barbers": 2329,
   "pop": 2943045,
-  "per": 66.5,
-  "grew": 21,
-  "nailsGrew": 46.5,
-  "barbersGrew": 29.4,
+  "per": 66.5297,
+  "grew": 20.9613,
+  "nailsGrew": 46.5086,
+  "barbersGrew": 29.3889,
   "all19": 16187,
-  "receipts": 24348
+  "receipts": 24348,
+  "hairGrew": 14.905
  },
  {
   "name": "Missouri",
@@ -356,12 +381,13 @@
   "nails": 5520,
   "barbers": 2006,
   "pop": 6245466,
-  "per": 36.8,
-  "grew": 11.5,
-  "nailsGrew": 23.1,
-  "barbersGrew": 12.4,
+  "per": 36.8059,
+  "grew": 11.5224,
+  "nailsGrew": 23.0769,
+  "barbersGrew": 12.4439,
   "all19": 20612,
-  "receipts": 33799
+  "receipts": 33799,
+  "hairGrew": 7.7947
  },
  {
   "name": "Montana",
@@ -370,12 +396,13 @@
   "nails": 546,
   "barbers": 202,
   "pop": 1137233,
-  "per": 31.6,
-  "grew": 12.3,
-  "nailsGrew": 13,
-  "barbersGrew": 30.3,
+  "per": 31.6206,
+  "grew": 12.3048,
+  "nailsGrew": 13.0435,
+  "barbersGrew": 30.3226,
   "all19": 3202,
-  "receipts": 37326
+  "receipts": 37326,
+  "hairGrew": 11.0764
  },
  {
   "name": "Nebraska",
@@ -384,12 +411,13 @@
   "nails": 2264,
   "barbers": 437,
   "pop": 2005466,
-  "per": 34.9,
-  "grew": 17.6,
-  "nailsGrew": 26.1,
-  "barbersGrew": 28.9,
+  "per": 34.9495,
+  "grew": 17.5809,
+  "nailsGrew": 26.1281,
+  "barbersGrew": 28.9086,
   "all19": 5961,
-  "receipts": 40646
+  "receipts": 40646,
+  "hairGrew": 12.5686
  },
  {
   "name": "Nevada",
@@ -398,12 +426,13 @@
   "nails": 4883,
   "barbers": 1768,
   "pop": 3267467,
-  "per": 51.9,
-  "grew": 21,
-  "nailsGrew": 24.9,
-  "barbersGrew": 48.3,
+  "per": 51.8781,
+  "grew": 20.9835,
+  "nailsGrew": 24.9169,
+  "barbersGrew": 48.3221,
   "all19": 14011,
-  "receipts": 35339
+  "receipts": 35339,
+  "hairGrew": 15.6004
  },
  {
   "name": "New Hampshire",
@@ -412,12 +441,13 @@
   "nails": 276,
   "barbers": 486,
   "pop": 1409032,
-  "per": 25.7,
-  "grew": 15.7,
-  "nailsGrew": -1.4,
-  "barbersGrew": 31.7,
+  "per": 25.6559,
+  "grew": 15.68,
+  "nailsGrew": -1.4286,
+  "barbersGrew": 31.7073,
   "all19": 3125,
-  "receipts": 47447
+  "receipts": 47447,
+  "hairGrew": 15.2262
  },
  {
   "name": "New Jersey",
@@ -426,12 +456,13 @@
   "nails": 2851,
   "barbers": 3574,
   "pop": 9500851,
-  "per": 21.4,
-  "grew": 41.4,
-  "nailsGrew": 58,
-  "barbersGrew": 43.5,
+  "per": 21.3897,
+  "grew": 41.3508,
+  "nailsGrew": 57.9501,
+  "barbersGrew": 43.4765,
   "all19": 14377,
-  "receipts": 31053
+  "receipts": 31053,
+  "hairGrew": 37.8534
  },
  {
   "name": "New Mexico",
@@ -440,12 +471,13 @@
   "nails": 1388,
   "barbers": 786,
   "pop": 2130256,
-  "per": 25,
-  "grew": 7.8,
-  "nailsGrew": 4.8,
-  "barbersGrew": 19.3,
+  "per": 24.9782,
+  "grew": 7.8217,
+  "nailsGrew": 4.8338,
+  "barbersGrew": 19.2716,
   "all19": 4935,
-  "receipts": 33969
+  "receipts": 33969,
+  "hairGrew": 6.6057
  },
  {
   "name": "New York",
@@ -454,12 +486,13 @@
   "nails": 7954,
   "barbers": 10143,
   "pop": 19867248,
-  "per": 30.3,
-  "grew": 20.2,
-  "nailsGrew": 47.8,
-  "barbersGrew": 24.4,
+  "per": 30.3494,
+  "grew": 20.2145,
+  "nailsGrew": 47.8439,
+  "barbersGrew": 24.3929,
   "all19": 50157,
-  "receipts": 28680
+  "receipts": 28680,
+  "hairGrew": 15.2254
  },
  {
   "name": "North Carolina",
@@ -468,12 +501,13 @@
   "nails": 13468,
   "barbers": 4569,
   "pop": 11046024,
-  "per": 45.4,
-  "grew": 16,
-  "nailsGrew": 26,
-  "barbersGrew": 20,
+  "per": 45.439,
+  "grew": 16.0294,
+  "nailsGrew": 25.9869,
+  "barbersGrew": 20.0473,
   "all19": 43258,
-  "receipts": 35791
+  "receipts": 35791,
+  "hairGrew": 11.7968
  },
  {
   "name": "North Dakota",
@@ -482,12 +516,13 @@
   "nails": 247,
   "barbers": 136,
   "pop": 796568,
-  "per": 22.3,
-  "grew": 7,
-  "nailsGrew": 6,
-  "barbersGrew": 7.9,
+  "per": 22.3459,
+  "grew": 6.9712,
+  "nailsGrew": 6.0086,
+  "barbersGrew": 7.9365,
   "all19": 1664,
-  "receipts": 45134
+  "receipts": 45134,
+  "hairGrew": 7.0498
  },
  {
   "name": "Ohio",
@@ -496,12 +531,13 @@
   "nails": 7749,
   "barbers": 4580,
   "pop": 11883304,
-  "per": 34.9,
-  "grew": 20.7,
-  "nailsGrew": 33.7,
-  "barbersGrew": 12.3,
+  "per": 34.8943,
+  "grew": 20.6529,
+  "nailsGrew": 33.7187,
+  "barbersGrew": 12.2549,
   "all19": 34368,
-  "receipts": 30215
+  "receipts": 30215,
+  "hairGrew": 18.9605
  },
  {
   "name": "Oklahoma",
@@ -510,12 +546,13 @@
   "nails": 4357,
   "barbers": 1296,
   "pop": 4095393,
-  "per": 39.5,
-  "grew": 14.8,
-  "nailsGrew": 18.8,
-  "barbersGrew": 30.8,
+  "per": 39.5493,
+  "grew": 14.7503,
+  "nailsGrew": 18.8489,
+  "barbersGrew": 30.777,
   "all19": 14115,
-  "receipts": 32807
+  "receipts": 32807,
+  "hairGrew": 11.4823
  },
  {
   "name": "Oregon",
@@ -524,12 +561,13 @@
   "nails": 1539,
   "barbers": 1002,
   "pop": 4272371,
-  "per": 25.9,
-  "grew": 6.4,
-  "nailsGrew": 14.2,
-  "barbersGrew": 36,
+  "per": 25.8826,
+  "grew": 6.4395,
+  "nailsGrew": 14.1691,
+  "barbersGrew": 35.9566,
   "all19": 10389,
-  "receipts": 39872
+  "receipts": 39872,
+  "hairGrew": 2.565
  },
  {
   "name": "Pennsylvania",
@@ -538,12 +576,13 @@
   "nails": 3806,
   "barbers": 4570,
   "pop": 13078751,
-  "per": 20.5,
-  "grew": 23.9,
-  "nailsGrew": 16.3,
-  "barbersGrew": 30.5,
+  "per": 20.5241,
+  "grew": 23.9003,
+  "nailsGrew": 16.2848,
+  "barbersGrew": 30.4596,
   "all19": 21665,
-  "receipts": 28600
+  "receipts": 28600,
+  "hairGrew": 24.0312
  },
  {
   "name": "Rhode Island",
@@ -552,12 +591,13 @@
   "nails": 705,
   "barbers": 547,
   "pop": 1112308,
-  "per": 34,
-  "grew": 10.9,
-  "nailsGrew": 10.2,
-  "barbersGrew": 20.2,
+  "per": 34.0373,
+  "grew": 10.8963,
+  "nailsGrew": 10.1563,
+  "barbersGrew": 20.2198,
   "all19": 3414,
-  "receipts": 37789
+  "receipts": 37789,
+  "hairGrew": 9.2712
  },
  {
   "name": "South Carolina",
@@ -566,12 +606,13 @@
   "nails": 6364,
   "barbers": 2666,
   "pop": 5478831,
-  "per": 50.1,
-  "grew": 27.2,
-  "nailsGrew": 49.3,
-  "barbersGrew": 32,
+  "per": 50.1384,
+  "grew": 27.2113,
+  "nailsGrew": 49.2845,
+  "barbersGrew": 32.0456,
   "all19": 21594,
-  "receipts": 34309
+  "receipts": 34309,
+  "hairGrew": 20.4284
  },
  {
   "name": "South Dakota",
@@ -580,12 +621,13 @@
   "nails": 278,
   "barbers": 137,
   "pop": 924669,
-  "per": 24.8,
-  "grew": 14,
-  "nailsGrew": 14.4,
-  "barbersGrew": 39.8,
+  "per": 24.7872,
+  "grew": 13.9731,
+  "nailsGrew": 14.4033,
+  "barbersGrew": 39.7959,
   "all19": 2011,
-  "receipts": 42375
+  "receipts": 42375,
+  "hairGrew": 12.3952
  },
  {
   "name": "Tennessee",
@@ -594,12 +636,13 @@
   "nails": 8969,
   "barbers": 3990,
   "pop": 7227750,
-  "per": 53.2,
-  "grew": 26.5,
-  "nailsGrew": 48.9,
-  "barbersGrew": 41.4,
+  "per": 53.1645,
+  "grew": 26.4887,
+  "nailsGrew": 48.8878,
+  "barbersGrew": 41.3891,
   "all19": 30379,
-  "receipts": 32870
+  "receipts": 32870,
+  "hairGrew": 18.2696
  },
  {
   "name": "Texas",
@@ -608,12 +651,13 @@
   "nails": 55628,
   "barbers": 18016,
   "pop": 31290831,
-  "per": 51.8,
-  "grew": 27.7,
-  "nailsGrew": 24.9,
-  "barbersGrew": 70.3,
+  "per": 51.843,
+  "grew": 27.6929,
+  "nailsGrew": 24.8889,
+  "barbersGrew": 70.3319,
   "all19": 127040,
-  "receipts": 34589
+  "receipts": 34589,
+  "hairGrew": 23.1587
  },
  {
   "name": "Utah",
@@ -622,12 +666,13 @@
   "nails": 3073,
   "barbers": 1124,
   "pop": 3503613,
-  "per": 37.9,
-  "grew": 31.7,
-  "nailsGrew": 46.8,
-  "barbersGrew": 85.8,
+  "per": 37.9009,
+  "grew": 31.71,
+  "nailsGrew": 46.8227,
+  "barbersGrew": 85.7851,
   "all19": 10082,
-  "receipts": 32096
+  "receipts": 32096,
+  "hairGrew": 22.9957
  },
  {
   "name": "Vermont",
@@ -636,12 +681,13 @@
   "nails": 93,
   "barbers": 93,
   "pop": 648493,
-  "per": 20.4,
-  "grew": 7.8,
-  "nailsGrew": 8.1,
-  "barbersGrew": 8.1,
+  "per": 20.4011,
+  "grew": 7.824,
+  "nailsGrew": 8.1395,
+  "barbersGrew": 8.1395,
   "all19": 1227,
-  "receipts": 41509
+  "receipts": 41509,
+  "hairGrew": 7.7725
  },
  {
   "name": "Virginia",
@@ -650,12 +696,13 @@
   "nails": 8473,
   "barbers": 3319,
   "pop": 8811195,
-  "per": 33.4,
-  "grew": 13.9,
-  "nailsGrew": 8.5,
-  "barbersGrew": 19.3,
+  "per": 33.3644,
+  "grew": 13.8575,
+  "nailsGrew": 8.5308,
+  "barbersGrew": 19.3456,
   "all19": 25820,
-  "receipts": 33760
+  "receipts": 33760,
+  "hairGrew": 15.5856
  },
  {
   "name": "Washington",
@@ -664,12 +711,13 @@
   "nails": 1463,
   "barbers": 1906,
   "pop": 7958180,
-  "per": 20.3,
-  "grew": 10.4,
-  "nailsGrew": 25,
-  "barbersGrew": 35.2,
+  "per": 20.3313,
+  "grew": 10.4437,
+  "nailsGrew": 25.0427,
+  "barbersGrew": 35.1773,
   "all19": 14650,
-  "receipts": 43306
+  "receipts": 43306,
+  "hairGrew": 6.1392
  },
  {
   "name": "West Virginia",
@@ -678,12 +726,13 @@
   "nails": 900,
   "barbers": 436,
   "pop": 1769979,
-  "per": 26,
-  "grew": 14.9,
-  "nailsGrew": 33.3,
-  "barbersGrew": -1.1,
+  "per": 26.0286,
+  "grew": 14.9451,
+  "nailsGrew": 33.3333,
+  "barbersGrew": -1.1338,
   "all19": 4008,
-  "receipts": 34794
+  "receipts": 34794,
+  "hairGrew": 13.1051
  },
  {
   "name": "Wisconsin",
@@ -692,12 +741,13 @@
   "nails": 1960,
   "barbers": 1402,
   "pop": 5960975,
-  "per": 26.3,
-  "grew": 14.9,
-  "nailsGrew": 13.6,
-  "barbersGrew": 18.3,
+  "per": 26.3229,
+  "grew": 14.8935,
+  "nailsGrew": 13.6232,
+  "barbersGrew": 18.3122,
   "all19": 13657,
-  "receipts": 33949
+  "receipts": 33949,
+  "hairGrew": 14.7204
  },
  {
   "name": "Wyoming",
@@ -706,11 +756,12 @@
   "nails": 262,
   "barbers": 120,
   "pop": 587618,
-  "per": 30.3,
-  "grew": 15,
-  "nailsGrew": 5.2,
-  "barbersGrew": 42.9,
+  "per": 30.3258,
+  "grew": 14.9677,
+  "nailsGrew": 5.2209,
+  "barbersGrew": 42.8571,
   "all19": 1550,
-  "receipts": 36670
+  "receipts": 36670,
+  "hairGrew": 15.037
  }
 ]
