@@ -78,9 +78,12 @@ We don't name the studios. Their rules are public, but this isn't about any one 
 
 ## Use these numbers
 
-You're welcome to quote this page in an article, a class or a presentation. Please link to it as the source.
+You're welcome to quote this page or use the chart in an article, a class or a presentation. Please link to it as the source.
 
 - [Download the numbers as a spreadsheet file](/downloads/salon-cancellation-fees-2027.csv)
-- Writing a story, or want a number that isn't here? Email hello@bkrdy.com.
+- [Download the fees as a chart](/images/reports/no-show-fees-2027.png)
+- Writing a story, or want a number that isn't here? See the [press page](/press/) or email hello@bkrdy.com.
+
+What the visits themselves cost is in the [Beauty Price Report](/guides/beauty-price-report/). How many hair, nail and barber businesses each state has is in [how many salons are in the US](/guides/salon-industry-statistics/).
 
 BKRDY makes booking sites for beauty pros. We plan to read the rules again in December 2027 and update this page, so the link will stay the same.

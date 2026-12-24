@@ -76,13 +76,14 @@ You're welcome to quote this page or use the map in an article, a class or a pre
 
 - [Download every state as a spreadsheet file](/downloads/solo-beauty-businesses-2024.csv)
 - [Download the map as a picture](/images/reports/solo-beauty-map-2024-v2.png)
-- Need your state's numbers in another shape? Email hello@bkrdy.com.
+- Writing a story? The [press page](/press/) gives you your state's numbers in one sentence.
+- Need them in another shape? Email hello@bkrdy.com.
 
 :::copy Put the map on your page
-<a href="https://bkrdy.com/guides/salon-industry-statistics/"><img src="https://bkrdy.com/images/reports/solo-beauty-map-2024-v2.png" alt="Solo hair, nail and barber businesses for every 10,000 people, by state, 2024" width="1200"></a>
+<img src="https://bkrdy.com/images/reports/solo-beauty-map-2024-v2.png" alt="Map: solo hair, nail and barber businesses for every 10,000 people, by state, 2024" width="1200">
 <p>Source: <a href="https://bkrdy.com/guides/salon-industry-statistics/">BKRDY</a>, from US Census Bureau data</p>
 :::
 
-What those businesses charge is in the [Beauty Price Report](/guides/beauty-price-report/). What they ask for when a client doesn't show is in [what studios charge for late cancellations](/guides/salon-cancellation-fees/).
+What nails, lashes and waxing cost is in the [Beauty Price Report](/guides/beauty-price-report/). What studios ask for when a client doesn't show is in [salon cancellation fees](/guides/salon-cancellation-fees/).
 
 BKRDY makes booking sites for beauty pros. We'll update this page when the 2025 numbers come out, and the link will stay the same.

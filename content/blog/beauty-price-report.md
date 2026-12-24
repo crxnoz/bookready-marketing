@@ -7,6 +7,9 @@ metaTitle: "Beauty Price Report 2027: Nails, Lashes, Waxing | BKRDY"
 description: What nails, lashes and waxing cost across 110 published US menus in 40 states, how the prices compare, and a file of the numbers to use.
 date: 2026-12-22
 pillar: money
+dataset: Prices for 29 nail, lash and waxing services on 110 published US menus, 2026
+datasetFile: /downloads/beauty-price-report-2027.csv
+datasetCovers: 2026-12
 keywords: beauty price report, average price of nail services, average cost of lash extensions, salon price statistics, beauty industry statistics
 photo: beauty-price-report
 photoAlt: A client smiles across the table while a nail tech works on their hand in a salon.
@@ -92,6 +95,9 @@ We don't name the studios. Their prices are public, but this isn't about any one
 You're welcome to quote this report or use the charts in an article, a class or a presentation. Please link to this page as the source.
 
 - [Download the numbers as a spreadsheet file](/downloads/beauty-price-report-2027.csv)
-- Writing a story, or need a price that isn't here? Email hello@bkrdy.com.
+- [Download nine of the prices as a chart](/images/reports/beauty-prices-2027.png)
+- Writing a story, or need a price that isn't here? See the [press page](/press/) or email hello@bkrdy.com.
+
+What a client pays for cancelling late is in [what studios charge for cancellations](/guides/salon-cancellation-fees/). How many hair, nail and barber businesses each state has is in [how many salons are in the US](/guides/salon-industry-statistics/).
 
 BKRDY makes booking sites for beauty pros. We plan to read the menus again in December 2027 and update this page, so the link will stay the same.

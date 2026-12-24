@@ -12,3 +12,4 @@ Six new template pages, 21 templates, Sunday Best and After Dark | 404.html abou
 Footer: How it works, Newsletter and Community | 
 Footer: How it works, Newsletter and Community on the two newest pages | 
 Partners page: invite only, with a small link in the footer | partners/index.html
+Press page: numbers by state, charts, logos and a contact | press/index.html contact/index.html guides/salon-industry-statistics/index.html
