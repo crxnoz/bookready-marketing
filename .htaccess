@@ -133,7 +133,7 @@ RewriteRule ^(.*)$ /$1/ [R=301,L]
     Header set Cache-Control "no-cache, must-revalidate"
     # Tells AI agents where the overview of the whole site is, and any cache that
     # the same address can answer in Markdown (see "Markdown for AI agents").
-    Header set Link "<https://bkrdy.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header set Link "<https://bkrdy.com/llms.txt>; rel=describedby"
     Header append Vary Accept
   </FilesMatch>
 </IfModule>
