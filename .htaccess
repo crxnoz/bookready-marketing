@@ -92,6 +92,12 @@ RewriteRule ^(.*)$ /$1/ [R=301,L]
     application/xml application/rss+xml
 </IfModule>
 
+# The host sends .ics as text/plain, so a phone shows the code instead of
+# opening the calendar. The scholarships page links to one.
+<IfModule mod_mime.c>
+  AddType text/calendar .ics
+</IfModule>
+
 # ─── Cache static assets ───
 # Images and fonts are unique by name and safe to cache for a year.
 # CSS/JS are NOT cache-busted (git auto-pull deploy), so keep them short so
