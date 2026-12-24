@@ -470,5 +470,29 @@
   "photographerUrl": "https://www.pexels.com/@rdne",
   "url": "https://www.pexels.com/photo/woman-having-a-manicure-in-a-nail-salon-7755296/",
   "added": "2026-12-23"
+ },
+ "salon-industry-statistics": {
+  "source": "pexels",
+  "id": "8834018",
+  "photographer": "Kampus Production",
+  "photographerUrl": "https://www.pexels.com/@kampus",
+  "url": "https://www.pexels.com/photo/woman-in-black-outfit-standing-near-round-mirrors-why-smiling-at-the-camera-8834018/",
+  "added": "2026-12-24"
+ },
+ "salon-cancellation-fees": {
+  "source": "pexels",
+  "id": "7195798",
+  "photographer": "Max Vakhtbovych",
+  "photographerUrl": "https://www.pexels.com/@artbovich",
+  "url": "https://www.pexels.com/photo/pedicure-chair-in-beauty-salon-7195798/",
+  "added": "2026-12-24"
+ },
+ "beauty-grants-scholarships": {
+  "source": "pexels",
+  "id": "3356170",
+  "photographer": "Engin Akyurt",
+  "photographerUrl": "https://www.pexels.com/@enginakyurt",
+  "url": "https://www.pexels.com/photo/person-cutting-hair-3356170/",
+  "added": "2026-12-24"
  }
 }

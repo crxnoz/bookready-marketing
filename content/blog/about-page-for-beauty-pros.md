@@ -13,7 +13,7 @@ photo: about-page-for-beauty-pros
 photoAlt: A hair stylist with pink hair brushes color onto a client's curly hair.
 photoCredit: John Diez
 photoCreditUrl: https://www.pexels.com/photo/concentrated-hairdresser-dying-hair-of-black-male-client-7388933/
-status: draft
+status: published
 ---
 
 Nobody reads an about section for your life story. A new client opens it with three questions, usually without putting them into words: who is actually going to do my hair, are they good at the thing I want, and will I feel comfortable sitting in that chair for two hours.

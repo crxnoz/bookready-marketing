@@ -11,6 +11,10 @@ dataset: Solo hair, nail and barber businesses in the United States by state, 20
 datasetFile: /downloads/solo-beauty-businesses-2024.csv
 datasetCovers: 2019/2024
 keywords: how many salons in the us, how many nail salons in the us, how many hair salons in the us, salon industry statistics, beauty industry statistics
+photo: salon-industry-statistics
+photoAlt: A hair stylist with short blond hair sets out her tools beside a mirror in her salon.
+photoCredit: Kampus Production
+photoCreditUrl: https://www.pexels.com/photo/woman-in-black-outfit-standing-near-round-mirrors-why-smiling-at-the-camera-8834018/
 status: published
 ---
 

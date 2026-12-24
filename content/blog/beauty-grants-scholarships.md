@@ -11,6 +11,10 @@ dataset: Scholarships and grants for US beauty students and working beauty pros,
 datasetFile: /downloads/beauty-scholarships-grants.csv
 datasetCovers: 2026-12/2027-08
 keywords: cosmetology scholarships, beauty school scholarships, cosmetology grants, barber scholarships, esthetician scholarships, grants for salon owners
+photo: beauty-grants-scholarships
+photoAlt: Close-up of a stylist's hands cutting a section of long dark hair with scissors and a comb.
+photoCredit: Engin Akyurt
+photoCreditUrl: https://www.pexels.com/photo/person-cutting-hair-3356170/
 status: published
 ---
 

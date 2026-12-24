@@ -11,6 +11,10 @@ dataset: Cancellation, no-show and late arrival rules printed by 105 US nail, la
 datasetFile: /downloads/salon-cancellation-fees-2027.csv
 datasetCovers: 2026-12
 keywords: salon cancellation fee, salon no show fee, salon cancellation policy, nail salon cancellation policy, how much to charge for no show
+photo: salon-cancellation-fees
+photoAlt: An empty black pedicure chair beside a brick wall and a row of windows in a salon.
+photoCredit: Max Vakhtbovych
+photoCreditUrl: https://www.pexels.com/photo/pedicure-chair-in-beauty-salon-7195798/
 status: published
 ---
 
