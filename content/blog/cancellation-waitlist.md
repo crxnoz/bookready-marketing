@@ -13,7 +13,7 @@ photo: cancellation-waitlist
 photoAlt: A client and a nail tech choose a color from a fan of polish samples.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/a-client-choosing-on-a-nail-color-palette-7755653/
-status: draft
+status: published
 ---
 
 Most cancellation waitlists are a list of names nobody uses. Someone cancels at nine in the morning, you scroll a note of twenty people, cannot remember who wanted what, message two of them, and by the time anyone replies the slot is gone.
