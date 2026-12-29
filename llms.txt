@@ -96,6 +96,7 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [What to write in client notes after every appointment](https://bkrdy.com/blog/client-notes-after-appointment/): Client notes that let the next visit start where this one ended: the formula, the mapping, what they said, what to suggest, and the rebooking gap.
 - [How to run a cancellation waitlist that fills slots](https://bkrdy.com/blog/cancellation-waitlist/): Who goes on a cancellation waitlist, what they tell you, how fast to offer, first come or first fit, how long an offer stays open, and a long list.
 - [About me for a hairstylist: the five sentences to write](https://bkrdy.com/blog/about-page-for-beauty-pros/): What a new client checks on your about section, the five sentences that answer it, and what to cut. A fill-in template for stylists and lash artists.
 - [Beauty school scholarships and salon grants](https://bkrdy.com/guides/beauty-grants-scholarships/): Cosmetology, barber, nail, esthetics and lash scholarships, plus grants for salon owners and solo pros. Every deadline read on the official page.
@@ -135,5 +136,4 @@ What BKRDY does not have today:
 - [How to start a nail business at home](https://bkrdy.com/blog/start-a-nail-business-at-home/): What to sort before your first client at home: licensing and lease checks, ventilation, a room that works, pricing, and a deposit from day one.
 - [How many clients a day is too many?](https://bkrdy.com/blog/how-many-clients-per-day/): Your real ceiling is not the number of slots that fit in your opening hours. How to find your own number, and why the last slot of a full day rarely pays.
 - [Keeping a card on file, without the awkward part](https://bkrdy.com/blog/card-on-file-for-appointments/): What a card on file actually means, how it differs from a deposit, the four lines to put on your booking page, and when to waive the fee anyway.
-- [Free salon booking software, and what free costs](https://bkrdy.com/blog/free-salon-booking-software/): Free salon booking software comes in four shapes, and each one charges you somewhere else. How to read the word free before you move your client list.
 <!-- blog:end -->

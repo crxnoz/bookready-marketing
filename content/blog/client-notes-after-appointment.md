@@ -13,7 +13,7 @@ photo: client-notes-after-appointment
 photoAlt: A hair colorist brushes color onto a foil over a client's dark hair.
 photoCredit: Ionela Mat
 photoCreditUrl: https://www.pexels.com/photo/beauty-salon-wallpaper-20224385/
-status: draft
+status: published
 ---
 
 A good client note is written for one reader: you, in six weeks, with the client already in the chair and two minutes before you start. Everything in it should help that person. Anything that does not is clutter that makes the useful line harder to find.
