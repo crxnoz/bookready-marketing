@@ -366,6 +366,73 @@
   }, true);
 })();
 
+/* Which of our ads brought them (docs/ad-tracking.md in the app repo).
+   Our ad links carry utm_ words. They are kept here for 30 days and put on
+   every link to sign-up, because bkrdy.com and app.bkrdy.me can't share a
+   cookie. fbclid goes along only when it is on the page they landed on, so
+   Meta's tag on sign-up can match the click; it is never kept.
+   Meta's own tag loads here only once PIXEL has a number, never on a local
+   preview, and never for a browser that asks not to be tracked. */
+(function () {
+  var KEY = 'bkrdy_came_from';
+  var KEEP_MS = 30 * 24 * 60 * 60 * 1000;
+  var WORDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  var PIXEL = '';
+
+  var here;
+  try { here = new URLSearchParams(location.search); } catch (e) { return; }
+
+  function kept() {
+    try {
+      var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!v || !v.utm_source || !v.at || Date.now() - v.at > KEEP_MS) return null;
+      return v;
+    } catch (e) { return null; }
+  }
+
+  var now = null;
+  if (here.get('utm_source')) {
+    now = { at: Date.now() };
+    WORDS.forEach(function (w) { var x = (here.get(w) || '').trim().slice(0, 100); if (x) now[w] = x; });
+    try { localStorage.setItem(KEY, JSON.stringify(now)); } catch (e) { /* private window: this page still has it */ }
+  }
+  var from = now || kept();
+  var click = here.get('fbclid');
+
+  function carry(a) {
+    if (!from && !click) return;
+    try {
+      var u = new URL(a.href, location.href);
+      if (u.hostname !== 'app.bkrdy.me' || !/^\/(register|signup)/.test(u.pathname)) return;
+      if (from) WORDS.forEach(function (w) { if (from[w] && !u.searchParams.get(w)) u.searchParams.set(w, from[w]); });
+      if (click && !u.searchParams.get('fbclid')) u.searchParams.set('fbclid', click);
+      if (a.href !== u.toString()) a.href = u.toString();
+    } catch (e) { /* leave the link alone */ }
+  }
+  function carryAll() {
+    var links = document.querySelectorAll('a[href*="app.bkrdy.me"]');
+    for (var i = 0; i < links.length; i++) carry(links[i]);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', carryAll); else carryAll();
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a) carry(a);
+  }, true);
+
+  if (!/^\d{8,20}$/.test(PIXEL) || navigator.globalPrivacyControl || window.fbq) return;
+  if (location.hostname !== 'bkrdy.com' && !/\.bkrdy\.com$/.test(location.hostname)) return;
+  var q = window.fbq = function () { q.callMethod ? q.callMethod.apply(q, arguments) : q.queue.push(arguments); };
+  if (!window._fbq) window._fbq = q;
+  q.push = q; q.loaded = true; q.version = '2.0'; q.queue = [];
+  q('set', 'autoConfig', false, PIXEL);
+  q('init', PIXEL);
+  q('track', 'PageView');
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+  document.head.appendChild(s);
+})();
+
 /* BKRDY Growth affiliate attribution (every page, rides nav.js like GA).
    bkrdy.com and app.bkrdy.me are different domains, so a cookie cannot
    cross; instead the ref code is stored here and carried into every
