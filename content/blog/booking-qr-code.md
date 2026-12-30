@@ -13,7 +13,7 @@ photo: booking-qr-code
 photoAlt: A smiling client holds a mirror in the barber chair while the barber stands behind him.
 photoCredit: RDNE Stock project
 photoCreditUrl: https://www.pexels.com/photo/man-in-orange-polo-shirt-wearing-white-hat-7697324/
-status: draft
+status: published
 ---
 
 The best moment to get a rebooking is while the client is still in the chair, looking at the result in the mirror. The second best is at the counter on the way out. A QR code for your booking page belongs in exactly those places, because that is where clients already stand with a phone in their hand.
