@@ -39,7 +39,7 @@ Clients and reminders:
 - Email confirmations and reminders on every plan, with the studio's own sender name and editable wording. Text reminders on every paid plan, unlimited.
 - Verified reviews from real clients, moderated by the owner; automatic review requests on paid plans.
 - Loyalty punch cards, gift cards and coupons (paid plans). A shop for products clients reserve and pick up.
-- Content studio (paid plans): ready-made social posts and stories made from the studio's services and openings, in three sizes.
+- Creative Suite (paid plans): posts and stories designed from the studio's own photos, prices, openings and reviews, with a caption. 8 posts a month on Solo, 15 on Studio, 25 on Studio+.
 
 The booking website:
 - 21 designed templates: Opaline, Bleeker, Velvet Theory, Pétale, Chroma, Bottega, Riso, Sunday Best, Arcanum, Clarity, After Dark, Inkhouse, Blackline, Blush Gallery, Savile Row, Mochi, Mochi Midnight, Shortcake, Crown, Crown Sunrise, Cherry Cola. The Free plan includes Opaline, Blackline, After Dark and Sunday Best; paid plans include all 21.
