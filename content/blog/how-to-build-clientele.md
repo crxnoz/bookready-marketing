@@ -13,7 +13,7 @@ photo: how-to-build-clientele
 photoAlt: A hair stylist trims an older client's short gray hair while the client smiles.
 photoCredit: Kampus Production
 photoCreditUrl: https://www.pexels.com/photo/elderly-woman-getting-a-haircut-8834079/
-status: draft
+status: published
 ---
 
 A clientele is not built by strangers finding you. It is built by a few people who already know you coming back, and each of them sending one more. The first fifty clients usually come from your phone, not from an ad.

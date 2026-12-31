@@ -96,6 +96,7 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [How to build a clientele as a new stylist](https://bkrdy.com/blog/how-to-build-clientele/): How to build a clientele as a new hairstylist or barber: start with people you know, rebook before they leave, ask for referrals, use one link.
 - [A booking QR code: where to put it and what it should open](https://bkrdy.com/blog/booking-qr-code/): Put a QR code for your booking page where clients already stand: the mirror, the counter, the card. What it should open, how to test it, and the catch.
 - [What to write in client notes after every appointment](https://bkrdy.com/blog/client-notes-after-appointment/): Client notes that let the next visit start where this one ended: the formula, the mapping, what they said, what to suggest, and the rebooking gap.
 - [How to run a cancellation waitlist that fills slots](https://bkrdy.com/blog/cancellation-waitlist/): Who goes on a cancellation waitlist, what they tell you, how fast to offer, first come or first fit, how long an offer stays open, and a long list.
@@ -135,5 +136,4 @@ What BKRDY does not have today:
 - [Should you take after-hours appointments?](https://bkrdy.com/blog/after-hours-appointments/): Almost everyone takes the odd evening appointment and almost nobody has decided how. Three honest ways to run after hours slots, or to stop.
 - [GlossGenius vs Booksy, and which one you need](https://bkrdy.com/blog/glossgenius-vs-booksy/): Booksy sells discovery, GlossGenius sells your own tidy setup. The test that tells you which one your business actually needs right now.
 - [How to start a nail business at home](https://bkrdy.com/blog/start-a-nail-business-at-home/): What to sort before your first client at home: licensing and lease checks, ventilation, a room that works, pricing, and a deposit from day one.
-- [How many clients a day is too many?](https://bkrdy.com/blog/how-many-clients-per-day/): Your real ceiling is not the number of slots that fit in your opening hours. How to find your own number, and why the last slot of a full day rarely pays.
 <!-- blog:end -->
