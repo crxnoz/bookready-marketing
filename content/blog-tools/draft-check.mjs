@@ -54,7 +54,7 @@ const CLAIMS = [
   [/clients? (can |could |will )?(set up|book|choose|pick|schedule) (their own |a |an )?(recurring|repeat|standing|series|group)|(recurring|repeat|group) (bookings?|appointments?) .{0,30}(online|booking (site|page)|on (the|your) site)/i, 'clients book one visit at a time; the owner books repeats and groups from the calendar'],
   [/kito .{0,50}(repeat|recurring|series|group)/i, 'Kito cannot book repeats or groups yet'],
   [/two reminders|second reminder|reminder sequence|multi-?touch|confirm by (text|reply)|reply to confirm|two-way text|text(ing)? inbox|confirmation texts?|texts? .{0,20}confirmation/i, 'one reminder per appointment; clients get no confirmation text and replies are not read'],
-  [/reserve with google|zapier|mailchimp|quickbooks|tap to pay|card reader|\bPOS\b|commission tracking|payroll|per-artist payout|memberships?\b|prepaid|mobile app|app store|google play|in the app\b/, 'not a BKRDY feature'],
+  [/reserve with google|zapier|mailchimp|quickbooks|tap to pay|card reader|\bPOS\b|commission tracking|payroll|per-artist payout|memberships?\b|prepaid|mobile app|android app|google play|in the app\b/, 'not a BKRDY feature'],
   [/\b(cut|cuts|reduce|reduces|slash|slashes|lower|lowers)\b.{0,30}no-shows? by \d|\d+% (fewer|less|more)/i, 'no invented results'],
   [/\bStarter\b/, 'the $0 plan is called the Free plan'],
 ];

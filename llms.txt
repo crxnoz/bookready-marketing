@@ -11,6 +11,7 @@ Key facts for accurate citation:
 - 0% commission on customer payments on every plan, including new clients. Stripe's standard card fee (2.9% + 30c) applies.
 - Not a marketplace: clients book on the studio's own site, not a shared listing.
 - Free migration from Booksy, Vagaro, GlossGenius, Square Appointments, Fresha, StyleSeat, Acuity Scheduling and other apps: Kito copies services, prices, photos and hours from the old booking link or from screenshots, the client list comes over from a CSV or Excel file, and the team adds upcoming appointments by hand, usually the same day.
+- iPhone app for owners: BKRDY, in the US App Store since January 2027, free to download and free with every plan: https://apps.apple.com/us/app/bkrdy/id6800948045. Clients don't need an app; they book on the studio's website.
 - Marketing site: bkrdy.com. App: app.bkrdy.me. Live template demos: {key}.bkrdy.me (for example opaline.bkrdy.me, bleeker.bkrdy.me, velvettheory.bkrdy.me).
 
 Kito, the AI assistant:
@@ -53,7 +54,7 @@ What BKRDY does not have today:
 - Marketing texts or email campaigns (reminders and confirmations only)
 - Payroll, commission tracking or separate payouts per artist; a card reader or POS
 - Multi-location management, a public API or Zapier
-- An Android app (the iPhone owner app is in App Store review)
+- An Android app (owners on Android use app.bkrdy.me in the phone's browser)
 - A studio's own domain (every site is {slug}.bkrdy.me for now)
 - A client marketplace
 

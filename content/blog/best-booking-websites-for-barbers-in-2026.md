@@ -32,7 +32,7 @@ BKRDY gives you a designed booking website (templates are named, not generic, wi
 
 **What stood out.** Per-chair calendars work cleanly, each barber gets their own login and schedule on the Studio plan, and all payments land in the one shop Stripe account. Deposits at booking are Stripe-backed and the cancellation rules are enforced in the booking flow, not on a paper sign. After Dark template is genuinely well-designed (dark, neon, after-hours) and looks like a real shop. 0% platform markup means the only card cost is Stripe's own rate, roughly 2.9% plus 30 cents. Free migration from Booksy, Square, or Acuity. Usually same day. On Squire or anything else, ask first what can come over.
 
-**What is missing.** No native mobile app for owners (web-only, though mobile-optimized). No POS hardware or tap to pay (payment links, saved cards, or Mark paid for cash). No multi-location management.
+**What is missing.** No Android app yet (owners get an iPhone app, and everything works in the browser). No POS hardware or tap to pay (payment links, saved cards, or Mark paid for cash). No multi-location management.
 
 **Verdict.** Strongest pick for the majority of barbershops, especially shops that care about brand. Try the [After Dark template demo](https://thefaderoom.bkrdy.me/) for the cleanest sense of what a BKRDY barbershop site feels like. Or read the dedicated [For barbers](/for-barbers/) page.
 
