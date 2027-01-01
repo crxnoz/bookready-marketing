@@ -97,6 +97,7 @@ What BKRDY does not have today:
 ## Articles
 
 <!-- blog:start -->
+- [How to take pictures of nails that book clients](https://bkrdy.com/blog/how-to-take-pictures-of-nails/): How to take pictures of nails on your phone: window light, a plain background, three hand poses, the right settings, and a caption that books.
 - [How to build a clientele as a new stylist](https://bkrdy.com/blog/how-to-build-clientele/): How to build a clientele as a new hairstylist or barber: start with people you know, rebook before they leave, ask for referrals, use one link.
 - [A booking QR code: where to put it and what it should open](https://bkrdy.com/blog/booking-qr-code/): Put a QR code for your booking page where clients already stand: the mirror, the counter, the card. What it should open, how to test it, and the catch.
 - [What to write in client notes after every appointment](https://bkrdy.com/blog/client-notes-after-appointment/): Client notes that let the next visit start where this one ended: the formula, the mapping, what they said, what to suggest, and the rebooking gap.
@@ -136,5 +137,4 @@ What BKRDY does not have today:
 - [A Google Calendar link is not a booking page](https://bkrdy.com/blog/booking-link-vs-google-calendar/): A free calendar appointment link shows your free time. It cannot take a deposit, handle turnaround or send a reminder a client sees. Where that costs you.
 - [Should you take after-hours appointments?](https://bkrdy.com/blog/after-hours-appointments/): Almost everyone takes the odd evening appointment and almost nobody has decided how. Three honest ways to run after hours slots, or to stop.
 - [GlossGenius vs Booksy, and which one you need](https://bkrdy.com/blog/glossgenius-vs-booksy/): Booksy sells discovery, GlossGenius sells your own tidy setup. The test that tells you which one your business actually needs right now.
-- [How to start a nail business at home](https://bkrdy.com/blog/start-a-nail-business-at-home/): What to sort before your first client at home: licensing and lease checks, ventilation, a room that works, pricing, and a deposit from day one.
 <!-- blog:end -->
