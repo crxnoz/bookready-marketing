@@ -31,7 +31,7 @@
     <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <!-- ?v= because the host caches CSS for an hour. -->
-    <link rel="stylesheet" href="/day.css?v=20270101" />
+    <link rel="stylesheet" href="/day.css?v=20270101b" />
     <!-- Which phone, before paint: the line about the iPhone app is for computers only. -->
     <script>(function (u) { var c = document.documentElement.classList; if (/iPhone|iPod/.test(u)) c.add('v-iphone'); else if (/Android/.test(u)) c.add('v-android'); })(navigator.userAgent);</script>
 
@@ -258,8 +258,9 @@
           <p class="d-sub">A beautiful website your clients can book on, and one studio behind it for your calendar, clients and money.</p>
           <div class="d-ctas">
             <a class="d-btn d-btn--go" href="https://app.bkrdy.me/register?ref=home-hero">Start for free <i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
-            <a class="d-btn d-btn--white d-store" href="https://apps.apple.com/us/app/bkrdy/id6800948045" target="_blank" rel="noopener">Get the iPhone app</a>
             <a class="d-btn d-btn--white" href="#sites">See the websites</a>
+            <!-- Apple's own badge, unchanged. Their rules: one on a page, 40 px or taller, a quarter of its height left free around it. -->
+            <a class="d-store" href="https://apps.apple.com/us/app/bkrdy/id6800948045" target="_blank" rel="noopener"><img src="/images/app/app-store-badge.svg" alt="Download BKRDY on the App Store" width="168" height="56" /></a>
           </div>
           <p class="d-fine">Free plan forever. No card needed. 0% commission.</p>
           <!-- The sunset hangs on the video, so its hills always rise right behind the video's top edge. -->
