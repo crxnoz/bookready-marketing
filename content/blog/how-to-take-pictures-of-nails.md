@@ -13,7 +13,7 @@ photo: how-to-take-pictures-of-nails
 photoAlt: Two hands with neat nude almond nails rest on a red dress in daylight.
 photoCredit: Zulfugar Karimov
 photoCreditUrl: https://www.pexels.com/photo/close-up-of-hands-with-elegant-manicure-and-orange-bag-39365948/
-status: draft
+status: published
 ---
 
 A client choosing a nail tech scrolls photos before they read a word. The set you did is only as good as the picture of it, and most nail photos that disappoint have the same three problems: yellow light, a busy background, and a hand held at an awkward angle.
