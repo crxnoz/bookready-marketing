@@ -31,9 +31,23 @@
     <link rel="preload" href="/fonts/fraunces-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/plus-jakarta-sans-v1-latin.woff2" as="font" type="font/woff2" crossorigin />
     <!-- ?v= because the host caches CSS for an hour. -->
-    <link rel="stylesheet" href="/day.css?v=20261222" />
+    <link rel="stylesheet" href="/day.css?v=20270101" />
     <!-- Which phone, before paint: the line about the iPhone app is for computers only. -->
     <script>(function (u) { var c = document.documentElement.classList; if (/iPhone|iPod/.test(u)) c.add('v-iphone'); else if (/Android/.test(u)) c.add('v-android'); })(navigator.userAgent);</script>
+
+    <!-- Structured data: the film at the top -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "BKRDY in a minute and a half",
+        "description": "A walk through BKRDY for beauty businesses: the day, approving a booking, the website, how clients book, Kito, loyalty cards and reviews, and the money.",
+        "thumbnailUrl": "https://bkrdy.com/images/demo/v4/poster.jpg",
+        "uploadDate": "2027-01-01T12:00:00-05:00",
+        "duration": "PT1M31S",
+        "contentUrl": "https://bkrdy.com/images/demo/v4/film.mp4"
+      }
+    </script>
 
     <!-- Structured data: the product itself -->
     <script type="application/ld+json">
@@ -237,13 +251,14 @@
 
     <main id="main">
 
-      <!-- ─── Hero: a recording of the real dashboard with a made-up studio ─── -->
+      <!-- ─── Hero: the film. Real BKRDY screens, made-up studios. It plays without sound from the day on; the button starts it over with the voice. ─── -->
       <section class="d-hero">
         <div class="d-wrap">
           <h1 class="d-h1">Beauty is your side.<br />Business is ours<span class="d-dot">.</span></h1>
           <p class="d-sub">A beautiful website your clients can book on, and one studio behind it for your calendar, clients and money.</p>
           <div class="d-ctas">
             <a class="d-btn d-btn--go" href="https://app.bkrdy.me/register?ref=home-hero">Start for free <i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            <a class="d-btn d-btn--white d-store" href="https://apps.apple.com/us/app/bkrdy/id6800948045" target="_blank" rel="noopener">Get the iPhone app</a>
             <a class="d-btn d-btn--white" href="#sites">See the websites</a>
           </div>
           <p class="d-fine">Free plan forever. No card needed. 0% commission.</p>
@@ -251,25 +266,31 @@
           <div class="d-stage">
           <div class="d-hero__art" aria-hidden="true"></div>
           <div class="d-screen" data-demo>
-            <video muted loop playsinline preload="none" poster="/images/demo/v3/poster.webp" width="1600" height="1000" aria-label="A recording of the BKRDY dashboard: the day, approving a booking, restyling the website, a client’s profile and the money">
-              <source src="/images/demo/v3/demo.mp4" type="video/mp4" />
+            <video muted playsinline preload="none" poster="/images/demo/v4/poster.webp" width="1920" height="1080" aria-label="A film of BKRDY, a minute and a half: the day, approving a booking, the website, a client booking, Kito, clients and the money">
+              <source src="/images/demo/v4/film.mp4" type="video/mp4" />
+              <track kind="captions" src="/images/demo/v4/film.vtt" srclang="en" label="English" />
             </video>
             <button type="button" class="d-pp" data-pp aria-label="Play the video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path data-i-pause d="M6 4h4v16H6zM14 4h4v16h-4z"/><path data-i-play d="M7 4l13 8-13 8z" hidden/></svg></button>
+            <button type="button" class="d-loud" data-loud><i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></i><span data-loud-say>Watch with sound</span> <small>1:30</small></button>
           </div>
           <div class="d-phone" data-demo>
-            <video muted loop playsinline preload="none" poster="/images/demo/v3/phone-poster.webp" width="900" height="1948" aria-label="A recording of BKRDY on a phone: the day, approving a booking, restyling the website, a client’s profile and the money"><source src="/images/demo/v3/phone.mp4" type="video/mp4" /></video>
+            <video muted playsinline preload="none" poster="/images/demo/v4/up-poster.webp" width="1080" height="1440" aria-label="A film of BKRDY, a minute and a half: the day, approving a booking, the website, a client booking, Kito, clients and the money">
+              <source src="/images/demo/v4/film-up.mp4" type="video/mp4" />
+              <track kind="captions" src="/images/demo/v4/film.vtt" srclang="en" label="English" />
+            </video>
             <button type="button" class="d-pp" data-pp aria-label="Play the video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path data-i-pause d="M6 4h4v16H6zM14 4h4v16h-4z"/><path data-i-play d="M7 4l13 8-13 8z" hidden/></svg></button>
+            <button type="button" class="d-loud" data-loud><i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></i><span data-loud-say>Watch with sound</span> <small>1:30</small></button>
           </div>
           </div>
         </div>
       </section>
       <div class="d-wrap">
         <div class="d-tabs" role="group" aria-label="Jump to a part of the video">
-          <button type="button" data-ch="0" data-ch-m="0" data-x="10" aria-pressed="true"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your day</strong><span>Who is in the chair, who is next, what needs you.</span></button>
-          <button type="button" data-ch="6.9" data-ch-m="6.2" data-x="24" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your calendar</strong><span>A client asks for 2:15. One tap and it’s booked.</span></button>
-          <button type="button" data-ch="16.3" data-ch-m="12.65" data-x="62" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your website</strong><span>Change the color and watch your site change with it.</span></button>
-          <button type="button" data-ch="30.6" data-ch-m="24.45" data-x="100" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your clients</strong><span>Every visit, with a photo of the last service.</span></button>
-          <button type="button" data-ch="36.8" data-ch-m="30.45" data-x="30" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your money</strong><span>What came in, what’s still owed. 0% commission.</span></button>
+          <button type="button" data-ch="5.1" aria-pressed="true"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your day</strong><span>Who’s next, what’s open, and a request you approve in one tap.</span></button>
+          <button type="button" data-ch="20.9" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your website</strong><span>Pick a design, change the color, and clients book themselves.</span></button>
+          <button type="button" data-ch="44.8" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Ask Kito</strong><span>Ask in your own words. Nothing changes until you tap yes.</span></button>
+          <button type="button" data-ch="58.2" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your clients</strong><span>Loyalty cards, reviews, and what each client gets.</span></button>
+          <button type="button" data-ch="66.6" aria-pressed="false"><span class="d-bar" aria-hidden="true"><i></i></span><strong>Your money</strong><span>What you sell and what you made. 0% commission.</span></button>
         </div>
       </div>
 
@@ -625,6 +646,6 @@
     <!-- Analytics, signup intent and referral passthrough (shared with every page) -->
     <script src="/nav.js"></script>
     <script src="/site.js?v=20261222" defer></script>
-    <script src="/day.js?v=20261222" defer></script>
+    <script src="/day.js?v=20270101" defer></script>
   </body>
 </html>
