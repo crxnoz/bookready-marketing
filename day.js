@@ -9,13 +9,18 @@
   var film = document.querySelector('[data-film]');
   if (film) {
     var v = film.querySelector('video'), go = film.querySelector('[data-play]');
-    go.addEventListener('click', function () {
+    var rest = function () { v.controls = false; go.hidden = false; };
+    var play = function () { var p = v.play(); if (p && p.catch) p.catch(function (e) { if (e.name !== 'AbortError') rest(); }); };
+    go.addEventListener('click', function (e) {
       go.hidden = true; v.controls = true;
-      var p = v.play(); if (p && p.catch) p.catch(function () { go.hidden = false; v.controls = false; });
-      v.focus({ preventScroll: true });
+      if (v.error) v.load();
+      play();
+      // Nothing arrived after five seconds: ask for the file again, once.
+      setTimeout(function () { if (!v.readyState && !v.paused) { v.load(); play(); } }, 5000);
+      if (!e.detail) v.focus({ preventScroll: true });
       if (window.gtag) gtag('event', 'film_play');
     });
-    v.addEventListener('ended', function () { v.controls = false; go.hidden = false; v.load(); });
+    v.addEventListener('ended', function () { rest(); v.load(); });
   }
 
   var lanes = document.querySelector('[data-lanes]');

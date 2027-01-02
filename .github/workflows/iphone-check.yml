@@ -3,7 +3,7 @@ on: { push: { branches: [iphone-check] } }
 permissions: { contents: read }
 jobs:
   tap:
-    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-26] } }
+    strategy: { fail-fast: false, matrix: { os: [macos-26] } }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 14
     steps:

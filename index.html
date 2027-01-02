@@ -45,7 +45,7 @@
         "thumbnailUrl": "https://bkrdy.com/images/demo/v4/poster.jpg",
         "uploadDate": "2027-01-01T12:00:00-05:00",
         "duration": "PT1M31S",
-        "contentUrl": "https://bkrdy.com/images/demo/v4/film.mp4"
+        "contentUrl": "https://bkrdy.com/images/demo/v5/bkrdy-film.mp4"
       }
     </script>
 
@@ -268,8 +268,7 @@
           <div class="d-hero__art" aria-hidden="true"></div>
           <!-- One film for every screen. It does nothing until it is tapped, then the browser's own controls take over. -->
           <div class="d-screen" data-film>
-            <video playsinline preload="none" poster="/images/demo/v4/poster.webp" width="1920" height="1080" aria-label="A film of BKRDY, a minute and a half: the day, approving a booking, the website, a client booking, Kito, clients and the money">
-              <source src="/images/demo/v4/film.mp4" type="video/mp4" />
+            <video src="/images/demo/v5/bkrdy-film.mp4" playsinline preload="metadata" poster="/images/demo/v4/poster.webp" width="1920" height="1080" aria-label="A film of BKRDY, a minute and a half: the day, approving a booking, the website, a client booking, Kito, clients and the money">
               <track kind="captions" src="/images/demo/v4/film.vtt" srclang="en" label="English" />
             </video>
             <button type="button" class="d-play" data-play aria-label="Play the video"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 4.6v14.8a.9.9 0 0 0 1.37.77l12-7.4a.9.9 0 0 0 0-1.54l-12-7.4A.9.9 0 0 0 8 4.6z"/></svg></i></button>
@@ -630,6 +629,6 @@
     <!-- Analytics, signup intent and referral passthrough (shared with every page) -->
     <script src="/nav.js"></script>
     <script src="/site.js?v=20261222" defer></script>
-    <script src="/day.js?v=20270101c" defer></script>
+    <script src="/day.js?v=20270101d" defer></script>
   </body>
 </html>

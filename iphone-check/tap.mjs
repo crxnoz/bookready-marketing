@@ -11,12 +11,10 @@ const probe=async(name,url,tweak)=>{try{for(let i=0;i<3;i++){await call('POST',S
  for(const t of [2500,3500]){await w(t);console.log(name.padEnd(22),JSON.stringify(await js("var v=document.querySelector('[data-film] video');return{t:+v.currentTime.toFixed(1),dur:v.duration,paused:v.paused,ready:v.readyState,net:v.networkState,err:v.error&&(v.error.code+' '+v.error.message),muted:v.muted,btn:!document.querySelector('[data-play]').hidden,src:v.currentSrc.split('/').pop(),ev:__e.join(' ')}")))}
  fs.writeFileSync('shots/'+name.replace(/\W+/g,'-')+'.png',Buffer.from(await call('GET',S+'/screenshot'),'base64'))}catch(e){console.log(name,'STOP',e.message)}};
 const L='https://bkrdy.com/',H='http://localhost:8099/';
-const M="v.muted=true;";
-await probe('live muted',L,M);
-await probe('live muted no captions',L,M+"v.querySelectorAll('track').forEach(function(x){x.remove()});");
-await probe('live muted old film',L,M+"v.innerHTML='';v.src='/images/demo/v3/phone.mp4';");
-await probe('local muted',H,M);
-await probe('local muted safe file',H,M+"v.innerHTML='';v.src='/images/demo/v4/film-safe.mp4';");
-await probe('live muted plain src',L,M+"v.innerHTML='';v.src='/images/demo/v4/film.mp4';");
-await probe('live muted tall film',L,M+"v.innerHTML='';v.src='/images/demo/v4/film-up.mp4';");
+const M="v.muted=true;",F=(p)=>M+"v.src='"+p+"';";
+await probe('new page',H,M);
+await probe('one label',H,F('/same/images/demo/v4/film.mp4'));
+await probe('two labels',H,F('/mix/images/demo/v4/film.mp4'));
+await probe('two labels again',H,F('/mix/images/demo/v3/phone.mp4'));
+await probe('two labels old way',H,"v.preload='none';"+F('/mix/images/demo/v4/film.mp4'));
 await call('DELETE',S).catch(()=>{});process.exit(0);
