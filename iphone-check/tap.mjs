@@ -12,9 +12,6 @@ const probe=async(name,url,tweak)=>{try{for(let i=0;i<3;i++){await call('POST',S
  fs.writeFileSync('shots/'+name.replace(/\W+/g,'-')+'.png',Buffer.from(await call('GET',S+'/screenshot'),'base64'))}catch(e){console.log(name,'STOP',e.message)}};
 const L='https://bkrdy.com/',H='http://localhost:8099/';
 const M="v.muted=true;",F=(p)=>M+"v.src='"+p+"';";
-await probe('new page',H,M);
-await probe('one label',H,F('/same/images/demo/v4/film.mp4'));
-await probe('two labels',H,F('/mix/images/demo/v4/film.mp4'));
-await probe('two labels again',H,F('/mix/images/demo/v3/phone.mp4'));
-await probe('two labels old way',H,"v.preload='none';"+F('/mix/images/demo/v4/film.mp4'));
+await probe('new live',L,M);
+await probe('new live again',L,M);
 await call('DELETE',S).catch(()=>{});process.exit(0);
