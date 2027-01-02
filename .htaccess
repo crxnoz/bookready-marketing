@@ -104,6 +104,7 @@ RewriteRule ^(.*)$ /$1/ [R=301,L]
 # opening the calendar. The scholarships page links to one.
 <IfModule mod_mime.c>
   AddType text/calendar .ics
+  AddType text/vtt .vtt
 </IfModule>
 
 # ─── Cache static assets ───
