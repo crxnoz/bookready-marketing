@@ -1,0 +1,26 @@
+name: iPhone check
+on: { push: { branches: [iphone-check] } }
+permissions: { contents: read }
+jobs:
+  tap:
+    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-26] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start an iPhone
+        run: |
+          xcrun simctl list runtimes | grep iOS
+          ID=$(xcrun simctl list devices available | grep -E "iPhone 1[67]" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          echo "ID=$ID" >> $GITHUB_ENV
+          xcrun simctl boot $ID && xcrun simctl bootstatus $ID -b | tail -1
+      - name: Tap play
+        run: |
+          sudo safaridriver --enable
+          node iphone-check/serve.mjs & 
+          safaridriver -p 4444 &
+          sleep 3
+          node iphone-check/tap.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "shots-${{ matrix.os }}", path: shots }
