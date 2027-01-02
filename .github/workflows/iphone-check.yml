@@ -3,7 +3,7 @@ on: { push: { branches: [iphone-check] } }
 permissions: { contents: read }
 jobs:
   tap:
-    strategy: { fail-fast: false, matrix: { os: [macos-26] } }
+    strategy: { fail-fast: false, matrix: { os: [macos-26, macos-15] } }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 14
     steps:
@@ -15,6 +15,7 @@ jobs:
           echo "ID=$ID" >> $GITHUB_ENV
           xcrun simctl boot $ID && xcrun simctl bootstatus $ID -b | tail -1
       - name: Tap play
+        timeout-minutes: 7
         run: |
           sudo safaridriver --enable
           node iphone-check/serve.mjs & 
