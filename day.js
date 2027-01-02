@@ -1,55 +1,22 @@
-/* The Daylight homepage: the film with its five parts and the pause button on the moving rows. */
+/* The Daylight homepage: the film and the pause button on the moving rows. */
 (function () {
-  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var slow = navigator.connection && navigator.connection.saveData;
-
   function icon(btn, paused) {
     btn.querySelector('[data-i-pause]').toggleAttribute('hidden', paused);
     btn.querySelector('[data-i-play]').toggleAttribute('hidden', !paused);
   }
 
-  // The film, twice: a wide one, and one that stands up for phones. CSS shows one of them. Same clock, same five parts.
-  // Without sound it runs from the day to the last words and around again; the headline over it already says the opening and the end.
-  var FROM = 5.1, TO = 83.2;
-  var tabs = [].slice.call(document.querySelectorAll('[data-ch]')), starts = tabs.map(function (b) { return +b.getAttribute('data-ch'); });
-  var rail = tabs[0] && tabs[0].parentNode, decks = [].map.call(document.querySelectorAll('[data-demo]'), function (box) {
-    var v = box.querySelector('video'), pp = box.querySelector('[data-pp]'), say = box.querySelector('[data-loud-say]'), last = -1;
-    var held = !!(calm || slow), ticking = false, loud = false;
-    var shown = function () { return box.offsetWidth > 0; };
-    var paint = function () { icon(pp, v.paused); pp.setAttribute('aria-label', v.paused ? 'Play the video' : 'Pause the video'); };
-    var play = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
-    var jump = function (s) { if (v.readyState) v.currentTime = s; else v.addEventListener('loadedmetadata', function () { v.currentTime = s; }, { once: true }); };
-    var hush = function (words) { loud = false; v.controls = false; v.muted = true; box.classList.remove('is-loud'); say.textContent = words; };
-    var tick = function () {
-      var t = v.currentTime, at = 0;
-      if (!shown()) { v.pause(); ticking = false; return; }
-      if (!loud && !v.seeking && v.readyState && (t < FROM - 0.3 || t >= TO)) v.currentTime = FROM;
-      starts.forEach(function (s, i) { if (t >= s) at = i; });
-      tabs.forEach(function (b, i) {
-        b.setAttribute('aria-pressed', i === at ? 'true' : 'false');
-        var part = i < at ? 1 : i > at ? 0 : Math.max(0, Math.min(1, (t - starts[i]) / ((starts[i + 1] || TO) - starts[i])));
-        b.querySelector('i').style.transform = 'scaleX(' + part + ')';
-      });
-      // On a phone the row of parts follows the video.
-      if (at !== last) { if (last > -1 && rail.scrollWidth > rail.clientWidth) rail.scrollTo({ left: tabs[at].offsetLeft - tabs[0].offsetLeft, behavior: calm ? 'auto' : 'smooth' }); last = at; }
-      if (v.paused) { ticking = false; return; }
-      requestAnimationFrame(tick);
-    };
-    var run = function () { if (!ticking) { ticking = true; requestAnimationFrame(tick); } };
-    pp.addEventListener('click', function () { held = !v.paused; if (v.paused) play(); else v.pause(); });
-    // With sound: from the top, with the browser's own controls. Only a press starts it, and it never starts again by itself.
-    box.querySelector('[data-loud]').addEventListener('click', function () { loud = held = true; box.classList.add('is-loud'); v.muted = false; v.volume = 1; v.controls = true; jump(0); play(); v.focus({ preventScroll: true }); if (window.gtag) gtag('event', 'film_with_sound'); });
-    v.addEventListener('ended', function () { hush('Watch again'); paint(); });
-    v.addEventListener('play', function () { paint(); run(); });
-    v.addEventListener('pause', paint);
-    v.addEventListener('seeked', run);
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (e) { if (e[0].isIntersecting) { if (!held) play(); } else if (!document.fullscreenElement) v.pause(); }, { threshold: 0.2 }).observe(box);
-    } else if (!held && shown()) play();
-    paint();
-    return { shown: shown, go: function (i) { if (!loud) held = false; jump(starts[i] + 0.05); play(); } };
-  });
-  tabs.forEach(function (b, i) { b.addEventListener('click', function () { decks.forEach(function (d) { if (d.shown()) d.go(i); }); }); });
+  // The film starts when it is tapped, from the top and with its sound. When it ends, the picture and the button come back.
+  var film = document.querySelector('[data-film]');
+  if (film) {
+    var v = film.querySelector('video'), go = film.querySelector('[data-play]');
+    go.addEventListener('click', function () {
+      go.hidden = true; v.controls = true;
+      var p = v.play(); if (p && p.catch) p.catch(function () { go.hidden = false; v.controls = false; });
+      v.focus({ preventScroll: true });
+      if (window.gtag) gtag('event', 'film_play');
+    });
+    v.addEventListener('ended', function () { v.controls = false; go.hidden = false; v.load(); });
+  }
 
   var lanes = document.querySelector('[data-lanes]');
   if (lanes) {
