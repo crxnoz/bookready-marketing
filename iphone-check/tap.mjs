@@ -1,7 +1,7 @@
 import fs from 'fs';fs.mkdirSync('shots',{recursive:true});
 const D='http://localhost:4444',w=ms=>new Promise(r=>setTimeout(r,ms));
 const call=async(m,p,b)=>{const r=await fetch(D+p,{method:m,headers:{'content-type':'application/json'},body:b?JSON.stringify(b):undefined,signal:AbortSignal.timeout(p==='/session'?150000:25000)});const j=await r.json();if(j.value&&j.value.error)throw Error(j.value.error+': '+String(j.value.message).slice(0,160));return j.value};
-let s;for(let i=0;i<4&&!s;i++)try{s=await call('POST','/session',{capabilities:{alwaysMatch:{pageLoadStrategy:'none',browserName:'Safari',platformName:'iOS','safari:useSimulator':true}}})}catch(e){console.log('start',e.message);await w(8000)}
+let s;for(let i=0;i<4&&!s;i++)try{s=await call('POST','/session',{capabilities:{alwaysMatch:{pageLoadStrategy:'none',browserName:'Safari',platformName:'iOS','safari:useSimulator':true,...(process.env.ID?{'safari:deviceUDID':process.env.ID}:{})}}})}catch(e){console.log('start',e.message);await w(8000)}
 if(!s)process.exit(1);const S='/session/'+s.sessionId;console.log(s.capabilities.platformName,s.capabilities['safari:platformVersion'],s.capabilities['safari:deviceName']);
 const js=(c)=>call('POST',S+'/execute/sync',{script:c,args:[]});
 const probe=async(name,url,tweak)=>{try{for(let i=0;i<3;i++){await call('POST',S+'/url',{url});await w(5000);if(await js("return !!document.querySelector('[data-play]')"))break;console.log(name,'no button yet',(await js('return document.title')))}

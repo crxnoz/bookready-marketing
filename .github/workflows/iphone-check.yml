@@ -3,7 +3,7 @@ on: { push: { branches: [iphone-check] } }
 permissions: { contents: read }
 jobs:
   tap:
-    strategy: { fail-fast: false, matrix: { os: [macos-26, macos-15] } }
+    strategy: { fail-fast: false, matrix: { os: [macos-14, macos-15] } }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 14
     steps:
@@ -11,7 +11,8 @@ jobs:
       - name: Start an iPhone
         run: |
           xcrun simctl list runtimes | grep iOS
-          ID=$(xcrun simctl list devices available | grep -E "iPhone 1[67]" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          ID=$(xcrun simctl list devices available | awk '/^-- /{on=($0 ~ /iOS 1[78]/)} on && /iPhone/' | grep -E "iPhone 1[56]" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl list devices available | grep -B40 "$ID" | grep "^--" | tail -1
           echo "ID=$ID" >> $GITHUB_ENV
           xcrun simctl boot $ID && xcrun simctl bootstatus $ID -b | tail -1
       - name: Tap play
